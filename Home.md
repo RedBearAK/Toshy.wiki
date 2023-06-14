@@ -1,1 +1,3 @@
-Welcome to the toshy wiki!
+Welcome to the Toshy wiki!
+
+[Disabling Repeating Keys](./disabling-repeating-keys)
