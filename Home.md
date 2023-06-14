@@ -1,3 +1,3 @@
 Welcome to the Toshy wiki!
 
-[Disabling Repeating Keys](./disabling-repeating-keys)
+[Repeating Keys Settings](https://github.com/RedBearAK/toshy/wiki/Repeating-Keys-Settings)
