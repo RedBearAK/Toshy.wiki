@@ -16,7 +16,7 @@ Saving the changes to the file should make them immediately active in the termin
     //////////////////////////////////////////////////////////
 
     {
-        // Send the Ctrl+C/SIGINT interrupt sequence in terminal
+        // Send the Ctrl+C/SIGINT interrupt sequence in terminal with Cmd+Dot
         "key": "ctrl+.",
         "command": "workbench.action.terminal.sendSequence",
         "args": { "text": "\u0003" },
