@@ -2,11 +2,14 @@
 
 In Linux, the keymapper is unable to tell which portion of a window has the focus, only the app class and title (name) of the window. Since the way the keymapper config works in terminal apps is by treating terminals as a group and changing its modifier remaps compared to "GUI" apps, the shortcuts you would expect to work in terminals won't work the same way in a terminal view that is embedded inside a "GUI" app like Visual Studio Code or any of its variants (e.g., VSCodium, Code - OSS). 
 
-But the VSCode window does know which pane you are in, and you can remap some shortcuts so that things work a little more the way you would expect. The remaps need to be targeted to only be active in the embedded terminal. 
+But the VSCode window knows which pane you are in, and you can remap some shortcuts with an internal VSCode method so that things work a little more the way you would expect. The remaps need to be targeted to only be active in the embedded terminal, with the `terminalFocus` conditional test in the `when` part of each remap. 
 
-Here are some that I came up with. Feel free to open and issue and submit more fixes if you come up with some. This needs to be entered into the `keybindings.json` file that you open from the Command Palette with "open keyboard shortcuts json". Don't choose the one that says "Default Keyboard Settings". 
+Here are some that I came up with or copied from other comments. Feel free to open an issue and submit more fixes if you come up with some. This needs to be entered into the `keybindings.json` file that you open from the Command Palette with "open keyboard shortcuts json". (Don't choose the one that says "Default Keyboard Settings".) 
 
 Saving the changes to the file should make them immediately active in the terminal pane. 
+
+> [!IMPORTANT]
+> Doing this will cause these shortcuts to behave differently even when Toshy or Kinto are disabled. These remaps for the embedded terminal won't go away when the keymapper is not running, unless you open the `keybindings.json` file again and comment them all out and save the file. This could potentially cause some confusion unless you remember what is going on. 
 
 ```jsonc
 // Place your key bindings in this file to override the defaults
