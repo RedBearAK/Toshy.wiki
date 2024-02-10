@@ -9,6 +9,7 @@ Here are some that I came up with. Feel free to open and issue and submit more f
 Saving the changes to the file should make them immediately active in the terminal pane. 
 
 ```jsonc
+// Place your key bindings in this file to override the defaults
 [
 
     //////////////////////////////////////////////////////////
@@ -16,10 +17,24 @@ Saving the changes to the file should make them immediately active in the termin
     //////////////////////////////////////////////////////////
 
     {
+        // Send the Ctrl+C/SIGINT interrupt sequence in terminal with Ctrl+C
+        "key": "meta+c",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": { "text": "\u0003" },
+        "when": "terminalFocus"
+    },
+    {
         // Send the Ctrl+C/SIGINT interrupt sequence in terminal with Cmd+Dot
         "key": "ctrl+.",
         "command": "workbench.action.terminal.sendSequence",
         "args": { "text": "\u0003" },
+        "when": "terminalFocus"
+    },
+    {
+        // Reverse search history with Ctrl+R
+        "key": "meta+r",
+        "command": "workbench.action.terminal.sendSequence",
+        "args": { "text": "\u0012" },
         "when": "terminalFocus"
     },
     {
@@ -43,7 +58,7 @@ Saving the changes to the file should make them immediately active in the termin
     {
         // Delete all text left of cursor in terminal (Ctrl+U sequence)
         // For Kinto (Cmd+Backspace)
-        "key": "ctrl+backspace", // delete all text (left of cursor)
+        "key": "ctrl+backspace",
         "command": "workbench.action.terminal.sendSequence",
         "args": { "text": "\u0015" },
         "when": "terminalFocus"
@@ -51,7 +66,7 @@ Saving the changes to the file should make them immediately active in the termin
     {
         // Delete all text left of cursor in terminal (Ctrl+U sequence)
         // Alternate for Toshy (Shift+Cmd+Backspace)
-        "key": "shift+ctrl+backspace", // delete all text (left of cursor)
+        "key": "shift+ctrl+backspace",
         "command": "workbench.action.terminal.sendSequence",
         "args": { "text": "\u0015" },
         "when": "terminalFocus"
@@ -62,7 +77,7 @@ Saving the changes to the file should make them immediately active in the termin
         "command": "workbench.action.terminal.sendSequence",
         "args": { "text": "\u0017" },
         "when": "terminalFocus"
-    }, 
+    },
 
 ]
 ```
