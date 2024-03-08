@@ -176,7 +176,7 @@ keymap("GenGUI overrides: GNOME - user override", {
 ###################################################################################################
 ```
 
-Here I've just changed the keymap name and removed the irrelevant shortcuts, but I haven't actually changed the shortcut yet. It's still remapping to `LEFT_META` by default, as part of a macro (indicated by the brackets). 
+Here I've just changed the keymap name to 'GenGUI overrides: GNOME - user override' and removed the irrelevant shortcuts, but I haven't actually changed the shortcut yet. It's still remapping to `LEFT_META` by default (for GNOME 45 or later), as part of a macro (as indicated by the brackets). 
 
 The `iEF2NT()` function helps control the behavior of the Enter key in file manager apps. It's not crucial to retain, but recommended. 
 
@@ -191,6 +191,18 @@ Or maybe you were able to bind some search extension to activating with Alt+F1 (
 ```py
     C("RC-Space"):             [iEF2NT(),C("Alt-F1")],        # Show GNOME overview/app launcher
 ```
+
+Another example, what if you literally wanted Cmd+Space to issue Ctrl+Space (a simple thing, since the "Command" modifier key under Toshy becomes `RIGHT_CTRL`). Then you'd do:
+
+```py
+    C("RC-Space"):             [iEF2NT(),C("C-Space")],        # Show GNOME overview/app launcher
+```
+
+Or what if you are on a PC keyboard where the physical Alt key is acting as the "Command" key, but when you turn Toshy off you want that same physical shortcut to activate the same launcher? This is possible if you have a situation where you can set up two different native shortcuts that trigger the launcher somehow, like with my GNOME setup that has two native shortcuts to activate the `ulauncher-toggle` command with either Alt+F3 or Alt+Space. The one that needs to be remapped in the Toshy config is "RC-Space" to "Alt+F3", like the example a little earlier. Then when Toshy is disabled, I still have the Ulauncher dialog when I press the same physical keys, but the shortcut in that case is the native "Alt+Space" shortcut. 
+
+In other words, there are a lot of different things you can do, but it depends on your desktop environment and how you can set up either native shortcuts or some keybinding directly inside the app preferences for the launcher app itself. 
+
+### **Followups** - How to restart Toshy
 
 Any time the config file is changed, you must **_save the file_** and then **_restart Toshy_** to restart the keymapper process and load the new state of the config. How do you restart Toshy? From the tray icon menu ("Re/Start Toshy Services") or using the terminal command:
 
