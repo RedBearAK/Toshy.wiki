@@ -6,15 +6,15 @@ So how do we change this particular shortcut remap to make a custom remap when t
 
 ## The Steps to Enlightenment
 
-### **Step 0:** 
+### **Step 0: Why all the steps?** 
 
 Be aware that if you reinstall or upgrade Toshy at some point, any customizations you make to the config file will be saved in a backup file by the Toshy installer script, but won't be automatically inserted into the new config file that the Toshy installer creates **_unless you keep your edits inside the marked "slices"_**. So follow the instructions to have a permanent solution that will survive this process. 
 
-### **Step 1:** 
+### **Step 1: It's just a keymapper** 
 
 Understand that this is just a keymapper config. In most cases it doesn't actually change any of the native shortcuts, it just "remaps" some shortcuts onto some native shortcut that already exists. (But the Toshy installer will in a couple of cases disable a Meta-only shortcut.) So basically all you need to do is find a way to "override" the existing behavior of the Cmd+Space shortcut. 
 
-### **Step 2:** 
+### **Step 2: Identify the keymap** 
 
 Realize that when you see the following sort of pattern in the config file, the `C("RC-Space"):` represents the keys at the physical location where Cmd+Space would be on an Apple keyboard, regardless of the actual keyboard type (Windows, Apple, IBM, Chromebook): 
 
@@ -28,7 +28,7 @@ keymap("Some keymap name", {
 
 For clarity, the curly braces here represent a Python "dictionary" being given as the second argument to the `keymap()` function, with the first argument being the keymap name string, and the last argument being the `when` condition that controls when the keymap becomes active in memory. In Python, dictionaries are sets of `key:value` pairs, with each pair separated by commas from additional `key:value` pairs. In this case, in the `keymap()` function, the "keys" represent an input combo, and then the "values" on the other side of the colon represent whatever you want the output key, combo or macro to be. 
 
-### **Step 3:** 
+### **Step 3: Find the keymap** 
 
 Figure out which existing keymap is being used to remap Cmd+Space to something native. Not all possible shortcuts are remapped to something else in the config file. But this one will basically always be remapped regardless of your desktop environment, because one of the remaps for it is in the "General" keymap, which is always active unless you are in some kind of "remote" or virtual machine app. 
 
@@ -93,7 +93,7 @@ KMAP: 'GenGUI overrides: GNOME'
 
 Now we can move on...
 
-### **Step 4:** 
+### **Step 4: Copy the keymap** 
 
 Find the keymap with that name in the config file. The config file is `toshy_config.py` in the folder `~/.config/toshy/`. There is an easy way to open the config folder in the tray icon menu. It's helpful to have an editor like Visual Studio Code or GNOME Text Editor, or KWrite or Kate in KDE Plasma. Something that supports syntax highlighting. But modifications can be made to the config file with any simple "text editor" (don't use a "word processor" type of application for code editing). It's just a plain UTF-8 text file, and needs to stay that way. 
 
@@ -120,7 +120,7 @@ keymap("GenGUI overrides: GNOME", {
 
 Now copy the whole keymap into the clipboard or even copy/paste it into a separate editor window/tab, and proceed to the next step...
 
-### **Step 5:** 
+### **Step 5: Paste new keymap** 
 
 Search for the string "user_apps" in your config file, and paste the copy of the keymap inside the marked "slice". It should end up looking something like this: 
 
