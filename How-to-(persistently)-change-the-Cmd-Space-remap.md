@@ -38,7 +38,7 @@ Here is how to check which keymap is being used when you use Cmd+Space. Run the 
 toshy-config-verbose-start
 ```
 
-(You can usually get the whole command quickly via Tab-completion by just typing "to[Tab]co[Tab]ve[Tab]" and then hitting Enter.)
+(You can usually get the whole command quickly via Tab-completion by just typing "tosh[Tab]co[Tab]ve[Tab]" and then hitting Enter.)
 
 There will be a lot of debugging output, but what you want to see right after using Cmd+Space is a larger block like this, between the press and release events for the Space key: 
 
