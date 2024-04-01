@@ -1,10 +1,12 @@
+## Intro
+
 The Toshy installer script is written in Python and contains some significant modularity that makes it a bit easier to add new distro types and/or package managers. The installation of Python packages in a Python virtual environment requires a minimal complement of native packages to be installed to allow the build process of certain Python packages to succeed. 
 
 This Wiki article will explain (mainly to myself the next time I have to do this 🧠) the basic structure of how the Toshy installer script manages to install on different distro types where different package managers are in use, and often very different package names are needed. 
 
 Perhaps someone with a lot of knowledge could eventually turn this into a proper cross-distro packaging strategy, but that's beyond me right now. The current script has difficulties with containers (e.g., distrobox, toolbox, podman) and unusual environments like NixOS. 
 
-### Components involved: 
+## Components involved
 
 1. Map of distro type to list of distro IDs
     - Examples of distro groups: 'fedora-based', 'arch-based'
@@ -23,7 +25,7 @@ Perhaps someone with a lot of knowledge could eventually turn this into a proper
 1. Dispatcher that (only) runs the correct installer sub-function
 
 
-### How to add something new:
+## How to add something new:
 
 So to add support for a completely new distro type that uses a different package manager, you'd need to:
 
@@ -44,6 +46,8 @@ So to add support for a completely new distro type that uses a different package
 1. Test the installer script on a fresh install of the new distro type, in a virtual machine where you have a "clean" snapshot that you can revert to, until you are certain the new additions to the installer script results in not install errors and a fully working setup of Toshy. 
 
 1. Submit a pull request (on the `dev_beta` branch if possible) if you think you've got it working for a new distro type. 
+
+## Comments
 
 Because of this logical modularity, I was able to add support for distros like Void Linux and openSUSE Aeon/Kalpa after just a few hours in each case. 
 
