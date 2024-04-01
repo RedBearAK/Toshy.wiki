@@ -25,7 +25,7 @@ Perhaps someone with a lot of knowledge could eventually turn this into a proper
 1. Dispatcher that (only) runs the correct installer sub-function
 
 
-## How to add something new:
+## How to add something new
 
 So to add support for a completely new distro type that uses a different package manager, you'd need to:
 
