@@ -6,6 +6,8 @@ The links below are also found in the sidebar on the right:
 
 [How to (persistently) change the Cmd Space remap](https://github.com/RedBearAK/toshy/wiki/How-to-(persistently)-change-the-Cmd-Space-remap)
 
+[How to add support for a new distro type](https://github.com/RedBearAK/toshy/wiki/How-to-add-support-for-a-new-distro-type)
+
 [How to install Toshy with a single command](https://github.com/RedBearAK/toshy/wiki/How-to-install-Toshy-with-a-single-command)
 
 [Repeating Keys Settings](https://github.com/RedBearAK/toshy/wiki/Repeating-Keys-Settings)
