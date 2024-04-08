@@ -10,7 +10,7 @@ This doesn't give you a chance to use any of the installer options (unless you m
 
 ## Explanation of the command sections
 
-1. **Sets URL and Filename**: The `URL` variable is set to the location of the GitHub zip file, and `FN` is set to a timestamped filename to ensure uniqueness. 
+1. **Set URL and Filename**: The `URL` variable is set to the location of the GitHub zip file, and `FN` is set to a timestamped filename to ensure uniqueness. 
 
 ```sh
 URL="https://github.com/RedBearAK/toshy/archive/refs/heads/main.zip" && FN="toshy_$(date +%Y%m%d_%H%M)"
