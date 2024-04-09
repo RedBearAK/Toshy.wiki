@@ -46,7 +46,7 @@ XWayKeyz (virtual) Keyboard
 
 You can confirm the name of the device by running `libinput list-devices` or `toshy-devices`.
 
-Take careful note, trailing spaces or any other formatting issues will cause the quirks parser to fail (and may affect over quirks as well). 
+Take careful note, trailing spaces or any other formatting issues will cause the quirks parser to fail (and may affect other quirks as well). 
 
 We can verify that the quirk is parsed correctly by running `libinput list-devices`, finding the correct kernel device in the output (which will look like `/dev/input/eventXX`), and running 
 
