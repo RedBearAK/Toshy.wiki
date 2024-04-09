@@ -8,6 +8,8 @@ The links below are also found in the sidebar on the right:
 
 [How to add support for a new distro type](https://github.com/RedBearAK/toshy/wiki/How-to-add-support-for-a-new-distro-type)
 
+[How to enable palm rejection on virtual keyboard](https://github.com/RedBearAK/toshy/wiki/How-to-enable-palm-rejection-on-virtual-keyboard)
+
 [How to install Toshy with a single command](https://github.com/RedBearAK/toshy/wiki/How-to-install-Toshy-with-a-single-command)
 
 [Repeating Keys Settings](https://github.com/RedBearAK/toshy/wiki/Repeating-Keys-Settings)
