@@ -7,13 +7,13 @@ The underlying cause is that in GNOME (at least for standard setups), palm rejec
 > [!NOTE]
 > This guide has been created using a laptop running Ubuntu 23.10. It may work or require modifications with other laptops.
 
-## Confirming libinput handles your keyboard input
+## Confirming `libinput` handles your keyboard input
 
-By default Ubuntu uses libinput, but other distros may use something else. Running `lsinput` or `xinput` and `xinput list-props <id>` might give some indication, but I don't yet have a reliable way of determining this. (For instance, on my AMD laptop I can't confirm the driver, but on my desktop running lsinput mentions libinput as the driver).
+By default Ubuntu uses `libinput`, but other distros may use something else. Running `lsinput` or `xinput` and `xinput list-props <id>` might give some indication, but I don't yet have a reliable way of determining this. (For instance, on my AMD laptop I can't confirm the driver, but on my desktop running lsinput mentions libinput as the driver).
 
 ## Modifying libinput quirks
 
-Firstly, you may need to install the libinput command line tools:
+Firstly, you may need to install the `libinput` command line tools:
 
 ```
 sudo apt install libinput-tools
@@ -56,4 +56,5 @@ libinput quirks list /dev/input/eventXX
 
 You should see `AttrKeyboardIntegration=internal` in the output. 
 
-At this stage the driver hasn't actually loaded the quirk - this requires a restart. (It may be possible that logging out and in would also work, but hasn't been tested). 
+At this stage the driver hasn't actually loaded the quirk - this requires a restart. (It may be possible that logging out and in would also work, but hasn't been tested). For an external device, the new setting may be applied by just disconnecting and reconnecting the device, but for internal devices logging out is probably the minimum necessary to enable the new quirks settings for the device. 
+
