@@ -8,8 +8,8 @@ Here are some that I came up with or copied from other comments. Feel free to op
 
 Saving the changes to the file should make them immediately active in the terminal pane. 
 
-> [!IMPORTANT]
-> Doing this will cause these shortcuts to behave differently even when Toshy or Kinto are disabled. These remaps for the embedded terminal won't go away when the keymapper is not running, unless you open the `keybindings.json` file again and comment them all out and save the file. This could potentially cause some confusion unless you remember what is going on. 
+> [!CAUTION]
+> Doing this will cause these shortcuts to behave differently even when Toshy or Kinto are disabled. These remaps for the embedded terminal won't go away when the keymapper is not running, unless you open the `keybindings.json` file again and comment them all out and save the file. This could potentially cause some confusion unless you remember what is going on. This could also mess with using a terminal app like `nano`. 
 
 ```jsonc
 // Place your key bindings in this file to override the defaults
