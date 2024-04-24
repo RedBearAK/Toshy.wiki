@@ -4,6 +4,8 @@ The links below are also found in the sidebar on the right:
 
 [Embedded Terminal in VSCode and Variants](https://github.com/RedBearAK/toshy/wiki/Embedded-terminal-in-VSCode-and-variants)
 
+[FAQ (Frequently Asked Questions)](https://github.com/RedBearAK/toshy/wiki/FAQ-(Frequently-Asked-Questions))
+
 [General improvements over Kinto](https://github.com/RedBearAK/toshy/wiki/General-improvements-over-Kinto)
 
 [How to (persistently) change the Cmd Space remap](https://github.com/RedBearAK/toshy/wiki/How-to-(persistently)-change-the-Cmd-Space-remap)
