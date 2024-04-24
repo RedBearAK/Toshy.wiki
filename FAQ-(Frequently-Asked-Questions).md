@@ -13,7 +13,7 @@ One of the best simple tests, if you have Firefox installed, is if using the `Cm
 
 If you think app-specific remaps are working in general, but for some reason they aren't working in a specific app, the app's "class" may be different than expected by the config file. Try to identify it, and let us know what the "class" and "name" attributes are.  
 
-### UPDATE:  
+**UPDATE:**  
 
 There are now a couple of "diagnostic" functions in the config file that should reveal the window attributes (and the keyboard device name) more easily in both X11/Xorg and Wayland environments, when you use one of these shortcuts:  
 
@@ -96,7 +96,7 @@ A good repeat rate that should keep the input system from overwhelming the keyma
 
 ## What happened to my customizations of the config?!
 
-### UPDATE: This shouldn't be a problem in the future
+**UPDATE:** This shouldn't be a problem in the future
 
 Through extraordinary effort, some updates have been merged that try very hard to retain customizations you may have made to the Toshy config file, and preferences that have been saved to an `sqlite3` database file in your config folder. If you installed Toshy before today (June 5th, 2023), you will need to do one more reinstall from a freshly downloaded zip or clone of the repo. After that reinstall, your config file will contain the markers necessary for the Toshy installer to grab any changes you've made within those special marked sections of the file, and merge them into any new version of the config file as it continues to evolve. **_This will probably not always work over time, depending on what you did, and what changes need to be made to the default config file._** If it doesn't work, you'll just have to merge your customizations the old way, by hand. Hopefully that won't happen often. The same full backups of the entire config folder will happen, just like before. I'll leave the rest of this FAQ entry here for a while. It still has relevant info about the backups.  
 
@@ -168,11 +168,11 @@ There is an `include()` function in `xwaykeyz/keyszer` that theoretically would 
 > [!NOTE]  
 > If you have this problem, please submit an issue report about it. In some cases the device name can be added to the default Toshy config so that it will work correctly for all future installs.  
 
-### NEW UPDATE: Temporary override feature implemented
+**NEW UPDATE:** Temporary override feature implemented
 
 The Toshy tray icon menu should now show a submenu labeled "Keyboard Type", where you can choose to change the setting from the default "Auto-Adapt" option to one of the available keyboard types, statically overriding the keyboard type. This will apply to all devices and **_disable_** Toshy's ability to adapt to different keyboard types on-the-fly, and is only meant as a **_temporary_** convenience for getting the keyboard to work correctly while you perform the main custom override (see below) for the specific device that is being misidentified.  
 
-### UPDATE: Override the keyboard type for a device in config
+**UPDATE:** Override the keyboard type for a device in config
 
 Use the verbose manual config command below, and look for lines with `KB_TYPE:` to see your keyboard device name, as seen by the keymapper and the function that tries to identify the keyboard type. You can also find it in the list output from the terminal command `toshy-devices`.  
 
@@ -440,7 +440,7 @@ Something strange is happening in Manjaro KDE and Arcolinux KDE desktops with th
 
 ## How to disable the tray icon from autostarting at login
 
-### UPDATE:  
+**UPDATE:**  
 
 The info in this FAQ entry is obsolete as of March 21, 2024. A new tray icon menu item will take care of enabling/disabling the tray icon autostart setting. Any Toshy install performed from an older state of the repo will not have this feature, but you can download a new zip and reinstall to get it. After the tray icon autostart is disabled, the Toshy installer will no longer (re)start the tray icon at the end of the install. The tray icon app can still be started manually from your app menu or launcher.  
 
@@ -462,7 +462,7 @@ But if you are not having any problems with Toshy and don't have a habit of chan
 
 ## How to re-enable autostarting the tray icon at login
 
-### UPDATE:  
+**UPDATE:**  
 
 The info in this FAQ entry is obsolete as of March 21, 2024. A new tray icon menu item will take care of enabling/disabling the tray icon autostart setting. Any Toshy install performed from an older state of the repo will not have this feature, but you can download a new zip and reinstall to get it. After the tray icon autostart is disabled, the Toshy installer will no longer (re)start the tray icon at the end of the install. The tray icon app can still be started manually from your app menu or launcher.  
 
