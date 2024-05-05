@@ -494,6 +494,26 @@ This is not a problem on most tested distros, and it's a pretty easy fix and not
 
 The message about not being in the `systemd-journal` group also appears on Tumbleweed, but is only superficial in that case since the user is not actually restricted from seeing the output from Toshy's "user" services. The same command can be run to get rid of the superficial message.  
 
+UPDATE: I've run into the same kind of thing on CentOS Stream 8, so it probably also happens on RHEL and its clones.  
+
+## Config folder opens in wrong file manager from tray icon menu
+
+If you open the config folder from the tray icon menu item "Open Config Folder" and it opens in a window of a file manager that isn't the main file manager for the desktop environment you are logged into, you can fix it with `xdg-mime`. The tray icon menu item uses `xdg-open` to open the folder, so it will use the app set as the "default" for the file type `inode/directory`. Here's how to check the current default for that mimetype:  
+
+```sh
+xdg-mime query default inode/directory
+```
+
+Then if you want to change the default file manager used by `xdg-open` you can do something like this:  
+
+```sh
+xdg-mime default org.gnome.Nautilus.desktop inode/directory
+```
+
+If you don't know the exact desktop file just start typing what you think the name is and hit Tab. If you're lucky the Tab completion in the terminal will reveal similar app names.  
+
+This problem should only crop up on a system where multiple file managers or multiple entire desktop environments (like GNOME and KDE Plasma) have been installed at the same time. Switching the default for `xdg-open` may not completely solve the problem in the case of multiple DEs, it might just use the incorrect file manager on the other DE.  
+
 ## Have another question?...
 
 If you have a question that isn't answered here, submit an issue. I'll add more items to the FAQ as they become "commonly asked". Or in some cases I'll add a new Wiki page. 
