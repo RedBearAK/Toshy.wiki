@@ -14,7 +14,7 @@ The links below are also found in the sidebar on the right:
 
 [How to enable palm rejection on virtual keyboard](https://github.com/RedBearAK/toshy/wiki/How-to-enable-palm-rejection-on-virtual-keyboard)
 
-[Prep-Only-and-Unprivileged-installs](https://github.com/RedBearAK/toshy/wiki/Prep-Only-and-Unprivileged-installs)
+[Prep-Only and Unprivileged installs](https://github.com/RedBearAK/toshy/wiki/Prep-Only-and-Unprivileged-installs)
 
 [How to install Toshy with a single command](https://github.com/RedBearAK/toshy/wiki/How-to-install-Toshy-with-a-single-command)
 
