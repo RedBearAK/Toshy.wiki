@@ -300,8 +300,7 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - GNOME will need shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - Xfce, Cinnamon, i3wm, Qtile should work (not tested)
     - Sway should work (not tested)
-    - Hyprland should work, but not tested, because:
-        - Installer failed to run in testing VM
+    - Hyprland works
 
 - Manjaro (Arch-based)
 
