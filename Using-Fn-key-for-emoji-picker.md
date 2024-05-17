@@ -111,7 +111,7 @@ I would probably make a list in this case, where you can place the app class str
 Below is an example starter list, which will actually be a "list of dicts" to feed to the `matchProps()` function for matching. I like to name the variable in these cases with `_lod` on the end just to remind me what's inside it. 
 
 > [!NOTE]
-> Those more familiar with Python dictionary structures might find it a little odd that the keys in each dict are not quoted strings, which they normally would be. Well, in this case the Toshy config file uses a sort of "trick" of defining all the valid keys or these specific dicts as variables that will evaluate to strings. You won't format the keys of a Python dict like this in most other circumstances, outside of the Toshy config file. But here, it provides easier visual separation when syntax highlighting is being applied in an editor like VSCode. 
+> Those more familiar with Python dictionary structures might find it a little odd that the keys in each dict are not quoted strings, which they normally would be. Well, in this case the Toshy config file uses a sort of "trick" of defining all the valid keys or these specific dicts as variables that will evaluate to strings. You won't format the keys of a Python dict like this in most other circumstances, outside of the Toshy config file. But here, it provides easier visual separation when syntax highlighting is being applied in an editor like VSCode. Or even right here on GitHub. 
 
 The `clas` key and `matchProps()` argument is for the app class you want to target for matching. Matching is case-insensitive unless forced to be sensitive with another argument. 
 
