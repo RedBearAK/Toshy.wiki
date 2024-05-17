@@ -1,5 +1,3 @@
-## How to use the Fn key for an emoji picker dialog
-
 > [!IMPORTANT]
 > The `Fn` key on most non-Apple keyboards is unusable for a shortcut remap, because the operating system cannot see an event that indicatoes the key being pressed. The `Fn` key is often handled by the BIOS on PC laptops. So the following will probably only work on an Apple keyboard, such as those on Mac portables, or Apple external keyboards with an Fn key. Some fancy multi-function PC keyboards with media keys use the `hid_apple` keyboard driver, so they might also work if they have a `Fn` key. Use `evtest` to check whether the `Fn` key press can be seen. 
 
