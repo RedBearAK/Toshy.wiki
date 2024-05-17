@@ -69,3 +69,24 @@ That command will also safely terminate the verbose command if it is running in 
 
 > [!NOTE]
 > A simple test on a Mac mini M1 running Sonoma with a full-size external USB Apple keyboard showed no effect in macOS when the `Fn` key was pressed. So technically you might get functionality out of this on a full external Apple keyboard that would not be possible in macOS on a desktop Mac. 
+
+## Other Desktop Environents
+
+### KDE Plasma Emoji Selector shortcut
+
+Looks like KDE Plasma has had an **Emoji Selector** app for a few years, and there is a global shortcut for launching it. But it really isn't the same kind of thing as the emoji picker in GTK apps, which I think is built into GTK. There would need to be a corresponding tool built into Qt apps like the KDE apps. Perhaps that will happen at some point, but right now **Emoji Selector** is just an app that can be launched and used to copy emojis into the clipboard, to paste in your original app window. That's not how the GNOME or macOS emoji pickers work. They are more like inline virtual keyboards. 
+
+But there is a global shortcut that can be remapped onto from the `Fn` key (`Meta+Dot`), so a similar keymap can work for Plasma desktops. Quick reminder, `Meta/Super/Win/Cmd` are all the same key code. If you were to try to use that shortcut while Toshy was enabled, it would not work in terminals (because `Meta` isn't available) and in non-terminal apps it would work on the physical `Ctrl+Dot` keys (because physical `Ctrl` becomes the `Meta` key). 
+
+This keymap should do the job for Plasma:
+
+```py
+keymap("User overrides: KDE Plasma", {
+    C("F19"): C("Super-Dot"),      # Custom remap for Fn to open Emoji Selector app in KDE Plasma
+}, when = lambda ctx: 
+        matchProps(not_lst=remotes_lod)(ctx) and 
+        DESKTOP_ENV == 'kde'
+)
+```
+
+The same instructions from step 2 apply, and of course the same `multipurpose_modmap` from step 1 would need to be in place to change the identity of the `Fn` key when tapped. 
