@@ -195,4 +195,9 @@ keymap("User overrides: KDE Plasma", {
 ###################################################################################################
 ```
 
+The keymaps here for GNOME and KDE Plasma can also contain other custom remaps you want to be active only in those specific desktop environments, like custom overrides for the `Cmd+Space` app menu/launcher shortcut. You might have such a custom remap after following the instructions in the Wiki page about customizing your `Cmd+Space` shortcut remap. See link: 
+
+https://github.com/RedBearAK/toshy/wiki/How-to-(persistently)-change-the-Cmd-Space-remap
+
+
 §
