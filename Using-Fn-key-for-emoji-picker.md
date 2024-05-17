@@ -173,7 +173,7 @@ GTK_emoji_picker_apps_lod = [
     {clas: 'org.gnome.Epiphany'},
 ]
 
-keymap("User overrides: GTK apps with emoji picker", {
+keymap("User overrides: GTK emoji picker apps", {
     C("F19"): C("C-Semicolon"),     # Custom remap for Fn to open emoji picker in specific GTK apps
 }, when = matchProps(lst=GTK_emoji_picker_apps_lod) )
 
