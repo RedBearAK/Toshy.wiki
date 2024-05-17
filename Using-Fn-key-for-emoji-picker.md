@@ -73,7 +73,7 @@ toshy-services-restart
 That command will also safely terminate the verbose command if it is running in another tab or terminal window and you just forgot about it. All the commands are relatively robust in this manner, making them easy to use without stressing about remembering to stop one thing before doing something else. I'm lazy and wanted it all to be as automatic as possible for mys--I mean, other users. 
 
 > [!NOTE]
-> A simple test on a Mac mini M1 running Sonoma with a full-size external USB Apple keyboard showed no effect in macOS when the `Fn` key was pressed. So technically you might get functionality out of this on a full external Apple keyboard that would not be possible in macOS on a desktop Mac. 
+> A simple test on a Mac mini M1 running Sonoma with a full-size external USB Apple keyboard showed no effect in macOS when the `Fn` key was pressed (i.e., no emoji picker showed up). So technically you might get functionality out of this on a full external Apple keyboard that would not be possible in macOS on a desktop Mac. 
 
 ## Other Desktop Environents
 
