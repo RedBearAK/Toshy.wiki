@@ -8,23 +8,24 @@ One little catch with the `su --login adminuser` scenario is that you'll need to
 
 If you use `su` without `--login`, you'll end up with a permission error as the setup script tries to access the temporary files location of the wrong user. Won't work.  
 
-Here's is how the `prep-only` sequence would work. Right now this references the `dev_beta` branch where this functionality exists. Later all those references should be changed to `main`, and I will update this Wiki page. 
+Here's is how the `prep-only` sequence would work.  
+
 ```sh
 su --login adminuser
-wget https://github.com/RedBearAK/toshy/archive/refs/heads/dev_beta.zip
-unzip dev_beta.zip
-rm dev_beta.zip
-cd toshy-dev_beta
+wget https://github.com/RedBearAK/toshy/archive/refs/heads/main.zip
+unzip main.zip
+rm main.zip
+cd toshy-main
 ./setup_toshy.py prep-only
 ```
 
-Now exit the admin user's shell. 
+Once that completes, exit the admin user's shell.  
 
 ```sh
 exit
 ```
 
-Now we're back in the original user's shell, and we can run the regular Toshy install command, and respond with "n" when asked if the user is an admin user.  
+Now we're back in the original user's shell, and we can run the regular Toshy install command, and respond with "n" when asked if the user is an admin user. This will start the "unprivileged" install sequence.  
 
 ```sh
 ./setup_toshy.py install
