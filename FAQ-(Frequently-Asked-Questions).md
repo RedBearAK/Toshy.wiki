@@ -80,13 +80,29 @@ In this example the Xfce4-terminal application is being correctly recognized as 
 
 If this terminal was not being recognized as a terminal, it would probably show `in KMAP: 'General GUI'` instead.  
 
-To get back to using the background Toshy services if you've run any of the "manual" commands, just use the `(Re)Start Toshy Services` option from the Toshy tray icon menu, or in the Toshy Preferences GUI app, or just run this command in the terminal to restart the `systemd` services:  
+To get back to using the background Toshy services if you've run any of the "manual" commands, just use the `(Re)Start Toshy Services` option from the Toshy tray icon menu, or in the Toshy Preferences GUI app, or just run this command in the terminal to restart the `systemd` user services:  
 
 ```sh
 toshy-services-restart
 ```
 
-## Repeating Keys
+## Repeating Keys Keep Going After Release
+
+**IMPORTANT UPDATE FOR THIS FAQ ENTRY:**
+
+The current keymapper fork (`xwaykeyz`) has been modified in v1.1.0 or later to pass-through "repeated" keystrokes without attempting to do any transforming or evaluation of modmap/keymap conditional expressions. This drastically reduces CPU usage while holding down any key such as Space, Delete/Backspace or any normal non-modifier key, to allow it to repeat an action in an app window. (Holding down modifier keys even before this change never seemed to cause much of an issue.)  
+
+This modification should generally keep the keymapper from falling behind or "buffering" keystrokes when a key is repeating. So modifying the keyboard repeat rate to compensate, as outlined in the older portion of this FAQ entry below, should be far less relevant.  
+
+To get this modification of the keymapper it is necessary to reinstall Toshy, either from an existing zip/folder that you've downloaded recently, or from a newly downloaded zip. The Toshy installer will clone a new copy of the keymapper from its GitHub repo. Your chosen preference settings and customizations of the config file should be retained after the reinstallation of Toshy, as long as you kept your edits of the config file inside the marked "slices".  
+
+This passing through of "repeated" keystrokes has not been observed to cause any issue with remapping shortcut combos correctly, even if/when a whole combo is held down (only the last key encountered actually "repeats" in such cases anyway). There is a theoretical drawback of doing this where a single remapped key would suddenly return to its original state if it was held, but that would not be a recommended usage of the keymapper anyway (trying to remap a non-modifier key in a situation where you would be holding the remapped key down to repeat it). The keymapper is not fast enough to handle that kind of thing easily, especially with a complex config file with lots of conditional expressions, such as the config file used by Toshy. Combos like Cmd+Tab or Cmd+Grave don't seem to be allowed to repeat, so I've seen no practical issue with this solution to the buffering and CPU usage problem.  
+
+To check that you have the version of the keymapper that is doing this bypassing of repeated keystrokes, you can open the services log from the tray icon menu item, or with `toshy-services-log` in a terminal, and use the tray icon menu or `toshy-services-restart` in another terminal tab, and you should see a line showing the `xwaykeyz` version as the services restart. Or, use `btop` in the terminal and filter (with the `F` key) for `toshy`, then hold down a key in some kind of text app while watching the CPU usage of the `xwaykeyz` process. There may be a short spike initially, but during the holding of the repeating key the CPU usage of the keymapper should be close to zero.  
+
+If you do run into an issue with this modification of the keymapper, there is a way to disable the bypass using a new API call from the config file. Contact me if necessary, or check the README in the `xwaykeyz` repo under my GitHub account to see if I bothered to document it.  
+
+**OLDER INFO FOR THIS FAQ ENTRY:**
 
 If you have an issue with keys that seem to continue repeating for too long after you release the key, the issue is probably that your keyboard repeat rate is set too high. This can cause repeating keystrokes to "buffer" somehow and lead to deleting way too many characters or similar issues. Slowing down the repeat rate should keep this from happening. How you do this kind of depends on the distro and desktop environment.  
 
