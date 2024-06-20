@@ -253,7 +253,19 @@ If the modifier key press is combined with a non-modifier key, the suspend timeo
 
 If the suspend timeout scheme is not working for you, you may need to reduce the timeout length to zero or 0.1 seconds in order for Mod+click operations (Shift+Cmd+click, Cmd+click, Shift+click, Alt+click, anything like that) to work as you would expect.  
 
-Look for this API function near the top of the `toshy_config.py` file:  
+Your config file is located here:  
+
+```sh
+~/.config/toshy/toshy_config.py
+```
+
+> [!TIP]
+> The tilde "~" in a path like this is always short for "/home/yourusername". Note that `.config` is a so-called "hidden" folder that will not show up in your file manager unless you enable the setting (usually found in the right-click menu) to show hidden files that start with a "dot" character. If Toshy is working and enabled, the shortcut physically equivalent to `Shift+Cmd+Dot` should reveal or hide those hidden files in most Linux file managers. Most such hidden files and directories will appear in the root of your home folder. The Toshy tray icon menu provides a menu item that should normally be a quick way to open the Toshy config folder where the config file resides, so you shouldn't need to worry about any of this if the tray icon is working.  
+
+> [!NOTE]
+> Pay no attention to the similarly named files in the `default-toshy-config` sub-folder, unless you have a severely broken config and can't figure out how to fix it, in which case copy the `toshy_config.py` file from that sub-folder and replace the one in the main folder. The "barebones" version of the file is only if you used `--barebones-config` during the install.  
+
+To change the suspend timeout, look for this API function near the top of your config file:  
 
 ```py
 timeouts(
@@ -264,7 +276,7 @@ timeouts(
 
 Save the change to the config file and then restart Toshy from the tray icon, or with `toshy-services-restart` in a terminal.  
 
-If you do need to disable or reduce the suspend timer because of the touchpad issue, it will become more important to implement the fixes below for VSCode and Firefox, to keep them from focusing the menu bar every time you hit `Option/Alt`.  
+If you do need to disable or reduce the suspend timer because of the touchpad issue, it will become more important to implement the fixes in the next FAQ entry for VSCode and Firefox, to keep them from focusing the menu bar every time you hit `Option/Alt`.  
 
 ## VSCode(s) and Firefox menu stealing focus when hitting `Option/Alt`
 
