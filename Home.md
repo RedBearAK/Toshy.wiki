@@ -16,7 +16,7 @@ The links below are also found in the sidebar on the right:
 
 [How to install Toshy with a single command](https://github.com/RedBearAK/toshy/wiki/How-to-install-Toshy-with-a-single-command)
 
-[How to make file managers open new windows in home](https://github.com/RedBearAK/toshy/wiki/How-to-make-Nautilus-or-Dolphin-open-new-windows-in-home)
+[How to make file managers open new windows in home](https://github.com/RedBearAK/toshy/wiki/How-to-make-file-managers-open-new-windows-in-home)
 
 [Prep-Only and Unprivileged installs](https://github.com/RedBearAK/toshy/wiki/Prep-Only-and-Unprivileged-installs)
 
