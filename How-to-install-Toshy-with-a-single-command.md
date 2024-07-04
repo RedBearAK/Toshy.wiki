@@ -10,7 +10,7 @@ This doesn't give you a chance to use any of the installer options, but if it do
 
 ## Explanation of the command sections
 
-1. **Set URL and Filename**: The `URL` variable is set to the location of the GitHub zip file, and `FN` is set to a timestamped filename to ensure uniqueness. 
+1. **Set URL and Filename**: The `URL` variable is set to the location of the GitHub zip file, and `FN` is set to a timestamped filename to ensure uniqueness for each run of the quick install command. 
 
 ```sh
 URL="https://github.com/RedBearAK/toshy/archive/refs/heads/main.zip" && FN="toshy_$(date +%Y%m%d_%H%M)"
@@ -28,7 +28,7 @@ cd ~/Downloads
 curl -L "$URL" -o "$FN.zip" || wget "$URL" -O "$FN.zip" || { echo "Download failed."; exit 1; }
 ```
 
-4. **Create Directory and Extract**: Creates a directory with the same name as the timestamped file and uses Python to extract the zip file contents into this directory. If there's no Python 3.x on the system, this will fail. 
+4. **Create Directory and Extract**: Creates a directory with the same name as the timestamped file and uses `unzip` to extract the zip file contents into this directory. If there's no `unzip` command on the system, this will fail and show the error message. 
 
 ```sh
 mkdir -p "$FN" && unzip -o "$FN.zip" -d "$FN" || { echo "Extract failed. No unzip command?"; exit 1; } 
