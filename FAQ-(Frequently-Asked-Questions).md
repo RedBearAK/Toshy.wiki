@@ -110,6 +110,12 @@ Some DEs have a nice control panel interface for setting the repeat rate, in a w
 
 A good repeat rate that should keep the input system from overwhelming the keymapper with repeating keystrokes is around 10 to 20 characters per second (cps).  
 
+## How do I enable palm rejection for the virtual keyboard?
+
+If you're having any issues with a laptop apparently not disabling the trackpad while typing, but only while using Toshy, that may be happening because the system is not recognizing the virtual keyboard the keymapper creates as an internal keyboard device. You can try the solution in the Wiki article at the link below, provided by a Toshy user who figured out how to mark the virtual keyboard as an internal device with `libinput`, which should fix the problem. 
+
+https://github.com/RedBearAK/toshy/wiki/How-to-enable-palm-rejection-on-virtual-keyboard
+
 ## What happened to my customizations of the config?!
 
 **UPDATE:** This shouldn't be a problem in the future
