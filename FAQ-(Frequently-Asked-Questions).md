@@ -542,6 +542,12 @@ If you don't know the exact desktop file just start typing what you think the na
 
 This problem should only crop up on a system where multiple file managers or multiple entire desktop environments (like GNOME and KDE Plasma) have been installed at the same time. Switching the default for `xdg-open` may not completely solve the problem in the case of multiple DEs, it might just use the incorrect file manager on the other DE.  
 
+## How do I make Linux file managers open new windows in my home folder?
+
+Some examples involving Nautilus (default for GNOME) and Dolphin (default for KDE Plasma) are in this new Wiki article:  
+
+https://github.com/RedBearAK/toshy/wiki/How-to-make-file-managers-open-new-windows-in-home  
+
 ## Have another question?...
 
 If you have a question that isn't answered here, submit an issue. I'll add more items to the FAQ as they become "commonly asked". Or in some cases I'll add a new Wiki page. 
