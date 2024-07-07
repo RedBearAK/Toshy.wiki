@@ -445,10 +445,19 @@ Which task-switching style works for you is down to personal preference, and how
 
 ## KDE Plasma and the Meta/Super/Win/Cmd key
 
-> [!NOTE]
-> The Toshy installer will now take care of this, and `setup_toshy.py` has command-line options to apply or remove this tweak independently of the full install procedure. 
+The situation differs now, between Plasma 5, Plasma 6 (up to 6.1), and then Plasma 6.1 and later. As part of the Plasma 6.1 update, the `ModifierOnlyShortcuts` were finally merged into the rest of the shortcuts settings, and are now visible just like any other shortcut in the `kglobalshortcutsrc` file and can be seen and changed in the Shortcuts settings panel in System Settings.  
 
-KDE Plasma desktops tend to have the Meta/Super/Win/Cmd key bound to open the application menu. Like the other desktop environments that bind the `Meta` key to do something by itself, this appears to be an alien concept as far as the regular keyboard shortcut control panel is concerned. You won't find it there.  
+So if you are in Plasma 6.1 (or later), you can manually enable or disable the "Meta" modifier-only shortcut, which is one of two default shortcuts attached to the "Activate Application Launcher" shortcut. Which you can search for using anything in the name, or by looking in the "System Services" group under "plasmashell". The app launcher shortcut should be right at the top, with default shortcuts of `Meta` and `Alt+F1`. Uncheck the box next to `Meta` and click "Apply". That should immediately disable the modifier-only shortcut, and stop it from interfering with some of Toshy's remapped shortcuts involving the `Meta` key.  
+
+I will update the Toshy installer to try to once again handle this automatically during install. The update will just disable the `Meta` key assignment, while leaving it there to be selected and re-enabled manually if the user wishes to.  
+
+If you are in Plasma 5, the older info below the line after this paragraph should still be relevant. If you are in limbo in Plasma 6.0.0 up to just before 6.1, substitute `kwriteconfig6` in place of `kwriteconfig5`, and the instructions should otherwise be the same. But the fix below is now ignored in Plasma 6.1 and newer releases.  
+
+* * *
+
+(DEPRECATED IN PLASMA 6.1 OR LATER)
+
+KDE Plasma desktops tend to have the Meta/Super/Win/Cmd key bound to open the application launcher. Like the other desktop environments that bind the `Meta` key to do something by itself, this appears to be an alien concept as far as the regular keyboard shortcut control panel is concerned. You won't find it there.  
 
 To disable this secret Meta-only binding, use these commands (on KDE Plasma 5):   
 
