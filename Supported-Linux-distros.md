@@ -63,16 +63,22 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Same info as the RHEL 9.x clones above
     - Tested with "Workstation" installer choice
 
+> [!IMPORTANT]
+> CentOS Stream 8 is beyond end of builds (May 31, 2024). Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The Toshy installer will do this automatically on an existing CentOS Stream 8 system, and then refresh the `yum` and/or `dnf` cache(s) before continuing with the install.  
+
 - CentOS Stream 8 (RHEL upstream) - Partial support:
 
     - Tested with "Workstation" installer choice (GNOME)
-    - Auto-start with systemd user services works
-    - GNOME X11/Xorg session works (not the default!)
+    - Auto-start with systemd user services works (unlike CentOS 7)
+    - GNOME X11/Xorg session works, Wayland does not
         - Choose "Standard (X11 display server)" at login
     - For tray icon support:
         - Install AppIndicator extension from GNOME Software app
     - NB: GNOME Wayland session WILL NOT WORK! Because:
         - GNOME shell too old, no compatible extension available
+
+> [!IMPORTANT]
+> CentOS 7 is beyond end of life (June 30, 2024). Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The Toshy installer will do this automatically on an existing CentOS 7 system, and then refresh the `yum` and/or `dnf` cache(s) before continuing with the install.  
 
 - CentOS 7 (RHEL 7 clone) - Partial support:
 
