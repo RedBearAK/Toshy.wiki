@@ -24,6 +24,8 @@ The links below are also found in the sidebar on the right:
 
 [Supported Linux distros](https://github.com/RedBearAK/toshy/wiki/Supported-Linux-distros)
 
+[Toshifying a New Linux Application](https://github.com/RedBearAK/toshy/wiki/Toshifying-a-New-Linux-Application)
+
 [Using Fn key for emoji picker](https://github.com/RedBearAK/toshy/wiki/Using-Fn-key-for-emoji-picker)
 
 §
