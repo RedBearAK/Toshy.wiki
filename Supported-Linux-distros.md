@@ -63,8 +63,9 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Same info as the RHEL 9.x clones above
     - Tested with "Workstation" installer choice
 
-> [!IMPORTANT]
-> CentOS Stream 8 is beyond end of builds (May 31, 2024). Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The Toshy installer will do this automatically on an existing CentOS Stream 8 system, and then refresh the `yum` and/or `dnf` cache(s) before continuing with the install.  
+> [!IMPORTANT]  
+> CentOS Stream 8 is now beyond end of builds (May 31, 2024).  
+> Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS 7 system, and then refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
 
 - CentOS Stream 8 (RHEL upstream) - Partial support:
 
@@ -77,8 +78,9 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - NB: GNOME Wayland session WILL NOT WORK! Because:
         - GNOME shell too old, no compatible extension available
 
-> [!IMPORTANT]
-> CentOS 7 is beyond end of life (June 30, 2024). Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The Toshy installer will do this automatically on an existing CentOS 7 system, and then refresh the `yum` and/or `dnf` cache(s) before continuing with the install.  
+> [!IMPORTANT]  
+> CentOS 7 is now beyond end of life (June 30, 2024).  
+> Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS 7 system, and then refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
 
 - CentOS 7 (RHEL 7 clone) - Partial support:
 
@@ -88,8 +90,8 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Auto-start at login with systemd services not available
     - Cmd+Space (Alt+F1) shortcut must be assigned to app launcher menu
     - To manually start Toshy config from tray icon menu:
-        - "(Re)Start Toshy Script" option will start Toshy config
-        - "Stop Toshy Script" option will stop background Toshy config
+        - "(Re)Start Config-Only" option will start Toshy config
+        - "Stop Config-Only" option will stop background Toshy config
     - To manually start Toshy config from terminal:
         - Use `toshy-config-start` or `toshy-config-verbose-start`
         - Use `toshy-config-stop` to stop a background Toshy config
@@ -327,7 +329,7 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - Void doesn't use `systemd`, no Runit scripts provided
 
     - Options to start the manual keymapper config script:
-        - Tray icon menu: `Re/Start Toshy Script`
+        - Tray icon menu: `Re/Start Config-Only`
         - Terminal command: `nohup toshy-config-start &`
         - Runit service script to run terminal command
         - Put a desktop entry file in `~/.config/autostart`
