@@ -65,7 +65,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 > [!IMPORTANT]  
 > CentOS Stream 8 is now beyond end of builds (May 31, 2024).  
-> Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS 7 system, and then refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
+> Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `./prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS 7 system, and then will refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
 
 - CentOS Stream 8 (RHEL upstream) - Partial support:
 
@@ -80,7 +80,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 > [!IMPORTANT]  
 > CentOS 7 is now beyond end of life (June 30, 2024).  
-> Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS 7 system, and then refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
+> Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `./prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS 7 system, and then will refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
 
 - CentOS 7 (RHEL 7 clone) - Partial support:
 
