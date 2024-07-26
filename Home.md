@@ -18,6 +18,8 @@ The links below are also found in the sidebar on the right:
 
 [How to make file managers open new windows in home](https://github.com/RedBearAK/toshy/wiki/How-to-make-file-managers-open-new-windows-in-home)
 
+[Performance Improvement History](https://github.com/RedBearAK/toshy/wiki/Performance-Improvement-History)
+
 [Prep-Only and Unprivileged installs](https://github.com/RedBearAK/toshy/wiki/Prep-Only-and-Unprivileged-installs)
 
 [Repeating Keys Settings](https://github.com/RedBearAK/toshy/wiki/Repeating-Keys-Settings)
