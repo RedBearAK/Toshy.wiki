@@ -1,4 +1,4 @@
-I'll use this Wiki page to record the performance improvements I've been able to make to the config and the keymapper here, instead of continuing to fill up the README with new updates. 
+I'll use this Wiki page to record the performance improvements I've been able to make to the config and the keymapper, instead of continuing to fill up the README with new updates. 
 
 Performance started out really bad on older hardware, and even modern CPUs would have a core or thread saturated by the keymapper attempting to keep up with rapid typing. And there was a frequent "buffering" effect as key events built up in memory and couldn't come out fast enough. 
 
