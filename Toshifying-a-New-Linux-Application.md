@@ -48,7 +48,7 @@ xprop WM_CLASS _NET_WM_NAME WM_NAME
 
 After running the command the mouse cursor turns into a cross, and then you have to click on the window you want to identify. The attributes you asked for will appear in the terminal where you ran the command. 
 
-In Wayland environments it's not as easy, but if Toshy is compatible with the environment, you can see the context attributes if you use the `toshy-config-verbose-start` command in a terminal (leave the keyboard alone for a few seconds while the keymapper starts). Then to get it to show the context in the log, you have to use a shortcut that will get transformed, like `Shift+Cmd+Left_Brace` (left bracket key). This should produce a logging block like this (notice the bigger block with the indented list of keymap names): 
+In Wayland environments it's not as easy, but if Toshy is compatible with the environment, you can see the context attributes if you use the `toshy-debug` (verbose output) command in a terminal (leave the keyboard alone for a few seconds while the keymapper starts). Then to get it to show the context in the log, you have to use a shortcut that will get transformed, like `Shift+Cmd+Left_Brace` (left bracket key). This should produce a logging block like this (notice the bigger block with the indented list of keymap names): 
 
 ```
 (II) in LEFT_BRACE (press)

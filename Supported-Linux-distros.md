@@ -93,7 +93,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - "(Re)Start Config-Only" option will start Toshy config
         - "Stop Config-Only" option will stop background Toshy config
     - To manually start Toshy config from terminal:
-        - Use `toshy-config-start` or `toshy-config-verbose-start`
+        - Use `toshy-config-start` or `toshy-debug` (verbose output)
         - Use `toshy-config-stop` to stop a background Toshy config
 
 - Eurolinux 9.2 (RHEL clone)
@@ -224,7 +224,7 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
     - Preliminary support, no SysVinit services yet, so no auto-start.
     - Starting only the "config script" from the tray icon menu should work now.
-    - Use `toshy-config-start` or `toshy-config-verbose-start` for manual start.
+    - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
     - Only "rox-icewm" desktop verified/tested.
 
 - Debian 12 tested and can be made to work:
@@ -263,7 +263,7 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
     - Preliminary support, no SysVinit services yet, so no auto-start.
     - Starting only the "config script" from the tray icon menu should work now.
-    - Use `toshy-config-start` or `toshy-config-verbose-start` for manual start.
+    - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
     - Choosing advanced options and booting with `systemd` will work fine.
 
 - PeppermintOS (Debian-based)

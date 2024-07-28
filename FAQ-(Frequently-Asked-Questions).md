@@ -58,7 +58,13 @@ In X11/Xorg environments, run this in a terminal, then click with the "cross" mo
 xprop WM_CLASS _NET_WM_NAME
 ```
 
-In a Wayland environment where you know the app-specific remapping is otherwise working, run the Toshy manual config start "verbose" command and then use a shortcut that will be remapped (like `Shift+Cmd+Left_Brace` from the "General GUI" keymap), while the keyboard focus is on the window that is not being recognized:  
+In a Wayland environment where you know the app-specific remapping is otherwise working, run the Toshy manual config verbose debugging command, and then use a shortcut that will be remapped (like `Shift+Cmd+Left_Brace` from the "General GUI" keymap), while the keyboard focus is on the window that is not being recognized:  
+
+```sh
+toshy-debug
+```
+
+Or you can use this older, longer alias to do the same thing:  
 
 ```sh
 toshy-config-verbose-start
@@ -501,7 +507,7 @@ Or you can use the GUI startup settings panel your Linux desktop environment mig
 
 I don't recommend not having the tray icon available. Not all functions are replicated in the GUI "Toshy Preferences" app window, which doesn't have the keyboard type temporary override, the item to quickly open the config folder, and can't stop or (re)start the manual config option. When something is going wrong with the keymapper that somehow affects overall keyboard usage, the tray icon can be very helpful.  
 
-But if you are not having any problems with Toshy and don't have a habit of changing your config file, or you use the `toshy-config-verbose-start` command in a terminal for testing config changes before restarting the background services, it should be fine to disable the tray icon.  
+But if you are not having any problems with Toshy and don't have a habit of changing your config file, or you use the `toshy-debug` command in a terminal for testing config changes before restarting the background services, it should be fine to disable the tray icon.  
 
 ## How to re-enable autostarting the tray icon at login
 

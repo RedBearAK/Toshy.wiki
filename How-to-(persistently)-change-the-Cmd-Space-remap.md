@@ -35,6 +35,12 @@ Figure out which existing keymap is being used to remap Cmd+Space to something n
 Here is how to check which keymap is being used when you use Cmd+Space. Run the command below in a terminal, wait a few seconds for it to start up, and then use the Cmd+Space shortcut to see the debugging output that occurs. 
 
 ```sh
+toshy-debug
+```
+
+Or you can use this older, longer alias to do the same thing:  
+
+```sh
 toshy-config-verbose-start
 ```
 

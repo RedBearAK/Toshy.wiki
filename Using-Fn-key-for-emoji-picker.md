@@ -57,6 +57,12 @@ Like all the "General" keymaps at the end of the config file, this has the condi
 Once the changes from step 1 and step 2 are saved in the config file, test that no mistakes were made by using this command in the terminal: 
 
 ```sh
+toshy-debug
+```
+
+Or you can use this older, longer alias to do the same thing:  
+
+```sh
 toshy-config-verbose-start
 ```
 
