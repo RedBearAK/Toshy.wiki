@@ -433,7 +433,7 @@ Disable:
 gsettings set org.gnome.mutter overlay-key ''
 ```
 
-Enable/Re-enable:  
+Enable/Re-enable (lack of argument resets to `Super` key):  
 
 ```sh
 gsettings reset org.gnome.mutter overlay-key
