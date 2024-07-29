@@ -30,4 +30,6 @@ The links below are also found in the sidebar on the right:
 
 [Using Fn key for emoji picker](https://github.com/RedBearAK/toshy/wiki/Using-Fn-key-for-emoji-picker)
 
+[Wlroots Based Wayland Compositors](https://github.com/RedBearAK/toshy/wiki/Wlroots-Based-Wayland-Compositors)
+
 §
