@@ -55,10 +55,10 @@ override_context_method         = None
 
 As can be seen in the comments, change the `override_context_method` variable from `None` to `'wlroots'` in single or double quotes. This will cause the keymapper to try to use the `wlroots` window context method, once you save the config file and restart Toshy.  
 
-But, this will not work, until you run this command:  
+But, this will not work, until you run this command (if you're on Pop!_OS COSMIC, see next section below):  
 
 ```
-nohup toshy-wlroots-dbus-service &>1 >/dev/null &
+nohup toshy-wlroots-dbus-service >/dev/null 2>&1 &
 ```
 
 This will run the companion D-Bus service module in the background, which will bind to the protocol and receive events whenever the active window changes. The keymapper will then be able to query the D-Bus service, similar to how the GNOME and KDE Plasma Wayland solutions work.  
@@ -66,3 +66,13 @@ This will run the companion D-Bus service module in the background, which will b
 It is possible that much of this will change in the future.  
 
 If you are able to get this to work with any Wayland compositor besides `sway` and Hyprland, open an issue and let me know which compositor it was, and the version.  
+
+## Special Case: Pop!_OS COSMIC
+
+The same technique works with the new Pop!_OS COSMIC desktop environment, but required some different protocol specification files and different naming internally. So run the command below, instead of the one for normal `wlroots` above. 
+
+```
+nohup ~/.config/toshy/cosmic-dbus-service/toshy_cosmic_topl_info_dbus_svc.py >/dev/null 2>&1 &
+```
+
+This information will definitely change in the future (or even become entirely automated, like the current KDE Plasma solution).
