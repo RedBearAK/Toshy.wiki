@@ -4,11 +4,13 @@ Performance started out really bad on older hardware, and even modern CPUs would
 
 The buffering can still happen on really old CPUs, if the input is fast enough. But the overall performance has improved drastically during the last couple of months. 
 
+Using a Python script to estimate the actual equivalent words-per-minute of my "key mashing" testing, it came out to around 225-250 WPM. That's with me literally hitting keys as fast as I can, and including hitting the Space bar frequently to mimic natural word length variation. If you're in the 25-100 WPM typing speed range, the keymapper should currently handle that very well even on most older systems, and even with the relative complexity of Toshy's config file. A much simpler "barebones" type of config file will have much lower CPU usage than even the best results here. 
+
 ## Performance Improvement Updates
 
 ### **2024-07-25 UPDATE**: 
 
-Measurable improvement in performance again, by removing more resursive lists of conditions and replacing with static regex strings. On a 2007 Core 2 Duo MacBook the maximum CPU usage of the config at high rates of key input was ~10%, while normal typing was around 3%. A 4-core Intel J4125 now shows ~2%, and a 4c/8t Ryzen 3700u shows a max of 2.5%, with normal typing using less than 1%. 
+Measurable improvement in performance again, by removing more resursive lists of conditions and replacing with static regex strings. On a 2007 Core 2 Duo MacBook the maximum CPU usage of the config at high rates of key input was ~10%, while normal typing was around 3%. A 4-core Intel J4125 mini PC now shows ~2%, and a 4c/8t Ryzen 3700u laptop shows a forced maximum of ~2.5%, with normal typing using less than 1%. 
 
 ### **2024-07-05 UPDATE**: 
 
