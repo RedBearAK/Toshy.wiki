@@ -58,6 +58,7 @@ As can be seen in the comments, change the `override_context_method` variable fr
 But, this will not work, until you run this command (if you're on Pop!_OS COSMIC, see next section below):  
 
 ```
+source toshy-venv
 nohup toshy-wlroots-dbus-service >/dev/null 2>&1 &
 ```
 
@@ -72,6 +73,7 @@ If you are able to get this to work with any Wayland compositor besides `sway` a
 The same technique works with the new Pop!_OS COSMIC desktop environment, but required some different protocol specification files and different naming internally. So run the command below, instead of the one for normal `wlroots` above. 
 
 ```
+source toshy-venv
 nohup ~/.config/toshy/cosmic-dbus-service/toshy_cosmic_topl_info_dbus_svc.py >/dev/null 2>&1 &
 ```
 
