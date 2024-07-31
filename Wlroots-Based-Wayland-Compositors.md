@@ -9,6 +9,7 @@ The necessary protocol is `zwlr_foreign_toplevel_manager_v1`. Wayland compositor
 To try the `wlroots` window context method with your Wayland compositor, first check to see if the protocol is supported, by running this simple test script:  
 
 ```
+source toshy-venv
 ~/.config/toshy/wlroots-dev/check_for_toplevel_protocol.py
 ```
 
@@ -17,6 +18,7 @@ This should show all Wayland protocols implemented in your compositor, and show 
 Another script to try is:  
 
 ```
+source toshy-venv
 ~/.config/toshy/wlroots-dev/query_topl_mgmt_protocol.py
 ```
 
