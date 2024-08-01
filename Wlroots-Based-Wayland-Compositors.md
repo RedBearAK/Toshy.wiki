@@ -62,29 +62,13 @@ wlroots_compositors             = [
 
 As can be seen in the comments, add your compositor's name (as identified by `toshy-env`) to the `wlroots_compositors` list. This will cause the keymapper to try to use the `wlroots` window context method, once you save the config file and restart Toshy. As user reports come in, I'll add those that can be identified and confirmed to work into the keymapper provider class, so they will work without needing to be added to the list.  
 
-For now, this will not immediately work, until you run this command (if you're on Pop!_OS COSMIC, see next section below):  
+The companion D-Bus service should be running in the environment, if it's compatible. 
 
-```
-source toshy-venv
-nohup toshy-wlroots-dbus-service >/dev/null 2>&1 &
-```
-
-This will run the companion D-Bus service module in the background, which will bind to the protocol and receive events whenever anything about the active window info changes. The keymapper will then be able to query the D-Bus service, similar to how the GNOME and KDE Plasma Wayland solutions work.  
-
-It is possible that some or all of this will change in the future.  
-
-If you are able to get this to work with any Wayland compositor besides those listed down below, open an issue and let me know which compositor it was, and the version.  
+If you are able to get this `wlroots` method to work with any Wayland compositor besides those listed down below, open an issue and let me know which compositor it was, and the version.  
 
 ## Special Case: Pop!_OS COSMIC
 
-An almost identical window context method works with the new Pop!_OS COSMIC desktop environment, but required some different protocol specification files and different naming internally. So run the command below, instead of the one for normal `wlroots` above. The keymapper will automatically use an appropriate context provider internally, to talk to this D-Bus service. 
-
-```
-source toshy-venv
-nohup ~/.config/toshy/cosmic-dbus-service/toshy_cosmic_topl_info_dbus_svc.py >/dev/null 2>&1 &
-```
-
-This information will definitely change in the future (or even become entirely automated, like the current KDE Plasma solution).
+An almost identical window context method works with the new Pop!_OS COSMIC desktop environment, but required some different protocol specification files and different naming internally. The setup for this has now been automated, similar to the KDE Plasma context service that automatically runs when you're in Plasma. Toshy should work with COSMIC without any manual intervention. 
 
 ## List of Wayland compositors known to work with this method
 
