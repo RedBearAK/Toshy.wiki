@@ -2,9 +2,9 @@
 
 As noted briefly in the list of supported environments, there is now some preliminary support for certain Wayland compositors that are based on `wlroots`, with a number of caveats.  
 
-First, the compositor must have implemented a relatively recent protocol that provides access to a list of "toplevel" window object handles, their `app_id` (application class) and `title` (window name) values, and also provides "state" information. That makes it possible to tell which window is the currently focused/active window, which is what the keymapper needs in order to apply app-specific modmaps and keymaps. You only get a fraction of the full Toshy experience without the app-specific remaps functioning.  
+First, the compositor must have implemented a relatively recent protocol that provides access to a list of "toplevel" window object handles, their `app_id` (application class) and `title` (window name) values, and also provides "state" information. That makes it possible to tell which window is the currently focused/active window. This is what the keymapper needs in order to apply app-specific modmaps and keymaps. You only get a fraction of the full Toshy experience without the app-specific remaps functioning.  
 
-The necessary protocol is `zwlr_foreign_toplevel_manager_v1`. Wayland compositors like `sway` and Hyprland are known to support the protocol, but they already have other working methods for window context. So while those environments would work if you used the config override to declare `wlroots` as your desktop environment, there would be no benefit that I know of. Which other compositors based on `wlroots` might support this protocol is not known at this time.  
+The necessary protocol is `zwlr_foreign_toplevel_manager_v1`. Wayland compositors like `sway` and Hyprland are known to support the protocol, but they already have other working methods for window context. So while those environments would work if you used the config override to declare `wlroots` as your desktop environment, there would be no benefit that I know of. Which other compositors based on `wlroots` might support this protocol is not known at this time. But I'll start a list at the bottom.  
 
 To try the `wlroots` window context method with your Wayland compositor, first check to see if the protocol is supported, by running this simple test script:  
 
@@ -32,7 +32,7 @@ The config file is located here (and you can open the folder easily from the tra
 ~/.config/toshy/toshy_config.py
 ```
 
-Look for the marked slice, with the `env_overrides` tag. New installs of Toshy will have the `override_context_method` variable already in place, older installs will need the variable added manually to look like this:  
+Look for the marked slice, with the `env_overrides` tag. New installs of Toshy will have a `wlroots_compositors` variable already in place, older installs will need the variable added manually to look like this:  
 
 ```py
 ###################################################################################################
@@ -46,33 +46,38 @@ OVERRIDE_SESSION_TYPE           = None
 OVERRIDE_DESKTOP_ENV            = None
 OVERRIDE_DE_MAJ_VER             = None
 
-# For wlroots-based Wayland compositors, try using 'wlroots' here, like this:
-# override_context_method         = 'wlroots'
-# Compositor must implement `zwlr_foreign_toplevel_manager_unstable_v1` protocol
-override_context_method         = None
+wlroots_compositors             = [
+    # Comma-separated list of Wayland desktop environments or window managers
+    # that should try to use the 'wlroots' window context provider. Use the 
+    # 'DESKTOP_ENV' name that appears when running `toshy-env`. 
+    # 'obscurewm',
+    # 'unknownwm',
+
+]
+
 
 ###  SLICE_MARK_END: env_overrides  ###  EDITS OUTSIDE THESE MARKS WILL BE LOST ON UPGRADE
 ###################################################################################################
 ```
 
-As can be seen in the comments, change the `override_context_method` variable from `None` to `'wlroots'` in single or double quotes. This will cause the keymapper to try to use the `wlroots` window context method, once you save the config file and restart Toshy.  
+As can be seen in the comments, add your compositor's name (as identified by `toshy-env`) to the `wlroots_compositors` list. This will cause the keymapper to try to use the `wlroots` window context method, once you save the config file and restart Toshy. As user reports come in, I'll add those that can be identified and confirmed to work into the keymapper provider class, so they will work without needing to be added to the list.  
 
-But, this will not work, until you run this command (if you're on Pop!_OS COSMIC, see next section below):  
+For now, this will not immediately work, until you run this command (if you're on Pop!_OS COSMIC, see next section below):  
 
 ```
 source toshy-venv
 nohup toshy-wlroots-dbus-service >/dev/null 2>&1 &
 ```
 
-This will run the companion D-Bus service module in the background, which will bind to the protocol and receive events whenever the active window changes. The keymapper will then be able to query the D-Bus service, similar to how the GNOME and KDE Plasma Wayland solutions work.  
+This will run the companion D-Bus service module in the background, which will bind to the protocol and receive events whenever anything about the active window info changes. The keymapper will then be able to query the D-Bus service, similar to how the GNOME and KDE Plasma Wayland solutions work.  
 
-It is possible that much of this will change in the future.  
+It is possible that some or all of this will change in the future.  
 
-If you are able to get this to work with any Wayland compositor besides `sway` and Hyprland, open an issue and let me know which compositor it was, and the version.  
+If you are able to get this to work with any Wayland compositor besides those listed down below, open an issue and let me know which compositor it was, and the version.  
 
 ## Special Case: Pop!_OS COSMIC
 
-The same technique works with the new Pop!_OS COSMIC desktop environment, but required some different protocol specification files and different naming internally. So run the command below, instead of the one for normal `wlroots` above. 
+An almost identical window context method works with the new Pop!_OS COSMIC desktop environment, but required some different protocol specification files and different naming internally. So run the command below, instead of the one for normal `wlroots` above. The keymapper will automatically use an appropriate context provider internally, to talk to this D-Bus service. 
 
 ```
 source toshy-venv
@@ -80,3 +85,10 @@ nohup ~/.config/toshy/cosmic-dbus-service/toshy_cosmic_topl_info_dbus_svc.py >/d
 ```
 
 This information will definitely change in the future (or even become entirely automated, like the current KDE Plasma solution).
+
+## List of Wayland compositors known to work with this method
+
+- Hyprland
+- Niri
+- Qtile
+- sway
