@@ -100,7 +100,7 @@ keymap("User hardware keys", {
 
 }, when = lambda ctx:
     cnfg.screen_has_focus and
-    matchProps(not_lst=remotes_lod)(ctx)
+    matchProps(not_clas=remoteStr)(ctx)
 )
 
 
@@ -181,7 +181,7 @@ In this case, it doesn't need `(ctx)` after it, because the "callable" given to 
 ```py
 when = lambda ctx:
     cnfg.screen_has_focus and
-    matchProps(not_lst=remotes_lod)(ctx)
+    matchProps(not_clas=remoteStr)(ctx)
 ```
 
 That extra `(ctx)` has to come after the usage of _any_ function like `matchProps()` inside a `lambda` in this argument, because the context object is actually only given to the `lambda` function (the outer callable), and then we have to pass the reference to that object on to other functions used inside the `lambda`. If you leave the extra `(ctx)` off any function call inside the `lambda`, the conditional won't work, or will produce an error. 
@@ -191,7 +191,7 @@ For clarity, the context object is only represented by `ctx` here because that's
 ```py
 when = lambda the_lambda_parameter_name:
     cnfg.screen_has_focus and
-    matchProps(not_lst=remotes_lod)(the_lambda_parameter_name)
+    matchProps(not_clas=remoteStr)(the_lambda_parameter_name)
 ```
 
 In Kinto's config (where Toshy's config came from) you might see usage of `ctx` when calling on its attributes, like `ctx.wm_class == "some-app"`, but these are also just naming conventions within each `lambda ctx:` wrapper that handles those conditional expressions. I was confused about this for a long time. 

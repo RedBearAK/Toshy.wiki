@@ -40,7 +40,7 @@ keymap("User hardware keys", {
 
 }, when = lambda ctx:
     cnfg.screen_has_focus and
-    matchProps(not_lst=remotes_lod)(ctx)
+    matchProps(not_clas=remoteStr)(ctx)
 )
 
 keymap("User overrides: Nautilus", {
@@ -75,7 +75,7 @@ keymap("User hardware keys", {
 
 }, when = lambda ctx:
     cnfg.screen_has_focus and
-    matchProps(not_lst=remotes_lod)(ctx)
+    matchProps(not_clas=remoteStr)(ctx)
 )
 
 keymap("User overrides: Nautilus", {
@@ -120,7 +120,7 @@ keymap("User hardware keys", {
 
 }, when = lambda ctx:
     cnfg.screen_has_focus and
-    matchProps(not_lst=remotes_lod)(ctx)
+    matchProps(not_clas=remoteStr)(ctx)
 )
 
 if DESKTOP_ENV == 'gnome':

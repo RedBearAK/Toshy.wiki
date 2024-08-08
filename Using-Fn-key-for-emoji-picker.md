@@ -22,7 +22,7 @@ The example below is using the editable "slice" found in recent versions of the 
 multipurpose_modmap("User override: Fn is F19 or Fn", {
     Key.KEY_FN:                  [Key.F19, Key.KEY_FN]     # Let Fn be F19 for modifier-only shortcut
 }, when = lambda ctx:
-    matchProps(not_lst=remotes_lod)(ctx) )
+    matchProps(not_clas=remoteStr)(ctx) )
 
 ###  SLICE_MARK_END: user_custom_modmaps  ###  EDITS OUTSIDE THESE MARKS WILL BE LOST ON UPGRADE
 ###################################################################################################
@@ -44,7 +44,7 @@ In the example below we will use the `user_apps` editable slice to add a custom 
 keymap("User overrides: GNOME", {
     C("F19"): C("C-Semicolon"),      # Custom remap for Fn to open emoji picker in GNOME
 }, when = lambda ctx: 
-        matchProps(not_lst=remotes_lod)(ctx) and 
+        matchProps(not_clas=remoteStr)(ctx) and 
         DESKTOP_ENV == 'gnome'
 )
 
@@ -96,7 +96,7 @@ This keymap should do the job for Plasma:
 keymap("User overrides: KDE Plasma", {
     C("F19"): C("Super-Dot"),      # Custom remap for Fn to open Emoji Selector app in KDE Plasma
 }, when = lambda ctx: 
-        matchProps(not_lst=remotes_lod)(ctx) and 
+        matchProps(not_clas=remoteStr)(ctx) and 
         DESKTOP_ENV == 'kde'
 )
 
@@ -148,14 +148,14 @@ GTK_emoji_picker_apps_lod = [
 keymap("User overrides: GNOME", {
     C("F19"): C("C-Semicolon"),     # Custom remap for Fn to open emoji picker in GNOME/GTK apps
 }, when = lambda ctx: 
-        matchProps(not_lst=remotes_lod)(ctx) and 
+        matchProps(not_clas=remoteStr)(ctx) and 
         ( DESKTOP_ENV == 'gnome' or matchProps(lst=GTK_emoji_picker_apps_lod)(ctx) )
 )
 
 keymap("User overrides: KDE Plasma", {
     C("F19"): C("Super-Dot"),       # Custom remap for Fn to open Emoji Selector app in KDE Plasma
 }, when = lambda ctx: 
-        matchProps(not_lst=remotes_lod)(ctx) and 
+        matchProps(not_clas=remoteStr)(ctx) and 
         DESKTOP_ENV == 'kde'
 )
 
@@ -184,14 +184,14 @@ keymap("User overrides: GTK emoji picker apps", {
 keymap("User overrides: GNOME", {
     C("F19"): C("C-Semicolon"),     # Custom remap for Fn to open emoji picker in GNOME desktop
 }, when = lambda ctx: 
-        matchProps(not_lst=remotes_lod)(ctx) and 
+        matchProps(not_clas=remoteStr)(ctx) and 
         DESKTOP_ENV == 'gnome'
 )
 
 keymap("User overrides: KDE Plasma", {
     C("F19"): C("Super-Dot"),       # Custom remap for Fn to open Emoji Selector app in KDE Plasma
 }, when = lambda ctx: 
-        matchProps(not_lst=remotes_lod)(ctx) and 
+        matchProps(not_clas=remoteStr)(ctx) and 
         DESKTOP_ENV == 'kde'
 )
 
