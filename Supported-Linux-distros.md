@@ -102,6 +102,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
 
+- Oreon Lime R2 (AlmaLinux-based)
+
+    - Tested with "Standard" ISO
+    - Standard GNOME session [requires `Xremap` shell extension](https://github.com/RedBearAK/toshy#requirements)
+
 - RHEL and RHEL clones not listed should be supportable
 
     - Red Hat Enterprise Linux itself? Probably.
