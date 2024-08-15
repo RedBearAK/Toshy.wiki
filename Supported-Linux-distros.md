@@ -135,7 +135,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - KDE desktop works (X11/Xorg or Wayland)
     - Other desktop choices should work, if session is X11/Xorg
 
-# OpenMandriva (Descended from Mandriva, Mandrake)
+# OpenMandriva (Descendant of Mandrake, uses DNF/RPM)
 
 - OpenMandriva ROME 2023/2024 (rolling release variant)
 
