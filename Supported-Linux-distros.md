@@ -8,31 +8,34 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Reported working by user (See Toshy issue #98)
 
-- Fedora 38/39/40 (upstream of CentOS Stream and RHEL)
+- Fedora 38/39/40/41 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
-    - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
-    - KDE Plasma variant works (X11/Xorg or Wayland session)
+    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - KDE Plasma spin works (X11/Xorg or Wayland session)
+    - COSMIC works (using `ryanabx` COPR repo)
     - Sway spin variant works
     - Hyprland works (using JaKooLit Fedora-Hyprland setup script)
-    - Other spins like Cinnamon, Budgie should work fine
+    - Cinnamon works (X11/Xorg or Wayland session)
+    - Other spins like Budgie, i3 should work as well
 
-- Nobara 38 (Fedora-based)
+- Nobara 38/39/40 (Fedora-based)
 
     - Tested the usual GNOME desktop variant (X11/Xorg and Wayland)
     - Many Toshy dependencies are pre-installed on Nobara
-    - Nobara pre-installs the Extension Manager app. Nice!
+    - Nobara pre-installs the `Extension Manager` app. Nice!
     - Enable the AppIndicator extension (pre-installed) for tray icon
-    - Install an extension from [**Requirements**](https://github.com/RedBearAK/toshy#requirements) if using Wayland+GNOME
+    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
 - Silverblue/Kinoite 38/39/40 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- Ultramarine Linux 38/39 (Fedora-based)
+- Ultramarine Linux 38/39/40 (Fedora-based)
 
-    - Ultramarine GNOME tested (Wayland session requires extension)
+    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - KDE Plasma, Budgie, Xfce ISOs should all work
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
