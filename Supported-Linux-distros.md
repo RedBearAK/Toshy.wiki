@@ -155,20 +155,20 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Desktop is Enlightenment
     - Install package `xapp` to remove some errors from log
 
-- Feren OS 2023.04 (Ubuntu LTS variant)
-
-    - Current base is Ubuntu 20.04 LTS
-    - Desktop is KDE Plasma 5.25.x
-
 - elementary OS 7.0/7.1 (Ubuntu-based)
 
     - Tray icons are not supported in Pantheon desktop
 
-- KDE Neon (based on Ubuntu LTS releases)
+- Feren OS 2023.04 (Ubuntu LTS-based)
+
+    - Current base is Ubuntu 20.04 LTS
+    - Desktop is KDE Plasma 5.25.x
+
+- KDE Neon (Ubuntu LTS-based)
 
     - X11/Xorg or Wayland+Plasma session
 
-- Linux Mint 21.1/21.2/21.3 (Ubuntu-based)
+- Linux Mint 21.1/21.2/21.3/22.0 (Ubuntu-based)
 
     - Cinnamon desktop (X11/Xorg or Wayland)
     - Xfce desktop (X11/Xorg only)
@@ -176,7 +176,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - All desktops can be installed on the same Mint system:
     - `sudo apt install mint-meta-mate mint-meta-xfce mint-meta-cinnamon`
 
-- Pop!_OS 22.04 LTS (Ubuntu-based)
+- Pop!_OS 22.04/24.04 LTS (Ubuntu LTS-based)
 
     - X11/Xorg or Wayland+GNOME (requires extension)
 
@@ -184,42 +184,42 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Desktop is Xfce/Unicorn (X11/Xorg)
 
-- Tuxedo OS 1/2 (Ubuntu LTS variant)
+- Tuxedo OS 1/2/3 (Ubuntu LTS-based)
 
     - X11/Xorg
     - KDE Plasma desktop
 
 - Ubuntu official variants tested:
 
-    - Ubuntu 22.04/23.04/23.10
-        - X11/Xorg or Wayland+GNOME (requires extension)
-    - Kubuntu 22.04/23.04/23.10
+    - Kubuntu 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+Plasma
-    - Xubuntu 23.04/23.10
+    - Lubuntu 23.04/23.10/24.04
         - X11/Xorg only
-    - Lubuntu 23.04/23.10
+    - Ubuntu 22.04/23.04/23.10/24.04
+        - X11/Xorg or Wayland+GNOME (requires extension)
+    - Ubuntu Budgie 23.04/24.04
         - X11/Xorg only
-    - Ubuntu Unity 23.10
-        - X11/Xorg only
-    - Ubuntu Budgie 23.04
-        - X11/Xorg only
-    - Ubuntu Kylin 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
+    - Ubuntu Unity 23.10/24.04
         - X11/Xorg only
     - Ubuntu Kylin 23.10 - **_NOT WORKING!_**
         - **_PACKAGE CONFLICT IN REPO_**
         - X11/Xorg only
-
-- Zorin OS 17/17.1 Core/Lite (Ubuntu-based)
-
-    - X11/Xorg or Wayland+GNOME (requires extension)
-    - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
-    - GNOME Shell is version 43.x, any extension should work now
+    - Ubuntu Kylin 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
+        - X11/Xorg only
+    - Xubuntu 23.04/23.10/24.04
+        - X11/Xorg only
 
 - Zorin OS 16.2/16.3 Core/Lite (Ubuntu-based)
 
     - X11/Xorg or Wayland+GNOME (requires extension)
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
+
+- Zorin OS 17/17.1 Core/Lite (Ubuntu-based)
+
+    - X11/Xorg or Wayland+GNOME (requires extension)
+    - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - GNOME Shell is version 43.x, any extension should work now
 
 ## Ubuntu Kylin issues
 
