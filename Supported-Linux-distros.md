@@ -112,8 +112,9 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 - RHEL and RHEL clones not listed should be supportable
 
-    - Red Hat Enterprise Linux itself? Probably.
-    - Try `./setup_toshy.py --override-distro=almalinux` or `=rhel`
+    - Red Hat Enterprise Linux itself? Seems to work.
+    - For others, try:
+    - `./setup_toshy.py install --override-distro=rhel`
 
 # openSUSE (RPM-based packaging system)
 
