@@ -6,7 +6,23 @@ Copy and paste this into a terminal for a one-command install:
 URL="https://github.com/RedBearAK/toshy/archive/refs/heads/main.zip" && FN="toshy_$(date +%Y%m%d_%H%M)" && cd ~/Downloads && (curl -L "$URL" -o "$FN.zip" || wget "$URL" -O "$FN.zip" || { echo "Download failed."; exit 1; }) && mkdir -p "$FN" && unzip -o "$FN.zip" -d "$FN" || { echo "Extract failed. No unzip command?"; exit 1; } && cd "$FN/toshy-main" && (./setup_toshy.py install || echo "Setup script execution failed.")
 ```
 
-This doesn't give you a chance to use any of the installer options, but if it doesn't work you can still re-run the downloaded installer again with appropriate options. See below for details about what the command does. 
+Or, here is the same command using backslashes to separate it into different lines:
+
+```sh
+URL="https://github.com/RedBearAK/toshy/archive/refs/heads/main.zip" && \
+FN="toshy_$(date +%Y%m%d_%H%M)" && \
+cd ~/Downloads && \
+(curl -L "$URL" -o "$FN.zip" || \
+ wget "$URL" -O "$FN.zip" || \
+ { echo "Download failed."; exit 1; }) && \
+mkdir -p "$FN" && \
+unzip -o "$FN.zip" -d "$FN" || \
+{ echo "Extract failed. No unzip command?"; exit 1; } && \
+cd "$FN/toshy-main" && \
+(./setup_toshy.py install || echo "Setup script execution failed.")
+```
+
+This single command doesn't give you a chance to use any of the installer options, but if it doesn't work you can still re-run the downloaded installer again with appropriate options. See below for details about what each part of the command does. 
 
 ## Explanation of the command sections
 
