@@ -209,8 +209,9 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Xubuntu 23.04/23.10/24.04
         - X11/Xorg only
 
-- Zorin OS 16.2/16.3 Core/Lite (Ubuntu-based)
+- Zorin OS 16.2/16.3 Core/Lite (Ubuntu-based) - **_NOT WORKING!_**
 
+    - **_BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION_**
     - X11/Xorg or Wayland+GNOME (requires extension)
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
