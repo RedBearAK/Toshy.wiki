@@ -206,7 +206,17 @@ The Toshy tray icon menu should have a submenu labeled "Keyboard Type", where yo
 
 ### Permanent keyboard type override
 
-Use the verbose manual config command below, and look for lines with `KB_TYPE:` to see your keyboard device name, as seen by the keymapper and the function that tries to identify the keyboard type. You can also find it in the list output from the terminal command `toshy-devices`.  
+Use the verbose manual config debugging command below, and look for lines with `KB_TYPE:` to see your keyboard device name, as seen by the keymapper and the function that tries to identify the keyboard type. You can also find it in the list output from the terminal command `toshy-devices`.  
+
+```
+toshy-debug
+```
+
+Older installs of Toshy may not have that command, but will have the equivalent alias:  
+
+```
+toshy-config-verbose-start
+```
 
 You can then take the device name and add it to this Python "dictionary" structure. You will find this within a set of special markers in the config file that will ensure the change will get retained when re-installing or upgrading Toshy:  
 
