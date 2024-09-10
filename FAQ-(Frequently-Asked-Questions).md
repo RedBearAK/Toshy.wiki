@@ -263,7 +263,7 @@ or...
 . ~/.bashrc
 ```
 
-(The dot at the beginning is the equivalent of `source`.)  
+(The dot and space at the beginning is the equivalent of the `source` command.)  
 
 Which RC file you need to `source` depends on your shell.  
 
