@@ -193,18 +193,22 @@ There is an `include()` function in `xwaykeyz/keyszer` that theoretically would 
 
 ## My keyboard is not recognized as the correct type
 
+Sometimes, mostly with keyboards that are not made by Apple but are made for use primarily with Macs, the keyboard will get misidentified as the incorrect type, so the virtualized `Option/Alt` and `Command` modifiers will seem to be in the "wrong" place. Follow the procedures below to fix that. There's a temporary fix (in the tray icon menu) and then a permanent fix (in the config file). Should only take a couple of minutes to deal with the issue.  
+
+For a switchable "universal" keyboard with both Mac and Windows modes, see the next FAQ entry for my recommendation on that.  
+
 > [!NOTE]  
 > If you have this problem, please submit an issue report about it. In some cases the device name can be added to the default Toshy config so that it will work correctly for all future installs.  
 
-**NEW UPDATE:** Temporary override feature implemented
+### Temporary keyboard type override
 
-The Toshy tray icon menu should now show a submenu labeled "Keyboard Type", where you can choose to change the setting from the default "Auto-Adapt" option to one of the available keyboard types, statically overriding the keyboard type. This will apply to all devices and **_disable_** Toshy's ability to adapt to different keyboard types on-the-fly, and is only meant as a **_temporary_** convenience for getting the keyboard to work correctly while you perform the main custom override (see below) for the specific device that is being misidentified.  
+The Toshy tray icon menu should have a submenu labeled "Keyboard Type", where you can choose to change the setting from the default "Auto-Adapt" option to one of the available static keyboard types, overriding the automatic detection of keyboard type. This will apply to all devices and **_completely disable_** Toshy's ability to adapt to different keyboard types on-the-fly. This override is only meant as a **_temporary_** convenience for getting the keyboard modifiers to work correctly while you perform the main custom override (see below) for the specific device that is being misidentified.  
 
-**UPDATE:** Override the keyboard type for a device in config
+### Permanent keyboard type override
 
 Use the verbose manual config command below, and look for lines with `KB_TYPE:` to see your keyboard device name, as seen by the keymapper and the function that tries to identify the keyboard type. You can also find it in the list output from the terminal command `toshy-devices`.  
 
-You can then take the device name and add it to this Python dictionary between special markers in the config file that will ensure the change will get retained when re-installing or upgrading Toshy:  
+You can then take the device name and add it to this Python "dictionary" structure. You will find this within a set of special markers in the config file that will ensure the change will get retained when re-installing or upgrading Toshy:  
 
 ```py
 keyboards_UserCustom_dct = {
@@ -215,7 +219,7 @@ keyboards_UserCustom_dct = {
 }
 ```
 
-This will force the keyboard to be treated as the 'type' you put after the colon.  
+This will cause that specific keyboard device to be treated as the type you placed after the colon.  
 
 ## My keyboard is a switchable Windows/Mac "universal" model
 
