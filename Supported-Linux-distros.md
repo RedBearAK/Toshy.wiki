@@ -118,7 +118,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # openSUSE (RPM-based packaging system)
 
-- openSUSE Leap 15.5/15.6 (SLES-based, fixed release) **_WORKING!_**
+- openSUSE Leap 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
 
     - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE desktop works (X11/Xorg or Wayland)
