@@ -39,7 +39,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- AlmaLinux 9.3 (RHEL compatible)
+- AlmaLinux 9.3/9.4/9.5 (RHEL compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
