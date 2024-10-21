@@ -8,7 +8,7 @@ Perhaps someone with a lot of knowledge could eventually turn this into a proper
 
 ## Components involved
 
-1. Map of distro type to list of distro IDs
+1. Map of general distro type to list of specific distro IDs
     - Examples of distro groups: 'fedora-based', 'arch-based'
     - Examples of IDs: 'fedora', 'debian', 'manjaro'
 
@@ -43,7 +43,7 @@ So to add support for a completely new distro type that uses a different package
 
 1. Add the new sub-function into the "dispatcher" (`pkg_mgr_dispatch_map`) dictionary structure, so that when the distro ID is found within one of the package manager distro ID lists, the correct sub-function gets called to do the installing of the packages. (Caveat: Make sure same the distro ID is not found in multiple distro groups, which could lead to the wrong package manager getting called.)
 
-1. Test the installer script on a fresh install of the new distro type, in a virtual machine where you have a "clean" snapshot that you can revert to, until you are certain the new additions to the installer script results in not install errors and a fully working setup of Toshy. 
+1. Test the installer script on a fresh install of the new distro type, in a virtual machine where you have a "clean" snapshot that you can revert to, until you are certain the new additions to the installer script results in no install errors and a fully working setup of Toshy. 
 
 1. Submit a pull request (on the `dev_beta` branch if possible) if you think you've got it working for a new distro type. 
 
@@ -51,4 +51,4 @@ So to add support for a completely new distro type that uses a different package
 
 Because of this logical modularity, I was able to add support for distros like Void Linux and openSUSE Aeon/Kalpa after just a few hours in each case. 
 
-The main difficulty on something fundamentally different from all existing supported distro types is just figuring out the different package names. This usually involves a lot of googling error messages and getting one of the AI LLMs to produce some wild guesses on replacement package names that might fix those errors on the specific distro type. 
+The main difficulty on something fundamentally different from all existing supported distro types is just figuring out the different package names. This usually involves a lot of googling error messages and getting one of the A.I. LLMs to produce some wild guesses on replacement package names that might fix those errors on the specific distro type. 
