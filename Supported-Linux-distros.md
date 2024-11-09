@@ -184,10 +184,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Desktop is Xfce/Unicorn (X11/Xorg)
 
-- Tuxedo OS 1/2/3 (Ubuntu LTS-based)
+- Tuxedo OS 1/2/3/4 (Ubuntu LTS-based)
 
-    - X11/Xorg
-    - KDE Plasma desktop
+    - X11/Xorg is the default for Tuxedo installer
+    - Wayland available in "Advanced" installer options
+    - KDE Plasma desktop is the Tuxedo default/primary
 
 - Ubuntu official variants tested:
 
