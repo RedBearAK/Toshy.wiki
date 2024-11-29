@@ -155,9 +155,10 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Desktop is Enlightenment
     - Install package `xapp` to remove some errors from log
 
-- elementary OS 7.0/7.1 (Ubuntu-based)
+- elementary OS 7.0/7.1/8 (Ubuntu-based)
 
     - Tray icons are not supported in Pantheon desktop
+    - Wayland ("Secure") and X11/Xorg ("Classic") sessions supported
 
 - Feren OS 2023.04 (Ubuntu LTS-based)
 
