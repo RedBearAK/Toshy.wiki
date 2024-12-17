@@ -69,11 +69,15 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 - CentOS Stream 10 (RHEL 10 upstream)
 
-    - Problems I encountered in testing: 
+    - Problems I encountered in testing CentOS Stream 10: 
     - On a fresh system I had no ability to install a web browser
     - See alternative install method: [One-liner install command](https://github.com/RedBearAK/toshy/wiki/How-to-install-Toshy-with-a-single-command)
-    - Repo issues may require manually installing package list with `--nobest`
-    - If using `--nobest` was necessary, use: `./setup_toshy.py install --skip-native` to complete the Toshy install.
+    - Another alternative install method:
+    - Set up Flathub repo:
+    - `flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
+    - Then install Firefox and Extension Manager from Flathub:
+    - `flatpak install firefox extensionmanager`
+    - Download and install from Toshy zip the usual way
     - Wayland+GNOME requires 3rd-party shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
 - CentOS Stream 9 (RHEL 9 upstream)
