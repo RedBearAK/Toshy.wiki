@@ -4,7 +4,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Fedora and Fedora Variants
 
-- Fedora Asahi Remix 39 (Fedora for Apple Silicon Macs)
+- Fedora Asahi Remix 39/40/41 (Fedora for Apple Silicon Macs)
 
     - Reported working by user (See Toshy issue #98)
 
@@ -19,7 +19,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Cinnamon works (X11/Xorg or Wayland session)
     - Other spins like Budgie, i3 should work as well
 
-- Nobara 38/39/40 (Fedora-based)
+- Nobara 38/39/40/41 (Fedora-based)
 
     - Tested the usual GNOME desktop variant (X11/Xorg and Wayland)
     - Many Toshy dependencies are pre-installed on Nobara
@@ -27,32 +27,38 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Enable the AppIndicator extension (pre-installed) for tray icon
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- Silverblue/Kinoite/Bazzite 38/39/40 (Fedora-based immutables)
+- Silverblue/Kinoite/Bazzite 38/39/40/41 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- Ultramarine Linux 38/39/40 (Fedora-based)
+- Ultramarine Linux 38/39/40/41 (Fedora-based)
 
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE Plasma, Budgie, Xfce ISOs should all work
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- AlmaLinux 9.3/9.4/9.5 (RHEL compatible)
+- AlmaLinux/Rocky Linux/Eurolinux 10 (RHEL 10 clones/compatibles)
+
+    - Tested on "Workstation" installer choice
+    - Wayland appears to be the only session type now
+    - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+
+- AlmaLinux 9.3/9.4/9.5 (RHEL 9 compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
     - Some non-default (but official) repos like CRB will be enabled
 
-- [ AlmaLinux | Rocky Linux ] 9.2 (RHEL clones)
+- [ AlmaLinux | Rocky Linux ] 9.2 (RHEL 9 clones)
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested (Wayland session requires extension)
     - KDE Plasma desktop tested (Wayland session supported)
     - Some non-default (but official) repos like CRB will be enabled
 
-- AlmaLinux 8.8 (RHEL clone) - Partial support:
+- AlmaLinux 8.8 (RHEL 8 clone) - Partial support:
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested, X11/Xorg session only
@@ -60,6 +66,15 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - GNOME is old, no compatible Shell extension available
     - Install AppIndicator extension from the Software app
     - RHEL 8.x and clones probably also work in a similar manner
+
+- CentOS Stream 10 (RHEL 10 upstream)
+
+    - Problems I encountered in testing: 
+    - On a fresh system I had no ability to install a web browser
+    - See alternative install method: [One-liner install command](https://github.com/RedBearAK/toshy/wiki/How-to-install-Toshy-with-a-single-command)
+    - Repo issues may require manually installing package list with `--nobest`
+    - If using `--nobest` was necessary, use: `./setup_toshy.py install --skip-native` to complete the Toshy install.
+    - Wayland+GNOME requires 3rd-party shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
 - CentOS Stream 9 (RHEL 9 upstream)
 
@@ -70,7 +85,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 > CentOS Stream 8 is now beyond end of builds (May 31, 2024).  
 > Red Hat has disabled the `mirrorlist.centos.org` URL, so in order to install anything, the repo files have to be updated to change the URLs to point to the CentOS Vault. The `./prep_centos_before_setup.sh` shell script will do this automatically on an existing CentOS Stream 8 system, and then will refresh the `yum` and/or `dnf` cache(s). Run the main Toshy setup afterward.  
 
-- CentOS Stream 8 (RHEL upstream) - Partial support:
+- CentOS Stream 8 (RHEL 8 upstream) - Partial support:
 
     - Tested with "Workstation" installer choice (GNOME)
     - Auto-start with systemd user services works (unlike CentOS 7)
@@ -99,13 +114,13 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Use `toshy-config-start` or `toshy-debug` (verbose output)
         - Use `toshy-config-stop` to stop a background Toshy config
 
-- Eurolinux 9.2 (RHEL clone)
+- Eurolinux 9.2 (RHEL 9 clone)
 
     - Tested with "Server with GUI" installer choice
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
 
-- Oreon Lime R2 (AlmaLinux-based)
+- Oreon Lime R2 (AlmaLinux 9.x-based)
 
     - Tested with "Standard" ISO
     - Standard GNOME session [requires `Xremap` shell extension](https://github.com/RedBearAK/toshy#requirements)
