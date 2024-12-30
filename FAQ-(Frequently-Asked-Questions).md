@@ -206,7 +206,7 @@ The Toshy tray icon menu should have a submenu labeled "Keyboard Type", where yo
 
 ### Permanent keyboard type override
 
-Use the verbose manual config debugging command below, and look for lines with `KB_TYPE:` to see your keyboard device name, as seen by the keymapper and the function that tries to identify the keyboard type. You can also find it in the list output from the terminal command `toshy-devices`.  
+Use the verbose manual config debugging command below, and look for lines with `KBTYPE:` to see your keyboard device name, as seen by the keymapper and the function that tries to identify the keyboard type. You can also find it in the list output from the terminal command `toshy-devices`.  
 
 ```
 toshy-debug
