@@ -642,3 +642,5 @@ https://github.com/RedBearAK/toshy/wiki/How-to-make-file-managers-open-new-windo
 ## Have another question?...
 
 If you have a question that isn't answered here, submit an issue. I'll add more items to the FAQ as they become "commonly asked". Or in some cases I'll add a new Wiki page. 
+
+§
