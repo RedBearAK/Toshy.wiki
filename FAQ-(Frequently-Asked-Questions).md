@@ -92,6 +92,8 @@ To get back to using the background Toshy services if you've run any of the "man
 toshy-services-restart
 ```
 
+◊  
+
 ## Repeating Keys Keep Going After Release
 
 **IMPORTANT UPDATE FOR THIS FAQ ENTRY:**
@@ -116,11 +118,15 @@ Some DEs have a nice control panel interface for setting the repeat rate, in a w
 
 A good repeat rate that should keep the input system from overwhelming the keymapper with repeating keystrokes is around 10 to 20 characters per second (cps).  
 
+◊  
+
 ## How do I enable palm rejection for the virtual keyboard?
 
 If you're having any issues with a laptop apparently not disabling the trackpad while typing, but only while using Toshy, that may be happening because the system is not recognizing the virtual keyboard the keymapper creates as an internal keyboard device. You can try the solution in the Wiki article at the link below, provided by a Toshy user who figured out how to mark the virtual keyboard as an internal device with `libinput`, which should fix the problem. 
 
 https://github.com/RedBearAK/toshy/wiki/How-to-enable-palm-rejection-on-virtual-keyboard
+
+◊  
 
 ## What happened to my customizations of the config?!
 
@@ -191,6 +197,8 @@ I will be trying to work on doing a more automatic copying/merging of existing u
 
 There is an `include()` function in `xwaykeyz/keyszer` that theoretically would allow separate files to be part of the config, but due to the dynamic nature of the config file, and how it gets loaded by the keymapper, I had a lot of issues trying to use that method to solve this problem.  
 
+◊  
+
 ## My keyboard is not recognized as the correct type
 
 Sometimes, mostly with keyboards that are not made by Apple but are made for use primarily with Macs, the keyboard will get misidentified as the incorrect type, so the virtualized `Option/Alt` and `Command` modifiers will seem to be in the "wrong" place. Follow the procedures below to fix that. There's a temporary fix (in the tray icon menu) and then a permanent fix (in the config file). Should only take a couple of minutes to deal with the issue.  
@@ -231,11 +239,15 @@ keyboards_UserCustom_dct = {
 
 This will cause that specific keyboard device to be treated as the type you placed after the colon.  
 
+◊  
+
 ## My keyboard is a switchable Windows/Mac "universal" model
 
 I'm going to recommend that such keyboards be placed in the "Windows" mode. Most such keyboards won't be automatically identified as an "Apple" keyboard by Toshy (mostly because the device name won't contain "Apple") so things will probably work best if you just leave it in "Windows" mode and let Toshy deal with remapping the modifiers.  
 
 If that doesn't work out well, you'll need to add it to the custom dictionary described in the FAQ entry above to force the device to be identified as an "Apple" keyboard type, and try to use it in the Mac-compatibility mode.  
+
+◊  
 
 ## Terminal/CLI/Shell commands missing/unavailable
 
@@ -268,6 +280,8 @@ or...
 Which RC file you need to `source` depends on your shell.  
 
 In the case that the path was already added to the RC file, another way of getting a new environment where you can see the `toshy-*` commands is to just close your terminal window (or tab) and open a new one.  
+
+◊  
 
 ## Mod+clicking blocked by keymapper Suspend Timeout
 
@@ -304,6 +318,8 @@ Save the change to the config file and then restart Toshy from the tray icon, or
 
 If you do need to disable or reduce the suspend timer because of the touchpad issue, it will become more important to implement the fixes in the next FAQ entry for VSCode and Firefox, to keep them from focusing the menu bar every time you hit `Option/Alt`.  
 
+◊  
+
 ## VSCode(s) and Firefox menu stealing focus when hitting `Option/Alt`
 
 For Firefox, the fix is relatively simple: Get to the advanced config settings by entering `about:config` into the URL/address bar. Accept the warning, and search for:  
@@ -336,11 +352,15 @@ And the last line in every section of a JSON formatted file can't have a comma a
 
 You may be prompted to restart the app after saving this particular set of lines, and it will change how the VSCode window looks, with a combined menu/titlebar. The `Option/Alt` key will no longer focus the menu bar.  
 
+◊  
+
 ## VSCode embedded terminal shortcuts
 
 To fix how some shortcuts work in the embedded terminal pane inside Visual Studio Code and variants like VSCodium and "Code - OSS", see this Wiki page: 
 
 https://github.com/RedBearAK/toshy/wiki/Embedded-terminal-in-VSCode-and-variants  
+
+◊  
 
 ## Option-key Special Character Entry (or Macros) Acting Weird
 
@@ -371,9 +391,13 @@ Update for Wayland+GNOME:
 > [!CAUTION]
 > A lengthy delay will of course cause macros to come out quite a bit more slowly as the delay gets longer. So really long macros will be potentially impractical inside a virtual machine, for instance. This is why the values are clamped to a maximum of 150 ms each. The keyboard will be unresponsive while a long macro is coming out. Currently there is no way to interrupt the macro in progress. Not a big deal when the delay is 1 ms per character, but a problem if the total delay between characters is 150 ms or more.  
 
+◊  
+
 ## Macros Acting Weird/Failing/Unreliable
 
 See above for the fix using `throttle_delays()`.  
+
+◊  
 
 ## KDE Plasma and the Option-Key Special Characters
 
@@ -383,9 +407,13 @@ The fix for this, if you want to use those characters in KDE apps, is to install
 
 Otherwise, without a compatible input manager that responds to the `Shift+Ctrl+U` shortcut to enable Unicode character entry, the special characters will only work correctly in GTK-based applications, which seem to have the `ibus` response to that shortcut built into the GTK framework.  
 
+◊  
+
 ## Sublime Text 3 and Option-Key Special Characters
 
 For some reason, even when I am in GNOME, the Unicode character entry shortcut of `Shift+Ctrl+U` does not work in Sublime Text 3, so none of the Option-key special characters will work in that app. No idea why. Someone said that they couldn't replicate the problem in a build of Sublime Text 4, and that's all I know about it. No known workaround. (Other than moving to ST4.)  
+
+◊  
 
 ## International/Non-US keyboard layouts
 
@@ -399,11 +427,15 @@ I'm still looking for a more general/flexible solution to this issue.
 
 Also, closely related, the Option-key special character schemes that have been implemented are based only on two US keyboard layouts in macOS, the standard US layout and the "ABC Extended" layout (which is still a US layout, but with enhancements to the available special characters and diacritic "dead keys"). So the special character arrangement will have differences from what an international user of macOS might be used to. This, also, is not going to be a simple problem to solve completely.  
 
+◊  
+
 ## Meta vs Super vs Win(dows) vs Command/Cmd keys
 
 These are all different names for the same key code. The Linux kernal appears to primarily refer to the key as `Meta`, while some Linux desktops (notably GNOME) like to refer to the same key as the `Super` key. Meanwhile, it is the same key as the `Windows` key on PC keyboards (which may have an image of "Tux" the Linux penguin on custom Linux keyboards/laptops). And, to top everything off, the Apple keyboard `Command` key uses the same key code.  
 
 So, as far as the keymapper is concerned, using any of "Win", "Super", "Meta", or "Cmd" in the config file will result in the same key code. I will typically try to refer to it as "Meta" to match the Linux kernel documentation, but it depends on the circumstances. When referring to how it is used in GNOME I'll say "Super", for instance.  
+
+◊  
 
 ## Xubuntu and the Meta/Super/Win/Cmd key
 
@@ -413,11 +445,15 @@ Xubuntu (using Xfce desktop environment) appears to run a background app at star
 killall xcape
 ```
 
+◊  
+
 ## Lubuntu Application Menu and Meta/Super/Win/Cmd key
 
 In Lubuntu, right-click on the hummingbird(?) menu icon on the toolbar at the bottom of the screen, and select `Configure "Application Menu"` to change the keybinding from `Super_L` (left Meta key) to `Alt+F1`. If Toshy is enabled, using either the physical equivalent of `Cmd+Space` or `Option+F1` should work. if Toshy is disabled, just use the physical `Alt+F1` keys. **NB: The shortcut apparently needs to be set very quickly after clicking the button to change the shortcut.** If it doesn't work the first time, just try again, until it says `Alt+F1`.  
 
 As an alternative, this shortcut can also be set through the GUI "Shortcuts Keys" control panel app. Search in the app for the "Show/hide main menu" shortcut. The UI in the app for setting shortcuts seems to have a longer delay (10 seconds), so it may be easier to set the shortcut.  
+
+◊  
 
 ## Linux Mint Application Menu (Cinnamon/Xfce/MATE) and the Meta/Super/Win/Cmd key
 
@@ -434,6 +470,8 @@ If Cinnamon is detected by the Toshy config, `Cmd+Space` will already be getting
 In MATE, the remap is set to `Alt+Space`, which is a shortcut that doesn't seem to intefere with any existing shortcut. To set this as the shortcut for the menu applet in MATE, Toshy must be disabled while setting the shortcut, then re-enabled afterward.  
 
 In the Xfce variant of Mint, they use the Whisker Menu applet, and the shortcut (Super_L) is exposed in **_Keyboard >> Application Shortcuts_**. The Toshy config remap for Xfce is set to `Super+Space`, to avoid conflicts with other Xfce functions. So if you set the shortcut for the Whisker Menu to `Super+Space`, it should start working when you use `Cmd+Space`. It shouldn't be necessary to disable Toshy, but the physical keys to set the shortcut to `Super+Space` with Toshy enabled will be physical `Ctrl+Space`.  
+
+◊  
 
 ## GNOME and the Meta/Super/Win/Cmd key (`overlay-key`)
 
@@ -453,6 +491,8 @@ Enable/Re-enable (lack of argument resets to `Super` key):
 gsettings reset org.gnome.mutter overlay-key
 ```
 
+◊  
+
 ## GNOME "Switch Windows" vs "Switch Applications" (Cmd+Tab task-switching)
 
 GNOME desktops have the ability to either do task-switching like Windows (switch between all open windows individually) or like macOS (switch between "applications" as groups of windows). Except where an extension is interfering with this ability, like the COSMIC desktop extension on Pop!_OS. Depending on the Linux distro, `Alt+Tab` may be assigned to "Switch windows" or to "Switch applications".  
@@ -462,6 +502,8 @@ If you want to task-switch more like macOS, set the "Switch applications" shortc
 Note that this will also change the appearance and function of the task-switcher dialog that appears when you use the corresponding shortcut. The "Switch applications" shortcut is like the macOS task-switcher, it shows one large application icon for each group of windows belonging to the same "application". The "Switch windows" shortcut will show a task-switcher dialog that has a preview icon for every **_window_** open on the current workspace, similar to Windows and Linux desktop environments like KDE Plasma. The "large icons" task-switcher tends to have far fewer items and be easier to navigate visually. Just like on macOS, the equivalent of `Cmd+Grave` can be used to switch windows of the same application.  
 
 Which task-switching style works for you is down to personal preference, and how well you like the macOS style of task-switching with `Cmd+Tab`.  
+
+◊  
 
 ## KDE Plasma and the Meta/Super/Win/Cmd key
 
@@ -497,9 +539,13 @@ More info about this:
 
 https://userbase.kde.org/Plasma/Tips#Windows.2FMeta_Key  
 
+◊  
+
 ## Manjaro/Arcolinux KDE shortcut for Application Menu
 
 Something strange is happening in Manjaro KDE and Arcolinux KDE desktops with the shortcut to open the application menu/launcher applet. In the primary shortcut settings control panel, there is a shortcut of `Alt+F1` set, which should work with the Toshy config. But the `Alt+F1` shortcut doesn't even work with Toshy disabled. If you right-click on the menu icon you can open the applet settings dialog and set the `Alt+F1` shortcut in its preferences (choose to reassign it) and then hit Apply, and it will start working with `Cmd+Space` when Toshy is enabled. And also it will now work even when Toshy is disabled. There are other identically named shortcut settings in the main KDE control panel for shortcuts, but they seem to want to open `krunner`, the search/launcher bar that pops out from the top of the screen.  
+
+◊  
 
 ## How to disable the tray icon from autostarting at login
 
@@ -523,6 +569,8 @@ I don't recommend not having the tray icon available. Not all functions are repl
 
 But if you are not having any problems with Toshy and don't have a habit of changing your config file, or you use the `toshy-debug` command in a terminal for testing config changes before restarting the background services, it should be fine to disable the tray icon.  
 
+◊  
+
 ## How to re-enable autostarting the tray icon at login
 
 **UPDATE:**  
@@ -538,6 +586,8 @@ ln -s ~/.local/share/applications/Toshy_Tray.desktop ~/.config/autostart/Toshy_T
 ```
 
 This will load the tray icon automatically whenever you log in to your desktop, just like what happens after you run the Toshy setup script. The tray icon app can be manually started from your app menu or app launcher (without needing to log out) using the "Toshy Tray Icon" app you should find in a "Utilities" or "Accessories" sub-menu (depends on the type of app menu your desktop environment is using). Or just search in the app launcher for "tray" and it will often be the only thing that appears.  
+
+◊  
 
 ## The `toshy-services-log` command shows no output
 
@@ -559,6 +609,8 @@ The message about not being in the `systemd-journal` group also appears on Tumbl
 
 UPDATE: I've run into the same kind of thing on CentOS Stream 8, so it probably also happens on RHEL and its clones.  
 
+◊  
+
 ## Config folder opens in wrong file manager from tray icon menu
 
 If you open the config folder from the tray icon menu item "Open Config Folder" and it opens in a window of a file manager that isn't the main file manager for the desktop environment you are logged into, you can fix it with `xdg-mime`. The tray icon menu item uses `xdg-open` to open the folder, so it will use the app set as the "default" for the file type `inode/directory`. Here's how to check the current default for that mimetype:  
@@ -577,11 +629,15 @@ If you don't know the exact desktop file just start typing what you think the na
 
 This problem should only crop up on a system where multiple file managers or multiple entire desktop environments (like GNOME and KDE Plasma) have been installed at the same time. Switching the default for `xdg-open` may not completely solve the problem in the case of multiple DEs, it might just use the incorrect file manager on the other DE.  
 
+◊  
+
 ## How do I make Linux file managers open new windows in my home folder?
 
 Some examples involving Nautilus (default for GNOME) and Dolphin (default for KDE Plasma) are in this new Wiki article:  
 
 https://github.com/RedBearAK/toshy/wiki/How-to-make-file-managers-open-new-windows-in-home  
+
+◊  
 
 ## Have another question?...
 
