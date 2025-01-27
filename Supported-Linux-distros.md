@@ -153,6 +153,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE desktop works (X11/Xorg or Wayland)
+    - LXQt Wayland session options are working (`labwc` session recommended)
     - Other desktop choices should work, if session is X11/Xorg
 
 # OpenMandriva (From Mandriva/Mandrake, DNF/RPM)
