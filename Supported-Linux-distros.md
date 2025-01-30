@@ -354,13 +354,14 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
 # Independent distros
 
-- Solus 4.4/4.5 (eopkg)
+- Solus 4.4/4.5/4.6/4.7 (eopkg)
 
     - Budgie ISO tested, GNOME and MATE should work without issue
+    - KDE Plasma Wayland working
 
 - Void Linux (xbps, rolling release) - PARTIAL SUPPORT
 
-    - Void doesn't use `systemd`, no Runit scripts provided
+    - Void doesn't use `systemd`, no Runit service scripts provided
 
     - Options to start the manual keymapper config script:
         - Tray icon menu: `Re/Start Config-Only`
