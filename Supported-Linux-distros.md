@@ -1,6 +1,21 @@
-This is a list of Linux distributions and desktop variants I've been able to test so far. For those with release versions provided, that is just what I happened to download and test. Older or newer versions of the same distro, within reason, may also work. Or may have major inompatibilities.  
+This is a list of Linux distributions and desktop variants where I've been able to test Toshy so far. For those distros with release versions provided, that is just what I happened to download and test. Older or newer versions of the same distro, within reason, may also work. Or they may have major incompatibilities (each major RHEL/CentOS version has needed different special handling methods).  
 
-As noted elsewhere in the README, there is no Windows version of Toshy, unlike Kinto.  
+As noted elsewhere in the README, there is no Windows version of Toshy, unlike Kinto. But most commonly used desktop Linux distros should work at this point. Search the page for your distro name if you don't know what original distro it's based on.  
+
+◊
+
+## Quick Links / Table of Contents
+
+- [Fedora and Fedora Variants](#fedora-and-fedora-variants)
+- [Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream](#red-hat-enterprise-linux-rhel-clones-centos-stream)
+- [openSUSE (RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
+- [OpenMandriva (From Mandriva/Mandrake, DNF/RPM)](#openmandriva-from-mandrivamandrake-dnfrpm)
+- [Ubuntu variants and Ubuntu-based distros](#ubuntu-variants-and-ubuntu-based-distros)
+- [Debian and Debian-based distros](#debian-and-debian-based-distros)
+- [Arch, Arch-based and related distros](#arch-arch-based-and-related-distros)
+- [Independent distros](#independent-distros)
+
+◊
 
 # Fedora and Fedora Variants
 
@@ -36,6 +51,8 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE Plasma, Budgie, Xfce ISOs should all work
+
+◊
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
@@ -135,6 +152,8 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - For others, try:
     - `./setup_toshy.py install --override-distro=rhel`
 
+◊
+
 # openSUSE (RPM-based packaging system)
 
 - openSUSE Leap 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
@@ -156,6 +175,8 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - LXQt Wayland session options are working (`labwc` session recommended)
     - Other desktop choices should work, if session is X11/Xorg
 
+◊
+
 # OpenMandriva (From Mandriva/Mandrake, DNF/RPM)
 
 - OpenMandriva ROME 2023/2024 (rolling release variant)
@@ -167,6 +188,8 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+
+◊
 
 # Ubuntu variants and Ubuntu-based distros
 
@@ -252,6 +275,8 @@ Using Cmd+Tab to switch from another app currently results in the keyboard focus
 
 Task switching is also broken with the 24.04 beta UKUI desktop, in the sense that you can't switch beyond the last app with the keyboard. The task switcher dialog doesn't respond to holding the modifier key and hitting Tab multiple times. This has nothing to do with Toshy (it's broken even before installing Toshy or when Toshy is disabled) and is similar to a longstanding bug in task switching on the Budgie desktop enironment. If you have any idea where to report these issues to the Ubuntu Kylin developers, please do so if you care about getting them fixed.  
 
+◊
+
 # Debian and Debian-based distros
 
 - antiX 22.x/23.x (Debian-based, related to MX Linux)
@@ -314,6 +339,8 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - Tray icon may not auto-load at login. Gdk error?
     - Tray icon can be reloaded from the application finder. 
 
+◊
+
 # Arch, Arch-based and related distros
 
 - Arch in general? (maybe, needs more testing)
@@ -352,6 +379,8 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - `plasma-wayland-session` can be installed
     - See FAQ Re: Application Menu shortcut fix
 
+◊
+
 # Independent distros
 
 - Solus 4.4/4.5/4.6/4.7 (eopkg)
@@ -368,3 +397,5 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
         - Terminal command: `nohup toshy-config-start &`
         - Runit service script to run terminal command
         - Put a desktop entry file in `~/.config/autostart`
+
+§
