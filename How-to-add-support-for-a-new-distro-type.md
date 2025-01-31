@@ -1,65 +1,147 @@
-## Intro
+# Adding Support for New Package Managers and Distros
 
-The Toshy installer script is written in Python and has evolved to have some significant modularity that makes it a bit easier to add support for new distro types and/or package managers. The installation of Python packages in the Python virtual environment requires a minimal complement of native packages to be installed, to allow the build process of certain Python packages to succeed.  
+## Overview
 
-This Wiki article will explain (mainly to myself for the next time I have to do this again 🧠❓) the basic structure of how the Toshy installer script manages to install on different distro types where different package managers are in use, and often very different native package names are needed to support installing/building the Python virtual environment packages.  
+The Toshy installer script is designed to work across many Linux distributions, each with its own package manager and package naming conventions. If you want to add support for a new distribution, this guide will walk you through the process. Don't worry - while it might look complex at first, the modular design makes it quite straightforward once you understand the components.
 
-Perhaps someone with a lot of knowledge could eventually turn this into a proper cross-distro packaging strategy, but that's beyond me right now. The current script has difficulties with containers (e.g., distrobox, toolbox, podman) and unusual environments like NixOS.  
+## Key Components
 
-## Components involved
+### 1. Distribution Group Mapping
+- Located in `distro_groups_map`
+- Maps distribution types to one or more specific distro IDs
+- Example:
+  ```python
+  'fedora-based': ["fedora", "fedoralinux", "nobara", "ultramarine"]
+  ```
 
-1. Map of general distro type to list of specific distro IDs
+### 2. Package Group Mapping
+- Located in `pkg_groups_map`
+- Maps distribution types to required native packages
+- Each distribution type has its own list of package names
 
-    - Examples of distro groups: 'fedora-based', 'arch-based'
-    - Examples of distro IDs: 'fedora', 'debian', 'manjaro'
+### 3. Package Manager Groups Class
+- `PackageManagerGroups` class
+- Maintains lists of distributions for each package manager
+- Creates dispatch map linking distro lists to installer methods
+- Example attributes:
+  ```python
+  self.apt_distros    # Debian/Ubuntu distros
+  self.dnf_distros    # Fedora/RHEL/OpenMandriva distros
+  ```
 
-1. Map of distro type to list of native package names
+### 4. Package Install Dispatcher
+- `PackageInstallDispatcher` class
+- Contains static methods for each package manager type
+- Each method implements the specific installation logic
 
-1. Class with static methods to handle difficult distro variants
+## Adding Support for a New Distribution Type
 
-    - `DistroQuirksHandler` (usually not needed)
+Let's walk through adding support for a new distribution, using a hypothetical example. Say we're adding support for a new distribution called "NewLinux" that uses a package manager called "newpkg".
 
-1. Class with methods to use a given package manager command
+### Step 1: Add Distribution Group
+First, we need to tell Toshy about our new distribution. In `distro_groups_map`, we'll add an entry that lists all the variants of our distribution:
+```python
+'newlinux-based': ["newlinux", "newlinux-community", "newlinux-enterprise"]
+```
 
-    - Use as global class instance `native_pkg_installer`
+The IDs here should match what's in the distribution's `/etc/os-release` file - we're not using the "pretty" names, but rather the short identifiers.
 
-1. Variables with lists of distro IDs that use each package manager
+### Step 2: Define Package List
+Now comes the trickier part - defining what packages our new distribution needs. In `pkg_groups_map`, we'll add our list, following the pattern of similar distributions:
+```python
+'newlinux-based': [
+    "gcc",                    # For building Python modules
+    "python3-devel",          # Python development files
+    "libxkbcommon-devel",     # For keyboard layout handling
+    "cairo-devel",            # For GUI elements
+    # ... and so on
+]
+```
 
-    - Example: `dnf_distros` is a list of all distro IDs that use DNF
+This step often requires some trial and error in a test environment. Look at the package lists for similar distributions as a starting point - for instance, if your new distribution is RPM-based, the Fedora package list might be a good reference.
 
-1. Utility class with methods that provide install logic for distro type
+### Step 3: Update PackageManagerGroups
+In the `PackageManagerGroups` class, we need to add our new package manager type:
+```python
+# In __init__:
+self.newpkg_distros = []  # 'newpkg': NewLinux package manager
 
-    - `PackageInstallerDispatcher`
+# In populate_lists():
+# 'newpkg': NewLinux types
+self.newpkg_distros += distro_groups_map['newlinux-based']
+```
 
-1. Dispatch map that (only) calls upon the correct class method
+Some package managers are used across different distro types that use different package lists. Add the distro types 
 
-    - `pkg_mgr_dispatch_map`
+### Step 4: Add Install Method
+Now we create the method that knows how to install packages on our new distribution. In `PackageInstallDispatcher`:
+```python
+@staticmethod
+def install_on_newpkg_distro():
+    """Handler for NewLinux distributions using newpkg"""
+    cmd_lst = ['sudo', 'newpkg', 'install', '--yes', '--quiet']
+    native_pkg_installer.install_pkg_list(cmd_lst, cnfg.pkgs_for_distro)
+```
 
+The key here is finding the right command-line options to make the package manager install packages non-interactively. Always include the appropriate non-interactive flags for the new package manager, to avoid interrupting the overall Toshy setup process by asking for input.
 
-## Steps to add support for a completely new distro type
+### Step 5: Update Dispatch Map
+Finally, connect everything together in `PackageManagerGroups.create_dispatch_map()`:
+```python
+self.dispatch_map = {
+    # ... existing entries ...
+    tuple(self.newpkg_distros): PackageInstallDispatcher.install_on_newpkg_distro,
+}
+```
 
-So to add support for a completely new distro type that uses a different package manager, you'd need to complete all these steps:  
+## Special Cases
 
-1. If the new distro type can be called `newtype`, add a `newtype-based` key name into the `distro_groups_map` dictionary structure. The value attached to that new key should be a list of **_at least one_** distro ID (not the long "nice" name, the shortened "ID" you find in `/etc/os-release`).  
+Sometimes distributions need special handling. Here's how to handle common scenarios:
 
-1. Add the same `newtype-based` key into the `pkg_groups_map` dictionary structure, with a value that should be a list of package names, modeled off the existing lists of package names that work for other distros, but tailored to the new distro type. (This will almost always require some trial-and-error testing after the rest of the steps are completed. It's best to do this kind of testing in a virtual machine where you have a clean snapshot of the just-installed state of the distro.)  
+### Package Modifications
+Need to add or remove specific packages for certain distribution versions? Use these maps:
+```python
+# Add extra packages
+extra_pkgs_map = {
+    ('newlinux', '2.0'): ["extra-package-1", "extra-package-2"]
+}
 
-1. If the distro ends up requiring some unusual adjustments before doing the step of actually installing the native package list, a new method may need to be added to the `DistroQuirksHandler` utility class (don't forget the `@staticmethod` decorator, and leave out the `self` argument from the method/function definition). But this is not typically necessary, unless you're insane enough to try to get Toshy to install on a distro like CentOS 7. And who would do something like that? 👋😄  
+# Remove problematic packages
+remove_pkgs_map = {
+    ('newlinux', None): ["incompatible-package"]
+}
+```
 
-1. As part of handling quirks, there are dictionary structures (`extra_pkgs_map` and `remove_pkgs_map`) that allow adding or removing packages from the full package list, for some oddball distro variants that don't quite work with the standard package list that works without issue for other distros of the same type. Usage examples are provided as comments within each of those structures.  
+### Distro Quirks
+If your distribution needs special setup (like enabling extra repositories), add a method to `DistroQuirksHandler`:
+```python
+@staticmethod
+def handle_quirks_NewLinux():
+    print('Preparing NewLinux environment...')
+    # Add your special handling here
+```
 
-1. Stage a new empty list variable for the new package manager type. Then within the `try/except` block below it, add the new list of distro IDs (that was created earlier) to the new empty list variable.  
+## Testing
 
-1. Create a method/function dedicated to installing on this distro type (named after the package manager type, like `install_on_apt_distro`), and add it to the `PackageInstallerDispatcher` utility class. Often, all it has to do is call the `native_pkg_installer` object to access the `native_pkg_installer.install_pkg_list()` method. The command list to give that method MUST include the option for the package manager that causes it to run "non-interactively" (without needing user input). The non-interactive option for package managers will typically cause it to automatically answer "no" when there is some kind of package conflict that the package manager can't automatically fix, so that's generally not something to worry about. On some distros it is useful to pre-filter the package list (`cnfg.pkgs_for_distro`) before the install attempt, so the package manager doesn't try to "reinstall" some packages or show a lot of complaints in the terminal. There are examples in existing `install_on_[package manager]_distro` methods in the `PackageInstallerDispatcher` utility class for how to do this. Depends on the package manager options. 
+The best way to test your additions is in a clean virtual machine:
 
-1. Add the new method from `PackageInstallerDispatcher` into the "dispatcher" dictionary structure (`pkg_mgr_dispatch_map`) inside the main installer function (`install_distro_pkgs()`). When the distro's ID is found within one of the package manager's distro ID lists, the correct method in `PackageInstallerDispatcher` will be called to invoke the installing of the packages in the correct package list. (Caveat: Make sure same the distro ID is not found in multiple distro groups, which could lead to the wrong package manager getting called. There's no automatic logic to prevent that mistake.)
+1. Start with a fresh install of your distribution
+2. Take a snapshot (so you can easily retry)
+3. Run the Toshy installer
+4. Watch for any package installation errors
+5. Verify Toshy works after installation
+6. Document any special requirements
 
-1. Test the installer script on a fresh install of the new distro type, in a virtual machine where you have a "clean" snapshot that you can revert to, until you are certain the new additions to the installer script results in no install errors and a fully working setup of Toshy. 
+## Common Issues and Solutions
 
-1. Submit a pull request if you think you've got it working for a new distro type. 
+- **Package Names**: Different distributions often use different names for the same package. For example, `python3-devel` on RPM-based systems might be `python3-dev` on Debian-based systems.
+- **Build Dependencies**: Some distributions might need additional packages for building Python modules.
+- **Package Manager Options**: Each package manager has its own way of handling non-interactive installation. Check the distribution's documentation for the right options.
 
-## Comments
+## Tips for Success
 
-Because of this logical modularity, I was able to add support for distros like Void Linux and openSUSE Aeon/Kalpa after just a few hours in each case. Even though they required a completely different package manager and/or a different list of package names.  
-
-The main difficulty on something fundamentally different from all existing supported distro types is just figuring out the correct package names. This usually involves a lot of googling error messages and getting one of the A.I. LLMs to produce some wild guesses on replacement package names that might fix those errors on the specific distro type.  
+1. Start with a distribution similar to yours as a template
+2. Keep a log of what packages you needed to add or remove during testing
+3. Test thoroughly in a clean environment
+4. Document any special steps in the code comments
+5. Submit a pull request with your changes!
