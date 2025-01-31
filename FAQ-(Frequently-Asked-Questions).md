@@ -253,7 +253,7 @@ If that doesn't work out well, you'll need to add it to the custom dictionary de
 
 ## Terminal/CLI/Shell commands missing/unavailable
 
-If you don't have `~/.local/bin` in your shell path, or you answered `n` when prompted during install to add it to the path, you will have to add it to the path yourself, or re-run the Toshy installer, or just run this command:  
+If you don't have `~/.local/bin/` in your `PATH`, or you answered `n` when prompted during install to add it to the `PATH`, you will have to add it to the `PATH` yourself, or re-run the Toshy installer, or just run this command:  
 
 ```sh
 ~/.config/toshy/scripts/toshy-bincommands-setup.sh
@@ -268,20 +268,18 @@ hash -r
 or...
 
 ```sh
-source ~/.bashrc
+source ~/.profile
 ```
 
 or...
 
 ```sh
-. ~/.bashrc
+. ~/.profile
 ```
 
 (The dot and space at the beginning is the equivalent of the `source` command.)  
 
-Which RC file you need to `source` depends on your shell.  
-
-In the case that the path was already added to the RC file, another way of getting a new environment where you can see the `toshy-*` commands is to just close your terminal window (or tab) and open a new one.  
+The installer no longer relies on shell RC files to add `~/.local/bin/` to the user's `PATH`.  
 
 ◊  
 
