@@ -52,7 +52,7 @@ In Wayland environments it's not as easy, but if Toshy is compatible with the en
 
 ```
 (II) in LEFT_BRACE (press)
-(DD) KDE_DBUS_SVC: Using D-Bus interface 'org.toshy.Toshy' for window context
+(DD) KWIN_DBUS_SVC: Using D-Bus interface 'org.toshy.Toshy' for window context
 (DD) on_key LEFT_BRACE press
 (DD) KBTYPE: 'Windows' | (CACHED) Rgx matched on dev: 'AT Translated Set 2 keyboard'
 
@@ -71,7 +71,7 @@ In Wayland environments it's not as easy, but if Toshy is compatible with the en
 (OO) press LEFT_SHIFT 1720492907.5200746
 
 (II) in LEFT_BRACE (release)
-(DD) KDE_DBUS_SVC: Using D-Bus interface 'org.toshy.Toshy' for window context
+(DD) KWIN_DBUS_SVC: Using D-Bus interface 'org.toshy.Toshy' for window context
 (DD) on_key LEFT_BRACE release
 ```
 
