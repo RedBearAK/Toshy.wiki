@@ -19,11 +19,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Fedora and Fedora Variants
 
-- Fedora Asahi Remix 39/40/41 (Fedora for Apple Silicon Macs)
+- [Fedora Asahi Remix](https://asahilinux.org/fedora/) 39/40/41 (Fedora for Apple Silicon Macs)
 
     - Reported working by user (See Toshy issue #98)
 
-- Fedora 38/39/40/41 (upstream of CentOS Stream and RHEL)
+- [Fedora](https://getfedora.com) 38/39/40/41 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
@@ -34,7 +34,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Cinnamon works (X11/Xorg or Wayland session)
     - Other spins like Budgie, i3 should work as well
 
-- Nobara 38/39/40/41 (Fedora-based)
+- [Nobara](https://nobaraproject.org/) 38/39/40/41 (Fedora-based)
 
     - Tested the usual GNOME desktop variant (X11/Xorg and Wayland)
     - Many Toshy dependencies are pre-installed on Nobara
@@ -42,12 +42,12 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Enable the AppIndicator extension (pre-installed) for tray icon
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- Silverblue/Kinoite/Bazzite 38/39/40/41 (Fedora-based immutables)
+- [Silverblue](https://silverblue.fedoraproject.org/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- Ultramarine Linux 38/39/40/41 (Fedora-based)
+- [Ultramarine Linux](https://ultramarine-linux.org/) 38/39/40/41 (Fedora-based)
 
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE Plasma, Budgie, Xfce ISOs should all work
@@ -56,26 +56,26 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- AlmaLinux/Rocky Linux/Eurolinux 10 (RHEL 10 clones/compatibles)
+- [AlmaLinux](https://almalinux.org/)/[Rocky Linux](https://rockylinux.org/)/[Eurolinux](https://en.euro-linux.com/) 10 (RHEL 10 clones/compatibles)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
     - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- AlmaLinux 9.3/9.4/9.5 (RHEL 9 compatible)
+- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5 (RHEL 9 compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
     - Some non-default (but official) repos like CRB will be enabled
 
-- [ AlmaLinux | Rocky Linux ] 9.2 (RHEL 9 clones)
+- [ [AlmaLinux](https://almalinux.org/) | [Rocky Linux](https://rockylinux.org/) ] 9.2 (RHEL 9 clones)
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested (Wayland session requires extension)
     - KDE Plasma desktop tested (Wayland session supported)
     - Some non-default (but official) repos like CRB will be enabled
 
-- AlmaLinux 8.8 (RHEL 8 clone) - Partial support:
+- [AlmaLinux](https://almalinux.org/) 8.8 (RHEL 8 clone) - Partial support:
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested, X11/Xorg session only
@@ -84,7 +84,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Install AppIndicator extension from the Software app
     - RHEL 8.x and clones probably also work in a similar manner
 
-- CentOS Stream 10 (RHEL 10 upstream)
+- [CentOS Stream](https://www.centos.org/) 10 (RHEL 10 upstream)
 
     - Problems I encountered in testing CentOS Stream 10: 
     - On a fresh system I had no ability to install a web browser
@@ -97,7 +97,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Download and install from Toshy zip the usual way
     - Wayland+GNOME requires 3rd-party shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- CentOS Stream 9 (RHEL 9 upstream)
+- [CentOS Stream](https://www.centos.org/) 9 (RHEL 9 upstream)
 
     - Same info as the RHEL 9.x clones above
     - Tested with "Workstation" installer choice
@@ -135,13 +135,13 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Use `toshy-config-start` or `toshy-debug` (verbose output)
         - Use `toshy-config-stop` to stop a background Toshy config
 
-- Eurolinux 9.2 (RHEL 9 clone)
+- [Eurolinux](https://en.euro-linux.com/) 9.2 (RHEL 9 clone)
 
     - Tested with "Server with GUI" installer choice
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
 
-- Oreon Lime R2 (AlmaLinux 9.x-based)
+- [Oreon Lime](https://oreonos.com/) R2 (AlmaLinux 9.x-based)
 
     - Tested with "Standard" ISO
     - Standard GNOME session [requires `Xremap` shell extension](https://github.com/RedBearAK/toshy#requirements)
@@ -156,19 +156,19 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # openSUSE (RPM-based packaging system)
 
-- openSUSE Leap 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
+- [openSUSE Leap](https://www.opensuse.org/leap/) 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
 
     - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE desktop works (X11/Xorg or Wayland)
     - Other desktop choices should work, if session is X11/Xorg
 
-- openSUSE Aeon/Kalpa (OpenSUSE MicroOS-based, rolling release?)
+- [openSUSE Aeon/Kalpa](https://en.opensuse.org/Portal:Aeon) (OpenSUSE MicroOS-based, rolling release?)
 
     - Aeon Wayland needs GNOME shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - Kalpa (KDE Plasma) fully supported
     - Uses `transactional-update` to install native packages
 
-- openSUSE Tumbleweed (rolling release)
+- [openSUSE Tumbleweed](https://get.opensuse.org/tumbleweed/) (rolling release)
 
     - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE desktop works (X11/Xorg or Wayland)
@@ -179,12 +179,12 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # OpenMandriva (From Mandriva/Mandrake, DNF/RPM)
 
-- OpenMandriva ROME 2023/2024 (rolling release variant)
+- [OpenMandriva](https://www.openmandriva.org/) ROME 2023/2024 (rolling release variant)
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- OpenMandriva 5.0 (fixed release variant)
+- [OpenMandriva](https://www.openmandriva.org/) 5.0 (fixed release variant)
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
@@ -193,26 +193,26 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Ubuntu variants and Ubuntu-based distros
 
-- Bodhi Linux 7.0 (Ubuntu-based)
+- [Bodhi Linux](https://www.bodhilinux.com/) 7.0 (Ubuntu-based)
 
     - Desktop is Enlightenment
     - Install package `xapp` to remove some errors from log
 
-- elementary OS 7.0/7.1/8 (Ubuntu-based)
+- [elementary OS](https://elementary.io/) 7.0/7.1/8 (Ubuntu-based)
 
     - Tray icons are not supported in Pantheon desktop
     - Wayland ("Secure") and X11/Xorg ("Classic") sessions supported
 
-- Feren OS 2023.04 (Ubuntu LTS-based)
+- [Feren OS](https://ferenos.weebly.com/) 2023.04 (Ubuntu LTS-based)
 
     - Current base is Ubuntu 20.04 LTS
     - Desktop is KDE Plasma 5.25.x
 
-- KDE Neon (Ubuntu LTS-based)
+- [KDE Neon](https://neon.kde.org/) (Ubuntu LTS-based)
 
     - X11/Xorg or Wayland+Plasma session
 
-- Linux Mint 21.1/21.2/21.3/22.0 (Ubuntu-based)
+- [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0 (Ubuntu-based)
 
     - Cinnamon desktop (X11/Xorg or Wayland)
     - Xfce desktop (X11/Xorg only)
@@ -220,73 +220,93 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - All desktops can be installed on the same Mint system:
     - `sudo apt install mint-meta-mate mint-meta-xfce mint-meta-cinnamon`
 
-- Pop!_OS 22.04/24.04 LTS (Ubuntu LTS-based)
+- [Pop!_OS](https://pop.system76.com/) 22.04/24.04 LTS (Ubuntu LTS-based)
 
     - X11/Xorg or Wayland+GNOME (requires extension)
 
-- Rhino Linux (Ubuntu rolling release variant)
+- [Rhino Linux](https://rhinolinux.org/) (Ubuntu rolling release variant)
 
     - Desktop is Xfce/Unicorn (X11/Xorg)
 
-- Tuxedo OS 1/2/3/4 (Ubuntu LTS-based)
+- [Tuxedo OS](https://os.tuxedocomputers.com/) 1/2/3/4 (Ubuntu LTS-based)
 
     - X11/Xorg is the default for Tuxedo installer
     - Wayland available in "Advanced" installer options
     - KDE Plasma desktop is the Tuxedo default/primary
 
-- Ubuntu official variants tested:
+- [Ubuntu](https://ubuntu.org/) official variants tested:
 
-    - Kubuntu 22.04/23.04/23.10/24.04
+    - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+Plasma
-    - Lubuntu 23.04/23.10/24.04
+    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04
         - X11/Xorg only
-    - Ubuntu 22.04/23.04/23.10/24.04
-        - X11/Xorg or Wayland+GNOME (requires extension)
-    - Ubuntu Budgie 23.04/24.04
+    - [Ubuntu](https://ubuntu.org/) 22.04/23.04/23.10/24.04
+        - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04
         - X11/Xorg only
-    - Ubuntu Unity 23.10/24.04
+    - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04
         - X11/Xorg only
-    - Ubuntu Kylin 23.10 - **_NOT WORKING!_**
+    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING!_**
         - **_PACKAGE CONFLICT IN REPO_**
         - X11/Xorg only
-    - Ubuntu Kylin 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
+    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - X11/Xorg only
-    - Xubuntu 23.04/23.10/24.04
+    - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04
         - X11/Xorg only
 
-- Zorin OS 16.2/16.3 Core/Lite (Ubuntu-based) - **_NOT WORKING!_**
+- [Zorin OS](https://zorin.com/os/) 16.2/16.3 Core/Lite (Ubuntu-based) - **_NOT WORKING ANYMORE!_**
 
-    - **_BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION_**
+    - **_BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION - see note in section below_**
     - X11/Xorg or Wayland+GNOME (requires extension)
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
 
-- Zorin OS 17/17.1 Core/Lite (Ubuntu-based)
+- [Zorin OS](https://zorin.com/os/) 17/17.1 Core/Lite (Ubuntu-based)
 
     - X11/Xorg or Wayland+GNOME (requires extension)
     - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - GNOME Shell is version 43.x, any extension should work now
 
+◊
+
 ## Ubuntu Kylin issues
 
-Toshy can finally be installed on Ubuntu Kylin 24.04, unlike the earlier 23.10 release, which had a fatal package version conflict that I couldn't resolve. But the UKUI desktop environment (at least in the tested 24.04 beta release) seems to have some strange issues with task switching, and with transferring keyboard focus properly after task switching. Since keymaps for an app like Peony (the default UKUI/Kylin file manager) are specific to the app class of `peony-qt`, the correct keymap only activates after clicking on the Peony window, even if it appears to already be the focused app (watch the highlights on the window controls).  
+Toshy can finally be installed on Ubuntu Kylin 24.04, unlike the earlier 23.10 release, which had a fatal package version conflict that I couldn't resolve (see further notes about this in the section just below this). But the UKUI desktop environment (at least in the tested 24.04 beta release) seems to have some strange issues with task switching, and with transferring keyboard focus properly after task switching. Since keymaps for an app like Peony (the default UKUI/Kylin file manager) are specific to the app class of `peony-qt`, the correct keymap only activates after clicking on the Peony window, even if it appears to already be the focused app (watch the highlights on the window controls).  
 
 Using Cmd+Tab to switch from another app currently results in the keyboard focus (and the app class) remaining with the previous app. So if the previous app was Mate-terminal, the keyboard shortcuts will respond as if you are still in the Mate-terminal window, until you click on the Peony window. This probably affects other apps after task switching with the keyboard.  
 
-Task switching is also broken with the 24.04 beta UKUI desktop, in the sense that you can't switch beyond the last app with the keyboard. The task switcher dialog doesn't respond to holding the modifier key and hitting Tab multiple times. This has nothing to do with Toshy (it's broken even before installing Toshy or when Toshy is disabled) and is similar to a longstanding bug in task switching on the Budgie desktop enironment. If you have any idea where to report these issues to the Ubuntu Kylin developers, please do so if you care about getting them fixed.  
+Task switching is also broken with the 24.04 beta UKUI desktop, in the sense that you can't switch beyond the last app with the keyboard. The task switcher dialog doesn't respond to holding the modifier key and hitting Tab multiple times. **_This has nothing to do with Toshy_** (it's broken even before installing Toshy or when Toshy is disabled) and is similar to a longstanding bug in task switching on the Budgie desktop enironment. If you have any idea where to report these issues to the Ubuntu Kylin developers, please do so if you care about getting them fixed.  
+
+◊
+
+## Dependency conflicts in Debian/Ubuntu-based distros
+
+I have recently (starting around mid-2024) encountered fatal (i.e., unfixable by me) dependency conflicts in repos of these Debian/Ubuntu-based distros: 
+
+- Zorin OS 16.x (Ubuntu-based)
+- Ubuntu Kylin 23.10 (Ubuntu-based)
+- Deepin 25 beta (Debian-based)
+
+What has been observed has generally been packages (like `libsystemd0`) that have a dependency referenced with an equal sign (`=`) instead of greater than or equal to (`>=`), such that a minor variation of another package (slightly later version or just a distro-specific tag in the package name/version) would cause the dependency to not be met, so one or more of the necessary Toshy support packages were uninstallable. You will see the problem when attempting to install Toshy. 
+
+As far as I know, there's nothing I can do with broken repo dependencies between packages in a repo. Trying to force-install packages with APT while ignoring dependency conflicts would just result in a broken mess. These distros need to fix the broken dependencies in their repos. Which they do not appear to be doing on any reasonable timeline. 
+
+Earlier in the Zorin OS 16.x cycle, the Toshy installer worked fine, and Deepin 23 also worked (haven't tested since, it may be broken now). But currently Zorin OS 16.x is broken (while 17.x works) and Deepin 25 (beta) is broken in a similar way. Ubuntu Kylin, as noted above, was broken in 23.10, but 24.04 works. 
+
+I don't know that there is a central cause for these issues, but I've only ever encountered this kind of problem in recent Debian/Ubuntu-based distros, not on any other distro type supported by the Toshy installer. If you know how and where to notify repo maintainers to get any of this fixed, please do so or let me know the right way/place to notify someone. 
 
 ◊
 
 # Debian and Debian-based distros
 
-- antiX 22.x/23.x (Debian-based, related to MX Linux)
+- [antiX](https://antixlinux.com/) 22.x/23.x (Debian-based, related to MX Linux)
 
     - Preliminary support, no SysVinit services yet, so no auto-start.
     - Starting only the "config script" from the tray icon menu should work now.
     - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
     - Only "rox-icewm" desktop verified/tested.
 
-- Debian 12 tested and can be made to work:
+- [Debian](https://debian.org/) 12 tested and can be made to work:
 
     - If you gave root a password, your user will NOT be in the `sudo` group!
     - If necessary, add your user to `sudo` group (and reboot!)
@@ -305,37 +325,38 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
             - AppIndicator and KStatusNotifierItem (for tray icon)
             - Logo Menu (enable power options in its settings)
 
-- Deepin 23 (Debian-based)  **_[NB: Deepin 25 has dependency error in repo]_**
+- [Deepin](https://www.deepin.org/en/) 23 (Debian-based)
 
     - NOTE: Long delay before services start (Zenity/GTK error?)
+    - **_[NB: Deepin 25 has dependency error in repo - see note in section above]_**
 
-- Kali Linux 2023/2024 (Debian-based)
+- [Kali Linux](https://www.kali.org/) 2023/2024 (Debian-based)
 
     - Tested with default desktop of Xfce
     - GNOME & KDE Plasma available in Kali installer
 
-- LMDE 5/6 (Linux Mint Debian Edition)
+- [LMDE](https://linuxmint.com/download_lmde.php) 5/6 (Linux Mint Debian Edition)
 
     - Default desktop is Cinnamon, works
 
-- MX Linux 21.x/23.x (Debian-based, related to antiX)
+- [MX Linux](https://mxlinux.org/) 21.x/23.x (Debian-based, related to antiX)
 
     - Preliminary support, no SysVinit services yet, so no auto-start.
     - Starting only the "config script" from the tray icon menu should work now.
     - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
     - Choosing advanced options and booting with `systemd` will work fine.
 
-- PeppermintOS (Debian-based)
+- [PeppermintOS](https://peppermintos.com/) (Debian-based)
 
     - New release based on Debian 12 tested
     - Desktop is Xfce4 v4.18
 
-- Q4OS 5.2/5.3/5.4/5.5/5.6/5.7 (Debian-based)
+- [Q4OS](https://q4os.org/) 5.2/5.3/5.4/5.5/5.6/5.7 (Debian-based)
 
     - Trinity desktop ISO tested.
     - KDE Plasma (5.27) ISO should also work.
 
-- Window Maker Live 0.96 (Debian-based)
+- [Window Maker Live](https://wmlive.sourceforge.net/) 0.96 (Debian-based)
 
     - Tray icon may not auto-load at login. Gdk error?
     - Tray icon can be reloaded from the application finder. 
@@ -348,7 +369,7 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
     - Installer will try to work on any distro that identifies as `arch`
 
-- ArcoLinux (Arch-based)
+- [ArcoLinux](https://arcolinux.com/) (Arch-based)
 
     - ArcoLinuxL ISO (full installer) tested
     - Multiple desktops tested (GNOME, KDE, others)
@@ -356,14 +377,14 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - `plasma-wayland-session` can be installed
     - See FAQ Re: Application Menu shortcut fix
 
-- EndeavourOS (Arch-based)
+- [EndeavourOS](https://endeavouros.com/) (Arch-based)
 
     - Most desktops should work in X11/Xorg
     - GNOME desktop should work in X11/Xorg and Wayland (requires extension)
     - KDE (Plasma) desktop should work in X11/Xorg and Wayland
     - `plasma-wayland-session` can be installed
 
-- Garuda Linux (Arch-based)
+- [Garuda Linux](https://garudalinux.org/) (Arch-based)
 
     - KDE Dr460nized works
     - KDE Lite also works
@@ -372,7 +393,7 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - Sway should work (not tested)
     - Hyprland works
 
-- Manjaro (Arch-based)
+- [Manjaro](https://manjaro.org/) (Arch-based)
 
     - GNOME desktop variant tested
     - Xfce desktop variant tested
@@ -384,12 +405,12 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
 # Independent distros
 
-- Solus 4.4/4.5/4.6/4.7 (eopkg)
+- [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7 (eopkg)
 
     - Budgie ISO tested, GNOME and MATE should work without issue
     - KDE Plasma Wayland working
 
-- Void Linux (xbps, rolling release) - PARTIAL SUPPORT
+- [Void Linux](https://voidlinux.org/) (xbps, rolling release) - PARTIAL SUPPORT
 
     - Void doesn't use `systemd`, no Runit service scripts provided
 
