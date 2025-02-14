@@ -305,9 +305,9 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
             - AppIndicator and KStatusNotifierItem (for tray icon)
             - Logo Menu (enable power options in its settings)
 
-- Deepin 23 (Debian-based)
+- Deepin 23 (Debian-based)  **_[NB: Deepin 25 has dependency error in repo]_**
 
-    - NOTE: Long delay before services start (Zenity error?)
+    - NOTE: Long delay before services start (Zenity/GTK error?)
 
 - Kali Linux 2023/2024 (Debian-based)
 
@@ -330,9 +330,10 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
     - New release based on Debian 12 tested
     - Desktop is Xfce4 v4.18
 
-- Q4OS 5.2 (Debian-based)
+- Q4OS 5.2/5.3/5.4/5.5/5.6/5.7 (Debian-based)
 
     - Trinity desktop ISO tested.
+    - KDE Plasma (5.27) ISO should also work.
 
 - Window Maker Live 0.96 (Debian-based)
 
