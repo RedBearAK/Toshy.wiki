@@ -42,7 +42,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Enable the AppIndicator extension (pre-installed) for tray icon
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [Silverblue](https://silverblue.fedoraproject.org/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41 (Fedora-based immutables)
+- [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
@@ -141,7 +141,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
 
-- [Oreon Lime](https://oreonos.com/) R2 (AlmaLinux 9.x-based)
+- [Oreon](https://oreonproject.org/) Lime R2 (AlmaLinux 9.x-based)
 
     - Tested with "Standard" ISO
     - Standard GNOME session [requires `Xremap` shell extension](https://github.com/RedBearAK/toshy#requirements)
