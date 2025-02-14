@@ -23,7 +23,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Reported working by user (See Toshy issue #98)
 
-- [Fedora](https://getfedora.com) 38/39/40/41 (upstream of CentOS Stream and RHEL)
+- [Fedora](https://fedoraproject.org/) 38/39/40/41 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
