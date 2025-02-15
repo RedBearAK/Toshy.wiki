@@ -238,13 +238,13 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Wayland available in "Advanced" installer options
     - KDE Plasma desktop is the Tuxedo default/primary
 
-- [Ubuntu](https://ubuntu.org/) official variants tested:
+- [Ubuntu](https://ubuntu.com/) official variants tested:
 
     - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+Plasma
     - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04
         - X11/Xorg only
-    - [Ubuntu](https://ubuntu.org/) 22.04/23.04/23.10/24.04
+    - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04
         - X11/Xorg only
