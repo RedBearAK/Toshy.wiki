@@ -152,7 +152,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - ISO now comes with KDE Plasma by default
 
-- RHEL and RHEL clones not listed should be supportable
+- [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) and RHEL clones not listed should be supportable
 
     - Red Hat Enterprise Linux itself? Seems to work.
     - For others, try:
@@ -371,7 +371,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 # Arch, Arch-based and related distros
 
-- Arch in general? (maybe, needs more testing)
+- [Arch Linux](https://archlinux.org/) in general? (maybe, needs more testing)
 
     - Installer will try to work on any distro that identifies as `arch`
 
