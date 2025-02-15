@@ -144,7 +144,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 - [Oreon](https://oreonproject.org/) Lime R2 (AlmaLinux 9.x-based)
 
     - Tested with "Standard" ISO
-    - Standard GNOME session [requires `Xremap` shell extension](https://github.com/RedBearAK/toshy#requirements)
+    - Standard GNOME session - needs `Xremap` shell extension, see [**Requirements](https://github.com/RedBearAK/toshy#requirements)
+
+- [Oreon](https://oreonproject.org/) 10 Core (AlmaLinux 9.x-based)
+
+    - ISO now comes with KDE Plasma by default
 
 - RHEL and RHEL clones not listed should be supportable
 
@@ -156,7 +160,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # openSUSE (RPM-based packaging system)
 
-- [openSUSE Leap](https://www.opensuse.org/leap/) 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
+- [openSUSE Leap](https://get.opensuse.org/leap/) 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
 
     - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE desktop works (X11/Xorg or Wayland)
