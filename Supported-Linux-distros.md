@@ -232,7 +232,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Desktop is Xfce/Unicorn (X11/Xorg)
 
-- [Tuxedo OS](https://os.tuxedocomputers.com/) 1/2/3/4 (Ubuntu LTS-based)
+- [Tuxedo OS](https://tuxedocomputers.com/os) 1/2/3/4 (Ubuntu LTS-based)
 
     - X11/Xorg is the default for Tuxedo installer
     - Wayland available in "Advanced" installer options
@@ -250,7 +250,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - X11/Xorg only
     - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04
         - X11/Xorg only
-    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING!_**
+    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - **_PACKAGE CONFLICT IN REPO_**
         - X11/Xorg only
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
