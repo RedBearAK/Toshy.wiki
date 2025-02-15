@@ -143,14 +143,14 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
 
+- [Oreon](https://oreonproject.org/) 10 Core (AlmaLinux 9.x-based)
+
+    - ISO now comes with KDE Plasma 6.1+ by default
+
 - [Oreon](https://oreonproject.org/) Lime R2 (AlmaLinux 9.x-based)
 
     - Tested with "Standard" ISO
     - Standard GNOME session - needs `Xremap` shell extension, see [**Requirements](https://github.com/RedBearAK/toshy#requirements)
-
-- [Oreon](https://oreonproject.org/) 10 Core (AlmaLinux 9.x-based)
-
-    - ISO now comes with KDE Plasma by default
 
 - [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) and RHEL clones not listed should be supportable
 
@@ -385,16 +385,16 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 - [EndeavourOS](https://endeavouros.com/) (Arch-based)
 
-    - Most desktops should work in X11/Xorg
-    - GNOME desktop should work in X11/Xorg and Wayland (requires extension)
-    - KDE (Plasma) desktop should work in X11/Xorg and Wayland
+    - Most desktop environments should work in X11/Xorg
+    - Wayland+GNOME needs shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - KDE (Plasma) desktop works in X11/Xorg and Wayland
     - `plasma-wayland-session` can be installed
 
 - [Garuda Linux](https://garudalinux.org/) (Arch-based)
 
     - KDE Dr460nized works
     - KDE Lite also works
-    - GNOME will need shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME needs shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - Xfce, Cinnamon, i3wm, Qtile should work (not tested)
     - Sway should work (not tested)
     - Hyprland works
