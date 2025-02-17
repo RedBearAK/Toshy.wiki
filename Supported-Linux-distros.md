@@ -25,14 +25,14 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - Reported working by user (See Toshy issue #98)
 
-- [Fedora](https://fedoraproject.org/) 38/39/40/41 (upstream of CentOS Stream and RHEL)
+- [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE Plasma spin works (X11/Xorg or Wayland session)
-    - COSMIC works (using `ryanabx` COPR repo)
+    - COSMIC desktop environment works
     - Sway spin variant works
-    - Hyprland works (using JaKooLit Fedora-Hyprland setup script)
+    - Hyprland works (tested with JaKooLit Fedora-Hyprland setup script)
     - Cinnamon works (X11/Xorg or Wayland session)
     - Other spins like Budgie, i3 should work as well
 
@@ -58,7 +58,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- [AlmaLinux](https://almalinux.org/)/[Rocky Linux](https://rockylinux.org/)/[Eurolinux](https://en.euro-linux.com/) 10 (RHEL 10 clones/compatibles)
+- [ [AlmaLinux](https://almalinux.org/) / [Rocky Linux](https://rockylinux.org/) / [Eurolinux](https://en.euro-linux.com/) ] 10 (RHEL 10 clones/compatibles)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
