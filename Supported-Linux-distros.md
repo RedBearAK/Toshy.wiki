@@ -58,7 +58,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- [ [AlmaLinux](https://almalinux.org/) / [Rocky Linux](https://rockylinux.org/) / [Eurolinux](https://en.euro-linux.com/) ] 10 (RHEL 10 clones/compatibles)
+- [ [AlmaLinux](https://almalinux.org/) / [Rocky Linux](https://rockylinux.org/) ] 10 (RHEL 10 clones/compatibles)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
