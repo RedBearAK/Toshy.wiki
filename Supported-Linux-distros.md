@@ -151,7 +151,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 - [Oreon](https://oreonproject.org/) Lime R2 (AlmaLinux 9.x-based)
 
     - Tested with "Standard" ISO
-    - Standard GNOME session - needs `Xremap` shell extension, see [**Requirements](https://github.com/RedBearAK/toshy#requirements)
+    - Standard GNOME session - needs `Xremap` shell extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements)
 
 - [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) and RHEL clones not listed should be supportable
 
