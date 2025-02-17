@@ -200,10 +200,10 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Ubuntu variants and Ubuntu-based distros
 
-- [Bodhi Linux](https://www.bodhilinux.com/) 7.0 (Ubuntu-based)
+- [Bodhi Linux](https://www.bodhilinux.com/) 7.0 (Ubuntu 22.04 LTS based)
 
-    - Desktop is Enlightenment
-    - Install package `xapp` to remove some errors from log
+    - Desktop is Enlightenment (they call it "Moksha")
+    - If you see errors in log, install package `xapp`
 
 - [elementary OS](https://elementary.io/) 7.0/7.1/8 (Ubuntu-based)
 
