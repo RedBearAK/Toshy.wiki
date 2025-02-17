@@ -137,15 +137,16 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Use `toshy-config-start` or `toshy-debug` (verbose output)
         - Use `toshy-config-stop` to stop a background Toshy config
 
-- [Eurolinux](https://en.euro-linux.com/) 9.2 (RHEL 9 clone)
+- [Eurolinux](https://en.euro-linux.com/) 9.2 (RHEL 9 clone) - **DISCONTINUED**
 
+    - **Distro is now DISCONTINUED / DEAD**
     - Tested with "Server with GUI" installer choice
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
 
-- [Oreon](https://oreonproject.org/) 10 Core (AlmaLinux 9.x-based)
+- [Oreon](https://oreonproject.org/) 10 Core (AlmaLinux 10.x-based)
 
-    - ISO now comes with KDE Plasma 6.1+ by default
+    - Default desktop is KDE Plasma 6.3+ instead of GNOME
 
 - [Oreon](https://oreonproject.org/) Lime R2 (AlmaLinux 9.x-based)
 
