@@ -8,8 +8,10 @@ Here are some that I came up with or copied from other comments. Feel free to op
 
 Saving the changes to the file should make them immediately active in the terminal pane. 
 
+Some of the fixes will not work as expected unless you override one of the default VSCode-related keymaps. See further below for more information on that. 
+
 > [!CAUTION]
-> Doing this will cause these shortcuts to behave differently even when Toshy or Kinto are disabled. These remaps for the embedded terminal won't go away when the keymapper is not running, unless you open the `keybindings.json` file again and comment them all out and save the file. This could potentially cause some confusion unless you remember what is going on. This could also mess with using a terminal app like `nano`. 
+> Doing this will also cause these shortcuts to behave differently when Toshy or Kinto are disabled, and that behavior may not make much sense after the modifier keys move back to their original positions. These remaps for the embedded terminal won't go away when the keymapper is not running, unless you open the `keybindings.json` file again and comment them all out and save the file. This could potentially cause some major confusion unless you remember what is going on. This could also mess with using a terminal app like `nano`. 
 
 ```jsonc
 // Place your key bindings in this file to override the defaults
@@ -94,3 +96,59 @@ Some shortcuts are protected and can't be changed this way. For instance, you ca
 ```
 
 This keeps the shell from consuming the Ctrl+B key combo that is emitted by the physical equivalent of Cmd+B. 
+
+
+## Override keymap to fix some fixes
+
+
+It has come to my attention that I used a custom override keymap while developing these fixes, to overcome a deficiency caused by a default VSCode keymap. Namely, the `Meta+C` and `Ctrl+C` fixes will be affected by this. Placing a custom keymap in your `user_apps` editable slice should make those shortcuts work as intended in the embedded terminal pane. 
+
+```py
+####################################  USER APPS  #####################################
+###                                                                                ###
+###                                                                                ###
+###      ██    ██ ███████ ███████ ██████       █████  ██████  ██████  ███████      ###
+###      ██    ██ ██      ██      ██   ██     ██   ██ ██   ██ ██   ██ ██           ###
+###      ██    ██ ███████ █████   ██████      ███████ ██████  ██████  ███████      ###
+###      ██    ██      ██ ██      ██   ██     ██   ██ ██      ██           ██      ###
+###       ██████  ███████ ███████ ██   ██     ██   ██ ██      ██      ███████      ###
+###                                                                                ###
+###                                                                                ###
+######################################################################################
+### This is a good location in the config file for adding new custom keymaps for 
+### user applications and custom function keys. Watch out that you don't override 
+### any "general" shortcuts like Cmd+Z/X/C/V that may be defined below this section. 
+### Changes made between the "slice" marks will be retained by the Toshy installer 
+### if you reinstall and it finds matching start/end markers for each section. 
+
+###################################################################################################
+###  SLICE_MARK_START: user_apps  ###  EDITS OUTSIDE THESE MARKS WILL BE LOST ON UPGRADE
+
+# A "User hardware keys" empty keymap is typically in this slice as an example.
+
+keymap("User overrides: VSCodes overrides for not Chromebook/IBM", {
+    C("Super-c"):               C("Super-c"),                   # Default - Terminal - Sigint
+    C("Super-x"):               C("Super-x"),                   # Default - Terminal - Exit nano
+}, when = lambda ctx:
+    cnfg.screen_has_focus and
+    not (   isKBtype('Chromebook', map="vscodes ovr not cbook")(ctx) or 
+            isKBtype('IBM', map="vscodes ovr not ibm")(ctx) ) and
+    matchProps(clas=vscodeStr)(ctx)
+)
+
+###  SLICE_MARK_END: user_apps  ###  EDITS OUTSIDE THESE MARKS WILL BE LOST ON UPGRADE
+###################################################################################################
+```
+
+This will override this default VSCode supplementary keymap that tries to make `Ctrl+C` work in the embedded terminal **_without_** these special `keybindings.json` fixes: 
+
+```py
+keymap("VSCodes overrides for not Chromebook/IBM", {
+    C("Super-c"):               C("C-c"),                       # Default - Terminal - Sigint
+    C("Super-x"):               C("C-x"),                       # Default - Terminal - Exit nano
+}, when = lambda ctx:
+    not (   isKBtype('Chromebook', map="vscodes ovr not cbook")(ctx) or
+            isKBtype('IBM', map="vscodes ovr not ibm")(ctx) ) and
+    matchProps(clas=vscodeStr)(ctx)
+)
+```
