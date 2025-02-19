@@ -330,6 +330,9 @@ ui.key.menuAccessKeyFocuses
 
 Double-click the item to change it from "true" to "false", and the `Option/Alt` key will stop focusing the menu bar.  
 
+> [!TIP]  
+> The Zotero research app is based on Firefox and has a "Config Editor" button in its Advanced settings (scroll down to see it). This opens up a Firefox window, and the same fix from above with `menuAccessKeyFocuses` will prevent the `Alt` key from leaving the focus on the menu when it is released.  
+
 For VSCode/VSCodium/Code-OSS, use `Cmd+Shift+P` to open the command palette, enter `open user settings json` to open the settings JSON file where you need to place these lines:  
 
 ```json
@@ -351,6 +354,9 @@ If there is nothing else in your user settings JSON file, it would need to have 
 And the last line in every section of a JSON formatted file can't have a comma at the end, or there will be an error.  
 
 You may be prompted to restart the app after saving this particular set of lines, and it will change how the VSCode window looks, with a combined menu/titlebar. The `Option/Alt` key will no longer focus the menu bar.  
+
+> [!TIP]  
+> The Linux version of Slack is also an Eletron app like VSCode, but since there is no way to edit the advanced features or shortcuts like we can in VSCode variants, a different kind of solution needed to be [invented](https://github.com/RedBearAK/toshy/issues/447) to fix menu focus stealing.  
 
 ◊  
 
