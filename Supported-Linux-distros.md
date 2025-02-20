@@ -384,6 +384,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - `plasma-wayland-session` can be installed
     - See FAQ Re: Application Menu shortcut fix
 
+- [CachyOS](https://cachyos.org/) (Arch-based)
+
+    - All the usual DEs should work, just like other Arches
+    - Tested with MATE
+
 - [EndeavourOS](https://endeavouros.com/) (Arch-based)
 
     - Most desktop environments should work in X11/Xorg
