@@ -2,7 +2,7 @@ This is a list of Linux distributions and desktop variants where I've been able 
 
 In some cases, like Fedora Asahi Remix, the support was reported by users.  
 
-Testing has almost entirely been on 64-bit versions of the listed Linux distros, but some 32-bit distros can still be made to work, and there should normally be no problem running Toshy on the equivalent ARM version of the same distro.  
+Testing has almost entirely been on 64-bit versions of the listed Linux distros, but some 32-bit distros can still be made to work, and there should normally be no problem running Toshy on the equivalent ARM version of the same distro, on something like a Raspberry Pi. Though you will probably want a Pi 4B+ or later and at least 4GB of RAM as a minimum, unless you have an extremely lightweight desktop environment like IceWM, JWM or similar.  
 
 As noted elsewhere in the README, there is no Windows version of Toshy, unlike Kinto. But most commonly used desktop Linux distros should work at this point. Search the page for your distro name if you don't know what original distro it's based on.  
 
