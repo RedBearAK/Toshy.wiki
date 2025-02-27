@@ -298,14 +298,18 @@ I have recently (starting around mid-2024) encountered fatal (i.e., unfixable by
 - Zorin OS 16.x (Ubuntu-based)
 - Ubuntu Kylin 23.10 (Ubuntu-based)
 - Deepin 25 beta (Debian-based)
+- Linux Lite 7.2 (Ubuntu LTS-based)
 
-What has been observed has generally been packages (like `libsystemd0`) that have a dependency referenced with an equal sign (`=`) instead of greater than or equal to (`>=`), such that a minor variation of another package (slightly later version or just a distro-specific tag in the package version) would cause the dependency to not be met, so one or more of the necessary Toshy support packages were uninstallable. You will see the problem when attempting to install Toshy. 
+What has been observed has generally been packages (like `libsystemd0`) that have a dependency referenced with an equal sign (`=`) instead of greater than or equal to (`>=`), such that a minor variation of another package (slightly later version or just a distro-specific tag in the package version) would cause the dependency to not be met, so one or more of the necessary Toshy support packages were uninstallable. You will see the problem when attempting to install Toshy.  
 
-As far as I know, there's nothing I can do with broken dependencies between packages in a repo. Trying to force-install packages with APT while ignoring dependency conflicts would just result in a broken mess. These distros need to fix the broken dependencies in their repos. Which they do not appear to be doing on any reasonable timeline. 
+As far as I know, there's nothing I can do with broken dependencies between packages in a repo. Trying to force-install packages with APT while ignoring dependency conflicts would just result in a broken mess. These distros need to fix the broken dependencies in their repos. Which they do not appear to be doing on any reasonable timeline.  
 
-Earlier in the Zorin OS 16.x cycle, the Toshy installer worked fine, and Deepin 23 also worked (haven't tested since, it may be broken now). But currently Zorin OS 16.x is broken (while 17.x works) and Deepin 25 (beta) is broken in a similar way. Ubuntu Kylin, as noted above, was broken in 23.10, but 24.04 works. 
+Earlier in the Zorin OS 16.x cycle, the Toshy installer worked fine, and Deepin 23 also worked (haven't tested since, it may be broken now). But currently Zorin OS 16.x is broken (while 17.x works) and Deepin 25 (beta) is broken in a similar way. Ubuntu Kylin, as noted above, was broken in 23.10, but 24.04 works.  
 
-I don't know that there is a central cause for these issues, but I've only ever encountered this kind of problem in recent Debian/Ubuntu-based distros, not on any other distro type supported by the Toshy installer. If you know how and where to notify repo maintainers to get any of this fixed, please do so or let me know the right way/place to notify someone. 
+I don't know that there is a central cause for these issues, but I've only ever encountered this kind of problem in recent Debian/Ubuntu-based distros, not on any other distro type supported by the Toshy installer. If you know how and where to notify repo maintainers to get any of this fixed, please do so or let me know the right way/place to notify someone.  
+
+> [!TIP]  
+> In an update to this, a problem with the `zenity-common` package dependencies was just observed on a clean, updated install of Linux Lite 7.2. However in this case I was able to individually `apt upgrade` the `zenity-common` and `zenity` packages on Linux Lite 7.2, and then the Toshy installer was able to operate with errors.  
 
 ◊
 
@@ -452,7 +456,7 @@ Here's a list of some distros that have given me particular difficulties.
 
 - PCLinuxOS (independent distro)
 
-    - I don't even recall why, but I gave up on supporting this distro.
+    - I don't even recall the details, but I gave up on supporting this distro. From what I remember it had something to do with packaging or available packages.  
 
 - NixOS (independent distro)
 
