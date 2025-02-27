@@ -224,6 +224,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - X11/Xorg or Wayland+Plasma session
 
+- [Linux Lite](https://linuxliteos.com/) 7.2 (Ubuntu LTS-based)
+
+    - Small dependency glitch. See manual fix in notes [below](#dependency-conflicts-in-debianubuntu-based-distros)
+    - Desktop environment is Xfce
+
 - [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0 (Ubuntu-based)
 
     - Cinnamon desktop (X11/Xorg or Wayland)
