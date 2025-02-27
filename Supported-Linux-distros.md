@@ -303,7 +303,7 @@ I have recently (starting around mid-2024) encountered fatal (i.e., unfixable by
 - Zorin OS 16.x (Ubuntu-based)
 - Ubuntu Kylin 23.10 (Ubuntu-based)
 - Deepin 25 beta (Debian-based)
-- Linux Lite 7.2 (Ubuntu LTS-based) [manually fixable see tip]
+- Linux Lite 7.2 (Ubuntu LTS-based) [manually fixable, see tip below]
 
 What has been observed has generally been packages (like `libsystemd0`) that have a dependency referenced with an equal sign (`=`) instead of greater than or equal to (`>=`), such that a minor variation of another package (slightly later version or just a distro-specific tag in the package version) would cause the dependency to not be met, so one or more of the necessary Toshy support packages were uninstallable. You will see the problem when attempting to install Toshy.  
 
