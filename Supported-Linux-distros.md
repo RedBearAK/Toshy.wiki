@@ -254,22 +254,25 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 - [Ubuntu](https://ubuntu.com/) official variants tested:
 
     - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04
-        - X11/Xorg or Wayland+Plasma
+        - X11/Xorg or Wayland+Plasma works
     - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04
-        - X11/Xorg only
+        - Only X11/Xorg sessions currently available for LXQt
+        - Upcoming Wayland+LXQt session options should work (tested on Tumbleweed)
     - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04
-        - X11/Xorg only
+        - Only X11/Xorg currently available for Budgie
+        - Future Wayland+Budgie sessions might work with 'wlroots' method
     - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04
-        - X11/Xorg only
+        - Only X11/Xorg sessions currently available for Unity DE
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - **_PACKAGE CONFLICT IN REPO_**
-        - X11/Xorg only
+        - Only X11/Xorg sessions currently available for UKUI DE
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
-        - X11/Xorg only
+        - Only X11/Xorg sessions currently available for UKUI DE
     - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04
-        - X11/Xorg only
+        - Only X11/Xorg currently available for Xfce
+        - Future Wayland+Xfce sessions might work with 'wlroots' method
 
 - [Zorin OS](https://zorin.com/os/) 16.2/16.3 Core/Lite (Ubuntu-based) - **_NOT WORKING ANYMORE!_**
 
