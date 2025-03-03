@@ -224,7 +224,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - X11/Xorg or Wayland+Plasma session
 
-- [Linux Lite](https://linuxliteos.com/) 7.2 (Ubuntu LTS-based)
+- [Linux Lite](https://linuxliteos.com/) 7.2/7.4 (Ubuntu LTS-based)
 
     - Small dependency glitch. See manual fix in notes [below](#dependency-conflicts-in-debianubuntu-based-distros)
     - Desktop environment is Xfce
@@ -298,12 +298,12 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
 ## Dependency conflicts in Debian/Ubuntu-based distros
 
-I have recently (starting around mid-2024) encountered fatal (i.e., unfixable by me) dependency conflicts in repos of these Debian/Ubuntu-based distros: 
+I have recently (starting around mid-2024) encountered fatal (i.e., usually unfixable by me) dependency conflicts in repos of these Debian/Ubuntu-based distros: 
 
 - Zorin OS 16.x (Ubuntu-based)
 - Ubuntu Kylin 23.10 (Ubuntu-based)
 - Deepin 25 beta (Debian-based)
-- Linux Lite 7.2 (Ubuntu LTS-based) [manually fixable, see tip below]
+- Linux Lite 7.2/7.4 (Ubuntu LTS-based) [manually fixable, see tip below]
 
 What has been observed has generally been packages (like `libsystemd0`) that have a dependency referenced with an equal sign (`=`) instead of greater than or equal to (`>=`), such that a minor variation of another package (slightly later version or just a distro-specific tag in the package version) would cause the dependency to not be met, so one or more of the necessary Toshy support packages were uninstallable. You will see the problem when attempting to install Toshy.  
 
@@ -314,7 +314,7 @@ Earlier in the Zorin OS 16.x cycle, the Toshy installer worked fine, and Deepin 
 I don't know that there is a central cause for these issues, but I've only ever encountered this kind of problem in recent Debian/Ubuntu-based distros, not on any other distro type supported by the Toshy installer. If you know how and where to notify repo maintainers to get any of this fixed, please do so or let me know the right way/place to notify someone.  
 
 > [!TIP]  
-> A problem like this was observed on a clean, updated install of Linux Lite 7.2. However in that case I was able to individually `apt upgrade` the `zenity-common` and `zenity` packages on Linux Lite 7.2, and then the Toshy setup script was able to operate without errors and complete the install.  
+> A problem like this was observed on a clean, updated install of Linux Lite 7.2 (and now in 7.4 as well). However in that case I was able to individually `apt upgrade` the `zenity-common` and `zenity` packages on Linux Lite 7.2 (and 7.4), and then the Toshy setup script was able to operate without errors and complete the install.  
 
 ◊
 
