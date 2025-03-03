@@ -262,7 +262,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04
         - Only X11/Xorg currently available for Budgie
-        - Future Wayland+Budgie sessions might work with 'wlroots' method
+        - Future Wayland+Budgie sessions might work with `wlroots` method
     - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04
         - Only X11/Xorg sessions currently available for Unity DE
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
@@ -272,7 +272,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Only X11/Xorg sessions currently available for UKUI DE
     - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04
         - Only X11/Xorg currently available for Xfce
-        - Future Wayland+Xfce sessions might work with 'wlroots' method
+        - Future Wayland+Xfce sessions might work with `wlroots` method
 
 - [Zorin OS](https://zorin.com/os/) 16.2/16.3 Core/Lite (Ubuntu-based) - **_NOT WORKING ANYMORE!_**
 
