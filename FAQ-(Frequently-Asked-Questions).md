@@ -127,11 +127,27 @@ This modification should generally keep the keymapper from falling behind or "bu
 
 To get this modification of the keymapper it is necessary to reinstall Toshy, either from an existing zip/folder that you've downloaded recently, or from a newly downloaded zip. The Toshy installer will clone a new copy of the keymapper from its GitHub repo. Your chosen preference settings and customizations of the config file should be retained after the reinstallation of Toshy, as long as you kept your edits of the config file inside the marked "slices".  
 
-This passing through of "repeated" keystrokes has not been observed to cause any issue with remapping shortcut combos correctly, even if/when a whole combo is held down (only the last key encountered actually "repeats" in such cases anyway). There is a theoretical drawback of doing this where a single remapped key would suddenly return to its original state if it was held, but that would not be a recommended usage of the keymapper anyway (trying to remap a non-modifier key in a situation where you would be holding the remapped key down to repeat it). The keymapper is not fast enough to handle that kind of thing easily, especially with a complex config file with lots of conditional expressions, such as the config file used by Toshy. Combos like Cmd+Tab or Cmd+Grave don't seem to be allowed to repeat, so I've seen no practical issue with this solution to the buffering and CPU usage problem.  
+This passing through of "repeated" keystrokes has not been observed to cause any issue with remapping shortcut combos correctly, even if/when a whole combo is held down (only the last key encountered actually "repeats" in such cases anyway). There is a theoretical drawback of doing this where a single remapped key would suddenly return to its original state if it was held, but that would not be a recommended usage of the keymapper anyway (trying to remap a non-modifier key in a situation where you would be holding the remapped key down to repeat it). The keymapper is not fast enough to handle that kind of thing easily, especially with a complex config file with lots of conditional expressions, such as the config file used by Toshy. Combos like Cmd+Tab or Cmd+Grave don't seem to be allowed to repeat, so I've seen little practical issue with this solution to the buffering and CPU usage problem.  
+
+_[UPDATE: Actually it messes with shortcuts like the emacs movement shortcuts. If you want them be able to repeat, see note below on disabling the ignoring of repeating keys.]_  
 
 To check that you have the version of the keymapper that is doing this bypassing of repeated keystrokes, you can open the services log from the tray icon menu item, or with `toshy-services-log` in a terminal, and use the tray icon menu or `toshy-services-restart` in another terminal tab, and you should see a line showing the `xwaykeyz` version as the services restart. Or, use `btop` in the terminal and filter (with the `F` key) for `toshy`, then hold down a key in some kind of text app while watching the CPU usage of the `xwaykeyz` process. There may be a short spike initially, but during the holding of the repeating key the CPU usage of the keymapper should be close to zero.  
 
-If you do run into an issue with this modification of the keymapper, there is a way to disable the bypass using a new API call from the config file. Contact me if necessary, or check the README in the `xwaykeyz` repo under my GitHub account to see if I bothered to document it.  
+If you do run into an issue with this modification of the keymapper, there is a way to disable the bypass using a new API call from the config file. You may even find the API call in your config file (in the `keymapper_api` slice, if you first installed Toshy recently), or you may not (if you installed Toshy before any of this was implemented in the keymapper).  
+
+```py
+###########################################################
+# If you need to use something like the wordwise 'emacs' 
+# style shortcuts, and want them to be repeatable, use
+# the API call below to stop the keymapper from ignoring
+# "repeat" key events. This will use a bit more CPU while
+# holding any key down, especially while holding a key combo
+# that is getting remapped onto something else in the config.
+###########################################################
+# ignore_repeating_keys(False)
+```
+
+Just uncomment that last line to pass `False` to the API and stop the keymapper from ignoring the repeats. Unless you are doing something like gaming where you need to hold keys down while the game also stresses the CPU, you won't normally notice any real performance difference when going back to remapping repeats. But the keymapper will use a measurable amount of additional CPU while repeating a remapped combo.  
 
 **OLDER INFO FOR THIS FAQ ENTRY:**
 
