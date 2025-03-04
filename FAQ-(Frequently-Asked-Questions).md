@@ -50,6 +50,27 @@ Next test should come out on ONE LINE!
 Unicode and Shift Test: 🌹—€—‡—ÿ—‡ 12345 !@#$% |\ !!!!!!
 ```
 
+And here is what the output of the macro will look like if the Unicode entry shortcut (`Shift+Ctrl+U`) is not working, due to the system not using `ibus` (or possibly `fcitx`) as your input manager, or not being in a GTK-based app window:  
+
+```
+Class: 'org.kde.kwrite'
+Title: 'KWrite'
+Keybd: 'AT Translated Set 2 keyboard'
+Keyboard type: 'Windows'
+Next test should come out on ONE LINE!
+Unicode and Shift Test: 1f339
+2014
+20ac
+2014
+2021
+2014
+ff
+2014
+2021
+ 12345 !@#$% |\ !!!!!!
+ 
+```
+
 Previous advice below the line still works too:  
 
 * * *
