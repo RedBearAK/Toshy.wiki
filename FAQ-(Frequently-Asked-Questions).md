@@ -17,12 +17,15 @@ If you think app-specific remaps are working in general, but for some reason the
 
 **UPDATE:**  
 
-There are now a couple of "diagnostic" functions in the config file that should reveal the window attributes (and the keyboard device name) more easily in both X11/Xorg and Wayland environments, when you use one of these shortcuts:  
+There are now a couple of "diagnostic" functions in the config file that should reveal the window attributes (and the keyboard device name and several other things) more easily in both X11/Xorg and Wayland environments, when you use one of these shortcuts:  
 
 Safe to do in any application window:  
 
 ```
 Shift+Opt+Cmd+I,I (double-tap the "I" key while holding the mods)
+
+Alternative for apps that might use Shift+Opt+Cmd+I:
+Shift+Opt+Cmd+H,H (double-tap the "H" key while holding the mods)
 ```
 
 This should display a pop-up dialog box with useful info like the application class, window name/title, the name of the keyboard device, the keyboard type, environment info, and whether the focused app window is in any of the major app groups in the config file.  
