@@ -8,12 +8,6 @@ bash -c "$(curl -L https://raw.githubusercontent.com/RedBearAK/toshy/main/script
 
 The bootstrap script that this downloads and executes mostly just does what the more complicated older command in the section below would have done, but will pause for 10 seconds and allow you to cancel the full setup script with `Ctrl+C`, to possibly add installer flags or use alternate commands like `./setup_toshy.py show-env` before initiating the full setup. 
 
-To install a different branch (such as `dev_beta`) just change the two instances of `/main/` to the alternate branch name, like so:  
-
-```sh
-bash -c "$(curl -L https://raw.githubusercontent.com/RedBearAK/toshy/dev_beta/scripts/bootstrap.sh || wget -O - https://raw.githubusercontent.com/RedBearAK/toshy/dev_beta/scripts/bootstrap.sh)"
-```
-
 * * *
 
 # Older command with no bootstrap script (still works)
