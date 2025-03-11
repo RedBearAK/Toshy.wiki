@@ -6,7 +6,7 @@ Copy and paste this into a terminal for a one-command install:
 bash -c "$(curl -L https://raw.githubusercontent.com/RedBearAK/toshy/main/scripts/bootstrap.sh || wget -O - https://raw.githubusercontent.com/RedBearAK/toshy/main/scripts/bootstrap.sh)"
 ```
 
-The bootstrap script that this downloads and executes mostly just does what the more complicated older command in the section below would have done, but will pause for 10 seconds and allow you to cancel the full setup script with `Ctrl+C`, to possibly add installer flags or use alternate commands like `./setup_toshy.py show-env` before initiating the full setup. 
+The bootstrap script that this downloads and executes will give you the opportunity to pick a different branch to install from (if desired) and also allows for providing the usual installation options/flags you might want to use if you had downloaded the zip file yourself. Most users will find the default choices just fine.  
 
 * * *
 
