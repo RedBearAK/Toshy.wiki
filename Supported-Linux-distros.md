@@ -435,6 +435,15 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 # Independent distros
 
+- [Chimera](https://chimera-linux.org/) (apk, rolling release)
+
+    - To use single-command install on a fresh Chimera base:
+    - `doas apk add curl wget unzip`
+    - Init system is `dinit`, so no services available. Use:
+    - `toshy-config-start` or tray indicator item:
+    - "(Re)Start Config-Only"
+    - Python Tkinter package missing, so GUI preferences app **_will not work_**
+
 - [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7 (eopkg)
 
     - Budgie ISO tested, GNOME and MATE should work without issue
