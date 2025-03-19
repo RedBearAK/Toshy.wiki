@@ -53,7 +53,7 @@ Next test should come out on ONE LINE!
 Unicode and Shift Test: 🌹—€—‡—ÿ—‡ 12345 !@#$% |\ !!!!!!
 ```
 
-And here is what the output of the macro will look like if the Unicode entry shortcut (`Shift+Ctrl+U`) is not working, due to the system not using `ibus` (or possibly `fcitx`) as your input manager, or not being in a GTK-based app window:  
+And here is what the output of the macro will look like if the Unicode entry shortcut (`Shift+Ctrl+U`) is not working, due to the system not using `ibus` (or `fcitx5`, which seems to have better performance than `ibus`) as your input manager, or not being in a GTK-based app window:  
 
 ```
 Class: 'org.kde.kwrite'
@@ -412,7 +412,7 @@ https://github.com/RedBearAK/toshy/wiki/Embedded-terminal-in-VSCode-and-variants
 
 Sometimes, especially in virtual machines (but also on some bare metal installs) there is a problem in Linux with the "timing" of modifier key presses, leading to failures of some shortcut combos.  
 
-The Option-key special characters in particular rely on a shortcut combo (`Shift+Ctrl+U`), and if that doesn't work the special character can't be created. And the mimicry of the highlighting of "dead keys" characters will probably also fail, since it does stuff like `Shift+Left`.  
+The Option-key special characters in particular rely on a shortcut combo (`Shift+Ctrl+U`), and if that doesn't work the special character can't be created. And the mimicry of the highlighting of "dead keys" characters will probably also fail, since it does stuff like `Shift+Left`. (UPDATE: The performance of `fcitx5` around this compared to `ibus` seems completely different, and much better than `ibus`.)  
 
 This will also usually affect "macros" where you attempt to get the keymapper to type out multiple characters or strings or perform multiple shortcut combos when you use a shortcut. They may fail somewhere in the middle, or a shifted character will come out as a non-shifted character.  
 
@@ -447,9 +447,9 @@ See above for the fix using `throttle_delays()`.
 
 ## KDE Plasma and the Option-Key Special Characters
 
-KDE Plasma desktops don't generally use `ibus` (like GNOME desktops usually do by default), or `fcitx` as an input manager. So you may find that the Option-key special character Unicode shortcut of `Shift+Ctrl+U` will not do anything, and the Unicode address of the special character will appear on screen instead of the desired character. This is unfortunately apparently not a shortcut that is built into the Linux kernel input system in general.  
+KDE Plasma desktops don't generally use `ibus` (like GNOME desktops usually do by default), or `fcitx5` as an input manager. So you may find that the Option-key special character Unicode shortcut of `Shift+Ctrl+U` will not do anything, and the Unicode address of the special character will appear on screen instead of the desired character. This is unfortunately apparently not a shortcut that is built into the Linux kernel input system in general.  
 
-The fix for this, if you want to use those characters in KDE apps, is to install `ibus` and use `im-chooser` (or some other method like the Virtual Keyboard control panel in KDE Settings) to choose `ibus` as the input manager. You may also be able to use `fcitx` as I have seen some references to it supporting the `Shift+Ctrl+U` shortcut, but I haven't tested it.  
+The fix for this, if you want to use those characters in KDE apps, is to install `ibus` and use `im-chooser` (or some other method like the Virtual Keyboard control panel in KDE Settings) to choose `ibus` as the input manager. (UPDATE: The `im-chooser` app seems to be a deprecated way of doing things. Use the new "Virtual Keyboard" settings panel in Plasma 6.) You may also be able to use `fcitx5` as I have seen some references to it supporting the `Shift+Ctrl+U` shortcut, but I haven't tested it. (UPDATE: I have fully confirmed that `fcitx5` supports the Unicode shortcut, and also seems to have much better performance compared to `ibus`, which has a tendency to lose or allow keystrokes to become disordered when input is too quick, such as in keystroke macros.)  
 
 Otherwise, without a compatible input manager that responds to the `Shift+Ctrl+U` shortcut to enable Unicode character entry, the special characters will only work correctly in GTK-based applications, which seem to have the `ibus` response to that shortcut built into the GTK framework.  
 
