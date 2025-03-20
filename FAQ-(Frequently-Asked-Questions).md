@@ -637,11 +637,7 @@ This will load the tray icon automatically whenever you log in to your desktop, 
 
 ## The `toshy-services-log` command shows no output
 
-This is a problem on openSUSE Leap 15.x, possibly on other distros where a regular user doesn't automatically have access to the output from `journalctl` without using `sudo`. Toshy doesn't need to show any "system" output, because all of the Toshy services are "user" services. But the user on some distros like Leap will still need to be added to the `systemd-journal` group in order to see any output when trying to use the `toshy-services-log` command in the terminal, or when trying to use the tray icon menu item "Show Services Log" (which just runs that command in a new terminal window).  
-
-Personally I think this is a configuration error in Leap, but I'm not a distro maintainer, so maybe there is a good reason for users to be... restricted from seeing output from their own user service units... ? No, doesn't really make much sense.  
-
-To fix this, use the following command (change "testuser" to your actual user name) to add your user to the `systemd-journal` group, and then log out, wait 10 seconds (to allow user services like Toshy to be completely stopped), and log back in.  
+To fix this issue, try using the following command (change "testuser" to your actual user name) to add your user to the `systemd-journal` group, and then log out or reboot. If logging out, wait **at least** 10 seconds (to allow user services like Toshy to be completely stopped), and then log back in.  
 
 ```sh
 sudo usermod -aG systemd-journal testuser
@@ -649,11 +645,14 @@ sudo usermod -aG systemd-journal testuser
 
 Using `usermod -aG` here will prevent the command from removing all other groups from the user. Very important!  
 
-This is not a problem on most tested distros, and it's a pretty easy fix and not essential for the functioning of the project, so I may not add this solution to the Toshy installer script unless the same problem pops up on some other distros.  
+If this group addition fixes your problem and you have the time to spare, please open an issue and let me know what distro you are using.  
 
-The message about not being in the `systemd-journal` group also appears on Tumbleweed, but is only superficial in that case since the user is not actually restricted from seeing the output from Toshy's "user" services. The same command can be run to get rid of the superficial message.  
+The setup script has currently been modified to fix this automatically on known distros derived from the following base distro types:  
 
-UPDATE: I've run into the same kind of thing on CentOS Stream 8, so it probably also happens on RHEL and its clones.  
+- **Debian** (but not Ubuntu distros)
+- **openSUSE** (Leap, Aeon/MicroOS, Tumbleweed)
+- **RHEL** (AlmaLinux, CentOS, RHEL, Rocky, etc.)
+- **Solus** (independent distro)
 
 ◊  
 
