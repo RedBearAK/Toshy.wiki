@@ -136,7 +136,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Auto-start at login with systemd services not available
     - Cmd+Space (Alt+F1) shortcut must be assigned to app launcher menu
     - To manually start Toshy config from tray icon menu:
-        - "(Re)Start Config-Only" option will start Toshy config
+        - "Re/Start Config-Only" option will start Toshy config
         - "Stop Config-Only" option will stop background Toshy config
     - To manually start Toshy config from terminal:
         - Use `toshy-config-start` or `toshy-debug` (verbose output)
@@ -325,10 +325,10 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 - [antiX](https://antixlinux.com/) 22.x/23.x (Debian-based, related to MX Linux)
 
-    - Preliminary support, no SysVinit services yet, so no auto-start.
-    - Starting only the "config script" from the tray icon menu should work now.
+    - No SysVinit services, so no auto-start is available.
+    - Using the "Re/Start Config-Only" item from the tray icon menu should work.
     - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
-    - Only "rox-icewm" desktop verified/tested.
+    - Only "rox-icewm" desktop verified/tested. Others should work too.
 
 - [Debian](https://debian.org/) 12 tested and can be made to work:
 
@@ -441,7 +441,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - `doas apk add curl wget unzip`
     - Init system is `dinit`, so no services available. Use:
     - `toshy-config-start` or tray indicator item:
-    - "(Re)Start Config-Only"
+    - "Re/Start Config-Only"
     - Python Tkinter package missing, so GUI preferences app **_will not work_**
 
 - [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7 (eopkg)
