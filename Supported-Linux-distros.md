@@ -354,7 +354,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - NOTE: Long delay before services start (Zenity/GTK error?)
     - **_[NB: Deepin 25 has dependency error in repo - see note in section above]_**
 
-- [Kali Linux](https://www.kali.org/) 2023/2024 (Debian-based)
+- [Kali Linux](https://www.kali.org/) 2023/2024/2025 (Debian-based)
 
     - Tested with default desktop of Xfce
     - GNOME & KDE Plasma available in Kali installer
