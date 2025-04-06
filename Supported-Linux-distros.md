@@ -281,8 +281,9 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
 
-- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3 Core/Lite (Ubuntu-based)
+- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
 
+    - **_LITE BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION - see note in section below_**
     - X11/Xorg or Wayland+GNOME (requires extension)
     - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - GNOME Shell is version 43.x, any extension should work now
@@ -301,9 +302,10 @@ Task switching is also broken with the 24.04 beta UKUI desktop, in the sense tha
 
 ## Dependency conflicts in Debian/Ubuntu-based distros
 
-I have recently (starting around mid-2024) encountered fatal (i.e., usually unfixable by me) dependency conflicts in repos of these Debian/Ubuntu-based distros: 
+I have recently (starting around mid-2024) started encountering fatal (i.e., unfixable by me) dependency conflicts in repos of these Debian/Ubuntu-based distros: 
 
 - Zorin OS 16.x (Ubuntu-based)
+- Zorin OS 17.3 (Ubuntu-based)
 - Ubuntu Kylin 23.10 (Ubuntu-based)
 - Deepin 25 beta (Debian-based)
 - Linux Lite 7.2/7.4 (Ubuntu LTS-based) [manually fixable, see tip below]
