@@ -281,7 +281,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
 
-- [Zorin OS](https://zorin.com/os/) 17/17.1 Core/Lite (Ubuntu-based)
+- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3 Core/Lite (Ubuntu-based)
 
     - X11/Xorg or Wayland+GNOME (requires extension)
     - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
