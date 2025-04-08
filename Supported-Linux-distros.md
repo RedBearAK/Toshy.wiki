@@ -268,7 +268,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - **_PACKAGE CONFLICT IN REPO_**
         - Only X11/Xorg sessions currently available for UKUI DE
-    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
+    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04/25.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - Only X11/Xorg sessions currently available for UKUI DE
     - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04
         - Only X11/Xorg currently available for Xfce
