@@ -260,7 +260,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Upcoming Wayland+LXQt session options should work (tested on Tumbleweed)
     - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
-    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.0f
+    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04
         - Only X11/Xorg currently available for Budgie
         - Future Wayland+Budgie sessions might work with `wlroots` method
     - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04
