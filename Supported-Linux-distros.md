@@ -255,7 +255,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
     - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04
         - X11/Xorg or Wayland+Plasma works
-    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04
+    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04/25.04
         - Only X11/Xorg sessions currently available for LXQt
         - Upcoming Wayland+LXQt session options should work (tested on Tumbleweed)
     - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04
