@@ -395,8 +395,9 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
     - Installer will try to work on any distro that identifies as `arch`
 
-- [ArcoLinux](https://arcolinux.com/) (Arch-based)
+- [ArcoLinux](https://arcolinux.com/) (Arch-based) - **DISTRO DISCONTINUED**
 
+    - **Distro has officially been [discontinued](https://www.arcolinux.info/a-farewell-to-the-arcolinux-university/)**
     - ArcoLinuxL ISO (full installer) tested
     - Multiple desktops tested (GNOME, KDE, others)
     - X11/Xorg and Wayland (all working Wayland environments)
