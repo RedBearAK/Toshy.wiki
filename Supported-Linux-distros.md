@@ -191,15 +191,16 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # OpenMandriva (From Mandriva/Mandrake, DNF/RPM)
 
-- [OpenMandriva](https://www.openmandriva.org/) ROME 2023/2024 (rolling release variant)
+- [OpenMandriva](https://www.openmandriva.org/) Lx ROME 2023/2024 (rolling release variant)
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [OpenMandriva](https://www.openmandriva.org/) 5.0 (fixed release variant)
+- [OpenMandriva](https://www.openmandriva.org/) Lx ROCK 5.0/6.0 (fixed release variant)
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Toshy GUI preferences app not working on 6.0 release (TK version too new)
 
 ◊
 
