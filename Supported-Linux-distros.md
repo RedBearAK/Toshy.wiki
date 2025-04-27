@@ -275,6 +275,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Only X11/Xorg currently available for Xfce
         - Future Wayland+Xfce sessions might work with `wlroots` method
 
+- [Voyager](https://voyagerlive.org/) 25.04 (Ubuntu-based)
+
+    - Distro currently comes with GNOME and Xfce.
+    - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+
 - [Zorin OS](https://zorin.com/os/) 16.2/16.3 Core/Lite (Ubuntu-based) - **_NOT WORKING ANYMORE!_**
 
     - **_BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION - see note in section below_**
