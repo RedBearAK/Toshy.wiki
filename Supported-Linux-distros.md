@@ -444,10 +444,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 # Independent distros
 
-- [ALT Linux](https://getalt.org/en/) p11 Workstation (apt-get)
+- [ALT Linux](https://getalt.org/en/) 11.0 Workstation (apt-get)
 
     - **MUST** install `python3-modules-sqlite3` for setup script to work:
     - `sudo apt-get install python3-modules-sqlite3`
+    - Default desktop environment is GNOME at this time
     - Wayland+GNOME needs shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
 - [Chimera](https://chimera-linux.org/) (apk, rolling release)
