@@ -18,7 +18,7 @@ Fortunately, the `\x80` value being used for muting the boot chime in the exampl
 00000000 to 01111111 if unmuted, or 10000000 to 11111111 if muted
 ```
 
-Any value greater than 127 will cause the startup sound to be muted/off, simply because the most significant bit will be a "1" until the byte value goes below 128. But anything over 128 will include the actual volume level encoded in the less significant bits. 
+Any value greater than 127 will cause the startup sound to be muted/off, simply because the most significant bit will be a "1" until the byte value goes below 128. A value of exactly 128 will simply mute the boot chime while the rest of the bits will be zeros, but anything over 128 will include a non-zero volume level encoded in the less significant bits of the byte value. Thus the volume can be saved when muting via the script, by adding 128 to a sub-128 value, and restored when "unmuting" via the script by subtracting the 128 from any existing value over 128. 
 
 In my experiments, volume level values below 64 get very quiet, very quickly. Unless you have a very quiet space, you may not even hear the boot chime at a value of 32. A value of 64 is supposedly 50% volume, and going down to 56 was already pretty quiet. Even at 50% it's much quieter than the standard 100% boot chime volume. The default volume level seems to be the maximum value (127) after resetting the PRAM/NVRAM. This is why everyone always wants to mute the boot chime, I'm sure. But now, we can just make it quieter! From within Linux! I looked for years for a method to do this, but never found a reference to how it might be done. 
 
