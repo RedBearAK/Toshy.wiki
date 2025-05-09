@@ -1,5 +1,5 @@
 
-The Toshy project now contains a script that can be used to mute, unmute, reset, or set the volume level of the startup sound (aka the "boot chime") on an Apple computer, entirely from Linux. No install of macOS is needed on the system. The script has been tested on an iMac12,2 and a MacBookPro5,5 (so far). It can be used on any Mac where someone is running Linux, completely independently of Toshy. 
+The Toshy project now contains a script that can be used to mute, unmute, reset, or set the volume level of the startup sound (aka the "boot chime") on an Apple computer, entirely from Linux. No install of macOS is needed on the system. The script has been tested on an `iMac12,2` and a `MacBookPro5,5` (so far). It can be used on any Mac where someone is running Linux, completely independently of Toshy. 
 
 ## Requirements
 
