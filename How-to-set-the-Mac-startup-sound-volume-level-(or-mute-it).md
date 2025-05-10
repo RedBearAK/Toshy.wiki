@@ -38,9 +38,9 @@ I actually have no idea if a Mac could ever be damaged by writing something inco
 
 ## How many Mac models will the script work on? 
 
-No idea. It's worked perfectly on a few older Intel models so far. I kind of expect it to work on most Macs that can run Linux, especially models from the whole Intel era (2005-ish to 2021-ish). 
+No idea. It's worked perfectly on a few older Intel models so far. I kind of expect it to work on most Macs that can run Linux, especially models from the whole Intel era (2005-ish to 2021-ish). If you have the time and inclination, please report Mac models it works or doesn't work on, at the issues link below. So I can update this Wiki page. 
 
-I don't know yet if this works on the M-series Apple Silicon Macs. If you have the time and inclination, please report Mac models it works or doesn't work on, at the issues link below. So I can update this Wiki page. 
+I don't know yet if this would do anything at all on the M-series Apple Silicon Macs. If the LLM is correct on the firmware architecture of A-Si Macs being more like an iOS device, it seems unlikely that the script (or the `efivar` command) will work on such models. 
 
 Since this is dealing with an EFI variable, I assume the technique may be irrelevant for any Mac from before the Intel/UEFI era, but I could be wrong. 
 
