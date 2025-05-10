@@ -26,7 +26,9 @@ Claude stated that this is a common pattern used for storing information about s
 
 So, in this case any value greater than 127 seems to cause the startup sound to be muted/off, simply because the most significant bit will be a "1" until the byte value goes below 128. A value of exactly 128 will simply mute the boot chime while the rest of the bits will be zeros, but anything over 128 will include a non-zero volume level encoded in the less significant bits of the byte value. Thus the volume can be saved when muting via the script, by adding 128 to a sub-128 value, and restored when "unmuting" via the script by subtracting the 128 from any existing value over 128. 
 
-In my experiments, volume level values below 64 get very quiet, very quickly. Unless you have a very quiet space, you may not even hear the boot chime at a value of 32. A value of 64 is supposedly 50% volume, and going down to 56 was already pretty quiet. Even at 50% it's much quieter than the standard 100% boot chime volume. This may vary by Mac model in some cases. 
+In my experiments on the first couple of Macs (`iMac12,2` and `MacBookPro5,5`), volume level values below 64 got very quiet, very quickly. Unless you have a very quiet space, you may not even hear the boot chime at a value of 32. A value of 64 is supposedly 50% volume, and going down to 56 was already pretty quiet. Even at 50% it's much quieter than the standard 100% boot chime volume. 
+
+On a `MacBookPro4,1`, the boot chime was moderately loud even at a value of 32, and 127 was not perceptually much louder than 64. So the desired loudness will probably vary depending on the model and how the hardware interprets the volume level value you choose. 
 
 The default volume level seems to be the maximum value (127) after resetting the PRAM/NVRAM. This is why everyone always wants to mute the boot chime, I'm sure. But now, we can just make it quieter! From within Linux! I looked for years for a method to do this, but never found a reference to how it might be done. 
 
@@ -34,13 +36,19 @@ The default volume level seems to be the maximum value (127) after resetting the
 
 I actually have no idea if a Mac could ever be damaged by writing something incorrect to the NVRAM somehow. I'm just building on an existing technique that has been used successfully by many Mac owners to disable/mute the boot chime, and modifying part of that value without changing the length or any other part of the data being written to the EFI variable. The script doesn't touch or create any other EFI variable. I have observed no ill effects in testing, including from deleting the affected EFI key with the "reset" command, which I assume is similar to what happens when you do a PRAM/NVRAM reset. That's all I can say for sure. I can make no guarantees since I'm not an expert on UEFI or Apple firmware. If you run into a problem, please submit an issue about it ASAP, at the issues link below. 
 
-## Which Mac models will the script work on? 
+## How many Mac models will the script work on? 
 
-No idea. It's worked perfectly on a couple of older Intel models so far. I kind of expect it to work on any Mac that can run Linux, especially models from the whole Intel era (2005-ish to 2021-ish). 
+No idea. It's worked perfectly on a few older Intel models so far. I kind of expect it to work on most Macs that can run Linux, especially models from the whole Intel era (2005-ish to 2021-ish). 
 
-I don't know yet if this works on newer Apple Silicon Macs. If you have the time and inclination, please report Mac models it works or doesn't work on, at the issues link below. So I can update this Wiki page. 
+I don't know yet if this works on the M-series Apple Silicon Macs. If you have the time and inclination, please report Mac models it works or doesn't work on, at the issues link below. So I can update this Wiki page. 
 
 Since this is dealing with an EFI variable, I assume the technique may be irrelevant for any Mac from before the Intel/UEFI era, but I could be wrong. 
+
+## Tested Mac models
+
+- `iMac12,2` (2011, 24-inch, openSUSE Tumbleweed)
+- `MacBookPro5,5` (2009, 13-inch, Fedora 41)
+- `MacBookPro4,1` (2008, 15-inch, Fedora 40 & 42)
 
 ## Script options
 
