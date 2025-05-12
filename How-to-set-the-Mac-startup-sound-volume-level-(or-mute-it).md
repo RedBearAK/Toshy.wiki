@@ -128,3 +128,10 @@ Since this is dealing with an EFI variable, I assume the technique may be irrele
 - `MacBookPro5,5` (2009, 13-inch, Fedora 41)
 - `MacBookPro4,1` (2008, 15-inch, Fedora 40 & 42)
 
+## Someone else figured this out before you did!
+
+True. I just searched the web again for the first time in years after doing all this, and it turns out someone figured out the critical parts of this and published an article on Medium in April of 2022. 
+
+https://medium.com/@azureosk/removing-or-changing-the-volume-of-the-mac-startup-chime-in-linux-a0eaa96f8e49
+
+But, I can still say that I didn't know about that beforehand, and I created a script that lets you control the startup sound volume a lot more easily than pasting a bunch of complicated commands from a web article every time you want to mess with the startup sound settings. 
