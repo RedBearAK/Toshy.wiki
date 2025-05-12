@@ -46,7 +46,7 @@ info
 
 ## Picking the right volume level
 
-In my experiments on the first couple of Macs I tried (an `iMac12,2` and a `MacBookPro5,5`), volume level values below 64 got very quiet, very quickly. Unless you have a very quiet space, you may not even hear the boot chime at a value of 32. A value of 64 is supposedly 50% volume, and going down to 56 was already pretty quiet. Even at 50% it's much quieter than the standard 100% boot chime volume. 
+In my experiments on the first couple of Macs I tried (an `iMac12,2` and a `MacBookPro5,5`), volume level values below 64 got very quiet, very quickly. Unless you have a very quiet space, you may not even hear the boot chime at a value of 32. A value of 64 is supposedly 50% volume, and going down to 56 was already pretty quiet on those two models. Even at 50% it's much quieter than the standard 100% boot chime volume. 
 
 On the other hand, on a `MacBookPro4,1`, the boot chime was moderately loud even at a value of 32, and 127 was not perceptually much louder than 64. So the desired loudness will probably vary depending on the model and how the audio hardware reproduces the volume level value you choose. 
 
@@ -56,7 +56,7 @@ The default volume level seems to be the maximum value (127) after resetting the
 
 Short answer: I have no evidence to the contrary. 
 
-I actually have no idea if a Mac could ever be damaged by writing something incorrect to the NVRAM somehow. I'm just building on an existing technique that has been used successfully (and apparently safely) by many Mac owners to disable/mute the boot chime, and modifying part of that value without changing the length or any other part of the data being written to the EFI variable. The script doesn't touch or create any other EFI variable. I have observed no ill effects in testing, including from deleting the affected EFI key with the "reset" command, which I assume is similar to what happens when you do a PRAM/NVRAM reset. That's all I can say for sure. I can make no guarantees since I'm not an expert on UEFI or Apple firmware. If you run into a problem, please submit an issue about it ASAP, at the issues link below. 
+I actually have no idea if a Mac could ever be damaged by writing something incorrect to the NVRAM somehow. I'm just building on an existing technique that has been used successfully (and apparently safely) by many Mac owners to disable/mute the boot chime, and modifying part of that value without changing the length or any other part of the data being written to the EFI variable. The script doesn't touch or create any other EFI variable. I have observed no ill effects in testing, including from deleting the affected EFI key with the "reset" command, which I assume is similar to what happens when you do a PRAM/NVRAM reset. That's all I can say for sure. I can make no guarantees since I'm not an expert on UEFI or Apple firmware. If you run into a problem, please submit an issue about it ASAP, at the issues link above. 
 
 ## Problems, reports, or questions?
 
@@ -112,11 +112,11 @@ Accessible at runtime
 \x80              - Volume data (single byte)
 ```
 
-I don't know how accurate any of this is. But the supposition here is that the first four bytes are just a standard 32-bit UEFI header portion of the string, and nothing but the `\x07` part is necessary to accomplish what we're trying to do, with the `\x00\x00\x00` just being padding. If you have more information or understanding of this subject, let me know. 
+I don't know how accurate any of this is. But the supposition here is that the first four bytes are just a standard 32-bit UEFI header portion of the string, and nothing but the `\x07` part is necessary to accomplish what we're trying to do, with the `\x00\x00\x00` just being the rest of the 32 bits. If you have more information or understanding of this subject, let me know. 
 
 ## How many Mac models will the script work on? 
 
-No idea. It's worked perfectly on a few older Intel models so far (see "Testing" section below). Given the initial results, I kind of expect it to work on most Macs that can run Linux, especially models from the whole Intel era (2005-ish to 2021-ish) that use UEFI. If you have the time and inclination, please report any Mac models it works or doesn't work on, at the issues link below. So I can update this Wiki page. 
+No idea. It's worked perfectly on a few older Intel models so far (see "Testing" section below). Given the initial results, I kind of expect it to work on most Macs that can run Linux, especially models from the whole Intel era (2005-ish to 2021-ish) that use UEFI. If you have the time and inclination, please report any Mac models it works or doesn't work on, at the issues link above. So I can update this Wiki page. 
 
 I don't know yet if this would work on the post-Intel M-series Apple Silicon Macs. If the LLM is correct in suggesting the firmware architecture of A-Si Macs are more like iOS devices and use some variant of iBoot instead of UEFI, it seems unlikely that the script (or the `efivar` command) will do anything at all on such models. I've placed an additional check for the CPU architecture in the script, which will show an alert if the script is run on a non-Intel Apple system. 
 
