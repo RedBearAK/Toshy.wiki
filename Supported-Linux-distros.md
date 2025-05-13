@@ -206,6 +206,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Ubuntu variants and Ubuntu-based distros
 
+- [AnduinOS](https://www.anduinos.com/) 1.3 (Ubuntu-based)
+
+    - Desktop is GNOME, with extensions to look like Windows
+    - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+
 - [Bodhi Linux](https://www.bodhilinux.com/) 7.0 (Ubuntu 22.04 LTS based)
 
     - Desktop is Enlightenment (they call it "Moksha")
