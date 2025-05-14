@@ -41,11 +41,11 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Cinnamon works (X11/Xorg or Wayland session)
     - Other spins like Budgie, i3 should work as well
 
-- [Nobara](https://nobaraproject.org/) 38/39/40/41 (Fedora-based)
+- [Nobara](https://nobaraproject.org/) 38/39/40/41/42 (Fedora-based)
 
     - Tested the usual GNOME desktop variant (X11/Xorg and Wayland)
     - Many Toshy dependencies are pre-installed on Nobara
-    - Nobara pre-installs the `Extension Manager` app. Nice!
+    - Nobara GNOME pre-installs the `Extension Manager` app. Nice!
     - Enable the AppIndicator extension (pre-installed) for tray icon
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
