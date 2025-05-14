@@ -28,7 +28,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 - [Fedora Asahi Remix](https://asahilinux.org/fedora/) 39/40/41 (Fedora for Apple Silicon Macs)
 
-    - Reported working by user (See Toshy issue #98)
+    - Reported working by Toshy users in multiple issue threads
 
 - [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43 (upstream of CentOS Stream and RHEL)
 
