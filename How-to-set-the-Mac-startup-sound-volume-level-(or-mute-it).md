@@ -127,6 +127,7 @@ Since this is dealing with an EFI variable, I assume the technique may be irrele
 - `iMac12,2` (2011, 24-inch, openSUSE Tumbleweed)
 - `MacBookPro5,5` (2009, 13-inch, Fedora 41)
 - `MacBookPro4,1` (2008, 15-inch, Fedora 40 & 42)
+- `MacBook3,1` (2007, 13-inch, Fedora 40 & 42)
 
 ## Someone else figured this out before you did!
 
