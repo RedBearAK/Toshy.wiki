@@ -124,14 +124,16 @@ Since this is dealing with an EFI variable, I assume the technique may be irrele
 
 ## Tested Mac models
 
-- `iMac12,2` (2011, 24-inch, openSUSE Tumbleweed)
-- `MacBookPro5,5` (2009, 13-inch, Fedora 41)
-- `MacBookPro4,1` (2008, 15-inch, Fedora 40 & 42)
-- `MacBook3,1` (2007, 13-inch, Fedora 40 & 42)
+| ------ Model ID ------ | -- Year -- | --- Size --- | ---------- Linux Distro ---------- |
+|------------------------|:----------:|:------------:|------------------------------------|
+| **iMac12,2**           | 2011       | 24-inch      | openSUSE Tumbleweed                |
+| **MacBookPro5,5**      | 2009       | 13-inch      | Fedora 41                          |
+| **MacBookPro4,1**      | 2008       | 15-inch      | Fedora 40 & 42                     |
+| **MacBook3,1**         | 2007       | 13-inch      | Fedora 40 & 42                     |
 
 ## Someone else figured this out before you did!
 
-True. I just searched the web again for the first time in years after doing all this, and it turns out someone figured out the critical parts of this and published an article on Medium in April of 2022. 
+True. I just searched the web again for the first time in probably 4 or 5 years after doing all this, and it turns out someone figured out the critical parts of how to set the volume level and published it in an article on Medium in April of 2022. A good three years before I did. 
 
 https://medium.com/@azureosk/removing-or-changing-the-volume-of-the-mac-startup-chime-in-linux-a0eaa96f8e49
 
