@@ -144,7 +144,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 - ~~Eurolinux 9.2 (RHEL 9 clone)~~ - **_DISTRO DISCONTINUED_**
 
-    - ### **_Distro is now DISCONTINUED / DEAD_**
+    - ### **_EuroLinux is now DISCONTINUED / DEAD_**
     - Tested with "Server with GUI" installer choice
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
@@ -426,7 +426,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 - ~~[ArcoLinux](https://arcolinux.com/) (Arch-based)~~ - **_DISTRO DISCONTINUED_**
 
-    - ### **Distro has officially been [discontinued](https://www.arcolinux.info/a-farewell-to-the-arcolinux-university/)**
+    - ### **ArcoLinux has officially been [discontinued](https://www.arcolinux.info/a-farewell-to-the-arcolinux-university/)**
     - ArcoLinuxL ISO (full installer) tested
     - Multiple desktops tested (GNOME, KDE, others)
     - X11/Xorg and Wayland (all working Wayland environments)
