@@ -63,19 +63,19 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- [ [AlmaLinux](https://almalinux.org/) / [Rocky Linux](https://rockylinux.org/) ] 10 (RHEL 10 clones/compatibles)
+- [AlmaLinux](https://almalinux.org/) 10 (RHEL 10 compatible)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
     - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5 (RHEL 9 compatible)
+- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6 (RHEL 9 compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
     - Some non-default (but official) repos like CRB will be enabled
 
-- [ [AlmaLinux](https://almalinux.org/) | [Rocky Linux](https://rockylinux.org/) ] 9.2 (RHEL 9 clones)
+- [AlmaLinux](https://almalinux.org/) 9.2 (RHEL 9 clone)
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested (Wayland session requires extension)
@@ -142,9 +142,9 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
         - Use `toshy-config-start` or `toshy-debug` (verbose output)
         - Use `toshy-config-stop` to stop a background Toshy config
 
-- Eurolinux 9.2 (RHEL 9 clone) - **_DISCONTINUED_**
+- ~~Eurolinux 9.2 (RHEL 9 clone)~~ - **_DISTRO DISCONTINUED_**
 
-    - **_Distro is now DISCONTINUED / DEAD_**
+    - ### **_Distro is now DISCONTINUED / DEAD_**
     - Tested with "Server with GUI" installer choice
     - Default GNOME desktop tested (Wayland session requires extension)
     - Some non-default (but official) repos like CRB will be enabled
@@ -163,6 +163,24 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - Red Hat Enterprise Linux itself? Seems to work.
     - For others, try:
     - `./setup_toshy.py install --override-distro=rhel`
+
+- [Rocky Linux](https://rockylinux.org/) 10 (RHEL 10 clone)
+
+    - **UNTESTED: Rocky 10 is NOT released yet (as of mid-June 2025)**
+    - **Info below is copied from AlmaLinux 10 entry**
+    - **No difference from AlmaLinux 10 is anticipated**
+    - * - * - *
+    - Tested on "Workstation" installer choice
+    - Wayland appears to be the only session type now
+    - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+
+- [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6 (RHEL 9 clone)
+
+    - Tested with "Workstation" installer choice, not "Server with GUI"
+    - Default GNOME desktop tested (Wayland session requires extension)
+    - KDE Plasma desktop tested (Wayland session supported)
+    - Xfce live ISO tested also (Xfce is still X11 only)
+    - Some non-default (but official) repos like CRB will be enabled
 
 ◊
 
@@ -406,9 +424,9 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
     - Installer will try to work on any distro that identifies as `arch`
 
-- [ArcoLinux](https://arcolinux.com/) (Arch-based) - **DISTRO DISCONTINUED**
+- ~~[ArcoLinux](https://arcolinux.com/) (Arch-based)~~ - **_DISTRO DISCONTINUED_**
 
-    - **Distro has officially been [discontinued](https://www.arcolinux.info/a-farewell-to-the-arcolinux-university/)**
+    - ### **Distro has officially been [discontinued](https://www.arcolinux.info/a-farewell-to-the-arcolinux-university/)**
     - ArcoLinuxL ISO (full installer) tested
     - Multiple desktops tested (GNOME, KDE, others)
     - X11/Xorg and Wayland (all working Wayland environments)
