@@ -166,11 +166,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 - [Rocky Linux](https://rockylinux.org/) 10 (RHEL 10 clone)
 
-    - **UNTESTED: Rocky 10 is NOT released yet (as of mid-June 2025)**
-    - **Info below is copied from AlmaLinux 10 entry**
-    - **No difference from AlmaLinux 10 is anticipated**
-    - * - * - *
-    - Tested on "Workstation" installer choice
+    - Tested on system installed from KDE live ISO
     - Wayland appears to be the only session type now
     - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
