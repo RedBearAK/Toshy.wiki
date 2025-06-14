@@ -332,14 +332,14 @@ I have recently (starting around mid-2024) started encountering fatal (i.e., unf
 - Zorin OS 16.x (Ubuntu-based)
 - Zorin OS 17.3 (Ubuntu-based)
 - Ubuntu Kylin 23.10 (Ubuntu-based)
-- Deepin 25 beta (Debian-based)
+- Deepin 25 alpha and preview (Debian-based) [new beta working]
 - Linux Lite 7.2/7.4 (Ubuntu LTS-based) [manually fixable, see tip below]
 
 What has been observed has generally been packages (like `libsystemd0`) that have a dependency referenced with an equal sign (`=`) instead of greater than or equal to (`>=`), such that a minor variation of another package (slightly later version or just a distro-specific tag in the package version) would cause the dependency to not be met, so one or more of the necessary Toshy support packages were uninstallable. You will see the problem when attempting to install Toshy.  
 
 As far as I know, there's nothing I can do with broken dependencies between packages in a repo. Trying to force-install packages with APT while ignoring dependency conflicts would just result in a broken mess. These distros need to fix the broken dependencies in their repos. Which they do not appear to be doing on any reasonable timeline.  
 
-Earlier in the Zorin OS 16.x cycle, the Toshy installer worked fine, and Deepin 23 also worked (haven't tested since, it may be broken now). But currently Zorin OS 16.x is broken (while 17.x works) and Deepin 25 (beta) is broken in a similar way. Ubuntu Kylin, as noted above, was broken in 23.10, but 24.04 works.  
+Earlier in the Zorin OS 16.x cycle, the Toshy installer worked fine, and Deepin 23 also worked (haven't tested since, it may be broken now). But currently Zorin OS 16.x is broken (while 17.x works) and Deepin 25 (alpha and preview) is broken in a similar way [UPDATE: Deepin 25 beta is working]. Ubuntu Kylin, as noted above, was broken in 23.10, but 24.04 works.  
 
 I don't know that there is a central cause for these issues, but I've only ever encountered this kind of problem in recent Debian/Ubuntu-based distros, not on any other distro type supported by the Toshy installer. If you know how and where to notify repo maintainers to get any of this fixed, please do so or let me know the right way/place to notify someone.  
 
@@ -376,10 +376,14 @@ I don't know that there is a central cause for these issues, but I've only ever 
             - `AppIndicator and KStatusNotifierItem` (for tray icon)
             - `Logo Menu` (enable power options in its settings)
 
+- [Deepin](https://www.deepin.org/en/) 25 (Debian-based)
+
+    - New beta ISO is working as of 2025-06-13 (mid-June 2025)
+    - **_[NB: Deepin 25 alpha/preview had dependency error in repo - see note in section above]_**
+
 - [Deepin](https://www.deepin.org/en/) 23 (Debian-based)
 
     - NOTE: Long delay before services start (Zenity/GTK error?)
-    - **_[NB: Deepin 25 has dependency error in repo - see note in section above]_**
 
 - [Kali Linux](https://www.kali.org/) 2023/2024/2025 (Debian-based)
 
