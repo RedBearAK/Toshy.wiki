@@ -13,6 +13,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 - [Fedora and Fedora Variants](#fedora-and-fedora-variants)
 - [Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream](#red-hat-enterprise-linux-rhel-clones-centos-stream)
 - [openSUSE (RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
+- [Mageia](#mageia-from-mandrivamandrake-dnfrpm)
 - [OpenMandriva (From Mandriva/Mandrake, DNF/RPM)](#openmandriva-from-mandrivamandrake-dnfrpm)
 - [Ubuntu variants and Ubuntu-based distros](#ubuntu-variants-and-ubuntu-based-distros)
 - [Ubuntu Kylin issues](#ubuntu-kylin-issues)
@@ -200,6 +201,15 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
     - KDE desktop works (X11/Xorg or Wayland)
     - LXQt Wayland session options are working (`labwc` session recommended)
     - Other desktop choices should work, if session is X11/Xorg
+
+◊
+
+# Mageia (From Mandriva/Mandrake, DNF/RPM)
+
+- [Mageia](https://www.mageia.org) 9
+
+    - Wayland+Plasma 5 tested
+    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
 ◊
 
