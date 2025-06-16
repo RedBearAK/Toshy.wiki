@@ -13,7 +13,7 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 - [Fedora and Fedora Variants](#fedora-and-fedora-variants)
 - [Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream](#red-hat-enterprise-linux-rhel-clones-centos-stream)
 - [openSUSE (RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
-- [Mageia](#mageia-from-mandrivamandrake-dnfrpm)
+- [Mageia (From Mandriva/Mandrake, DNF/RPM)](#mageia-from-mandrivamandrake-dnfrpm)
 - [OpenMandriva (From Mandriva/Mandrake, DNF/RPM)](#openmandriva-from-mandrivamandrake-dnfrpm)
 - [Ubuntu variants and Ubuntu-based distros](#ubuntu-variants-and-ubuntu-based-distros)
 - [Ubuntu Kylin issues](#ubuntu-kylin-issues)
