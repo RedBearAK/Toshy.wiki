@@ -130,12 +130,12 @@ Since this is dealing with an EFI variable, I assume the technique may be irrele
 
 The startup sound volume level script has been successfully tested on the Mac models in the table below, for its ability to show the EFI variable info, mute, unmute (restoring an encoded volume level), and manually set a specific volume level. No problems were encountered on any of the tested models.   
 
-| ______ Model ID ______ | __ Year __ | ___ Size ___ | __________ Linux Distro __________ |
-|------------------------|:----------:|:------------:|------------------------------------|
-| **iMac12,2**           | 2011       | 24-inch      | openSUSE Tumbleweed                |
-| **MacBookPro5,5**      | 2009       | 13-inch      | Fedora 41                          |
-| **MacBookPro4,1**      | 2008       | 15-inch      | Fedora 40 & 42                     |
-| **MacBook3,1**         | 2007       | 13-inch      | Fedora 40 & 42                     |
+| . . . . Model ID . . . . | . . Year . . | . . . Size . . . | . . . . .  Linux Distro . . . . .  |
+|--------------------------|:------------:|:----------------:|------------------------------------|
+| **iMac12,2**             | 2011         | 24-inch          | openSUSE Tumbleweed                |
+| **MacBookPro5,5**        | 2009         | 13-inch          | Fedora 41                          |
+| **MacBookPro4,1**        | 2008         | 15-inch          | Fedora 40 & 42                     |
+| **MacBook3,1**           | 2007         | 13-inch          | Fedora 40 & 42                     |
 
 ## Someone else figured this out before you did!
 
