@@ -139,7 +139,7 @@ The startup sound volume level script has been successfully tested on the Mac mo
 
 ## Someone else figured this out before you did!
 
-True. I just searched the web again for the first time in probably 4 or 5 years after doing all this, and it turns out someone figured out the critical parts of how to set the volume level and published it in an article on Medium in April of 2022. A good three years before I did. 
+True. I just searched the web again for the first time in probably 4 or 5 years after doing all this, and it turns out someone figured out the critical parts of how to set the volume level and published it in an article on Medium in April of 2022. A good three years before I put all this together. 
 
 https://medium.com/@azureosk/removing-or-changing-the-volume-of-the-mac-startup-chime-in-linux-a0eaa96f8e49
 
