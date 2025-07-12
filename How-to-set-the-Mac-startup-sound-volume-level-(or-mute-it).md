@@ -143,4 +143,4 @@ True. I just searched the web again for the first time in probably 4 or 5 years 
 
 https://medium.com/@azureosk/removing-or-changing-the-volume-of-the-mac-startup-chime-in-linux-a0eaa96f8e49
 
-But, I can still say that I didn't know about that beforehand, and I created a script that lets you control the startup sound volume a lot more easily than pasting a bunch of complicated commands from a web article every time you want to mess with the startup sound settings. 
+But, I can still say that I didn't know about that beforehand, and I've created a user-friendly script that lets you control the startup sound volume a lot more easily than pasting a bunch of complicated commands from a web article every time you want to mess with the startup sound settings. 
