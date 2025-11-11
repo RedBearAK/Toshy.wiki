@@ -1,10 +1,10 @@
-This is a list of Linux distributions and desktop variants where I've been able to test Toshy. For those distros with release versions provided, that is just what I happened to download and test. Older or newer versions of the same distro, within reason, may also work. Or they may have major incompatibilities (each major RHEL/CentOS version has needed different special handling methods).  
+This is a list of Linux distributions and desktop environment (or window manager) variants where I've been able to test Toshy. For those distros with release versions provided, that is just what I happened to download and test. Older or newer versions of the same distro, within reason, may also work. Or they may have major incompatibilities (each major RHEL/CentOS version has needed different special handling methods, and Debian/Ubuntu are requiring some quirks handling lately).  
 
 In some cases, like Fedora Asahi Remix, the support was reported by users.  
 
 Testing has almost entirely been on 64-bit versions of the listed Linux distros, but some 32-bit distros can still be made to work, and there should normally be no problem running Toshy on the equivalent ARM version of the same distro, on something like a Raspberry Pi. Though you will probably want a Pi 4B+ or later and at least 4GB of RAM as a minimum, unless you have an extremely lightweight desktop environment like IceWM, JWM or similar.  
 
-As noted elsewhere in the README, there is no Windows version of Toshy, unlike Kinto. But most commonly used desktop Linux distros should work at this point. Search the page for your distro name if you don't know what original distro it's based on.  
+As noted in the main README, there is no Windows version of Toshy, unlike Kinto. But most of the popular or common desktop Linux distros should work at this point. Search the page for your distro name if you don't know what original distro it's based on.  
 
 ◊
 
@@ -283,25 +283,25 @@ As noted elsewhere in the README, there is no Windows version of Toshy, unlike K
 
 - [Ubuntu](https://ubuntu.com/) official variants tested:
 
-    - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04/25.04
-        - X11/Xorg or Wayland+Plasma works
-    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04/25.04
-        - Only X11/Xorg sessions currently available for LXQt
+    - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04/25.04/25.10
+        - X11/Xorg and Wayland+Plasma sessions supported
+    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04/25.04/25.10
+        - LXQt currently has only an X11/Xorg session available
         - Upcoming Wayland+LXQt session options should work (tested on Tumbleweed)
-    - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04/25.04
+    - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04/25.04/25.10
         - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
-    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04
-        - Only X11/Xorg currently available for Budgie
+    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04/25.10
+        - Budgie currently has only an X11/Xorg session available
         - Future Wayland+Budgie sessions might work with `wlroots` method
-    - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04
-        - Only X11/Xorg sessions currently available for Unity DE
+    - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04/(25.10 ISO was not published)
+        - Unity DE currently has only an X11/Xorg session available
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - **_PACKAGE CONFLICT IN REPO_**
-        - Only X11/Xorg sessions currently available for UKUI DE
+        - UKUI DE currently has only an X11/Xorg session available
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04/25.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
-        - Only X11/Xorg sessions currently available for UKUI DE
-    - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04/25.04
-        - Only X11/Xorg currently available for Xfce
+        - UKUI DE currently has only an X11/Xorg session available
+    - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04/25.04/25.10
+        - Xfce currently has only an X11/Xorg session available
         - Future Wayland+Xfce sessions might work with `wlroots` method
 
 - [Voyager](https://voyagerlive.org/) 25.04 (Ubuntu-based)
@@ -519,7 +519,7 @@ Here's a list of some distros that have given me particular difficulties.
 
 - KaOS Linux (Arch-related)
 
-    - Singular focus on Qt, many common dependency packages like `zenity` and anything related to GTK were missing.
+    - Singular focus on Qt, many common dependency packages like `zenity` and anything related to GTK were missing entirely from their repos.
 
 - PCLinuxOS (independent, descended from Mandriva)
 
