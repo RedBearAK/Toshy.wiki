@@ -9,17 +9,27 @@ The underlying cause is that in GNOME (at least for standard setups), palm rejec
 
 ## Confirming `libinput` handles your keyboard input
 
-By default Ubuntu uses `libinput`, but other distros may use something else. Running `lsinput` or `xinput` and `xinput list-props <id>` might give some indication, but I don't yet have a reliable way of determining this. (For instance, on my AMD laptop I can't confirm the driver, but on my desktop running lsinput mentions libinput as the driver).
+By default Ubuntu uses `libinput`, but other distros may use something else. Running `lsinput` or `xinput` and `xinput list-props <id>` might give some indication, but I don't yet have a reliable way of determining this. (For instance, on my AMD laptop I can't confirm the driver, but on my desktop running `lsinput` mentions `libinput` as the driver).
 
 ## Modifying libinput quirks
 
 Firstly, you may need to install the `libinput` command line tools:
 
+On a Debian or Ubuntu-based distro that uses APT:
+
 ```
 sudo apt install libinput-tools
 ```
 
-This provides the `libinput` CLI tool which can be used to verify that you have created the device quirk properly.
+On Fedora or RHEL/AlmaLinux/Rocky distro that uses DNF:
+
+```
+sudo apt install libinput-utils
+```
+
+(Other distro types will use their own package managers and package names.)  
+
+This provides the `libinput` CLI tool which can be used to verify that you have created the device quirk properly.  
 
 Next, as root create a local overrides quirk (following the instructions [here](https://wayland.freedesktop.org/libinput/doc/latest/device-quirks.html#installing-temporary-local-device-quirks)). 
 
