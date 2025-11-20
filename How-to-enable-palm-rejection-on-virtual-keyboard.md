@@ -24,7 +24,7 @@ sudo apt install libinput-tools
 On Fedora or RHEL/AlmaLinux/Rocky distro that uses DNF:
 
 ```
-sudo apt install libinput-utils
+sudo dnf install libinput-utils
 ```
 
 (Other distro types will use their own package managers and package names.)  
