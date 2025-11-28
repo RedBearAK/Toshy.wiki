@@ -130,6 +130,8 @@ To fix this, restarting the keymapper doesn't work, because the main problem isn
 
 The best way to avoid this is just to avoid touching the keyboard for a few seconds during the keymapper's startup phase, whenever you're restarting Toshy. Particularly as you are logging in to your desktop environment. I'm trying various mitigation techniques inside the keymapper, but they will never be perfect solutions, because the source of the problem is outside the keymapper, as a key press cycle gets separated between the original physical device and the keymapper's virtual keyboard device.  
 
+A keyboard device that for any reason has a habit of frequently disconnecting and reconnecting can make this issue occur more frequently. For instance, a Bluetooth device that goes into a low power mode, and then you wake it up and start typing, right as the keymapper detects the device again and tries to grab it. This or things like flaky KVM switches are probably some of the main situations where you might run into this problem more often.  
+
 ◊  
 
 
