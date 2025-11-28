@@ -122,6 +122,17 @@ toshy-services-restart
 ◊  
 
 
+## Keys Become Stuck or Unresponsive
+
+A particular environment where this has been observed to be more likely is KWin Wayland (KDE Plasma). What seems to happen in some cases is that the shell or compositor will be tracking key states, and then the keymapper will grab the keyboard device while you had a key pressed, leaving the part of the imput system that's tracking activity on that specific device left with only part of a press-release cycle. The keymapper's virtual keyboard can't reset it, so the key either becomes unresponsive, or at times may be repeating. A modifier key is more likely to act like it is being held down, affecting other keys and producing unexpected actions.  
+
+To fix this, restarting the keymapper doesn't work, because the main problem isn't inside the keymapper. Stop the keymapper, press the key that seems to be stuck (on the physical keyboard device where it was originally pressed), and then its state should be reset and you can restart Toshy.  
+
+The best way to avoid this is just to avoid touching the keyboard for a few seconds during the keymapper's startup phase, whenever you're restarting Toshy. Particularly as you are logging in to your desktop environment. I'm trying various mitigation techniques inside the keymapper, but they will never be perfect solutions, because the source of the problem is outside the keymapper, as a key press cycle gets separated between the original physical device and the keymapper's virtual keyboard device.  
+
+◊  
+
+
 ## Repeating Keys Keep Going After Release
 
 **IMPORTANT UPDATE FOR THIS FAQ ENTRY:**
