@@ -64,13 +64,13 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- [AlmaLinux](https://almalinux.org/) 10 (RHEL 10 compatible)
+- [AlmaLinux](https://almalinux.org/) 10.0 (RHEL 10 compatible)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
     - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6 (RHEL 9 compatible)
+- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6/9.7 (RHEL 9 compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
@@ -92,7 +92,7 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - Install AppIndicator extension from the Software app
     - RHEL 8.x and clones probably also work in a similar manner
 
-- [CentOS Stream](https://www.centos.org/) 10 (RHEL 10 upstream)
+- [CentOS Stream](https://www.centos.org/) 10 (RHEL 10 upstream, rolling)
 
     - Problems I encountered in testing CentOS Stream 10: 
     - On a fresh system I had no ability to install a web browser
@@ -105,7 +105,7 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - Download and install from Toshy zip the usual way
     - Wayland+GNOME requires 3rd-party shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [CentOS Stream](https://www.centos.org/) 9 (RHEL 9 upstream)
+- [CentOS Stream](https://www.centos.org/) 9 (RHEL 9 upstream, rolling)
 
     - Same info as the RHEL 9.x clones above
     - Tested with "Workstation" installer choice
@@ -162,7 +162,8 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
 - [RHEL](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) and RHEL clones not listed should be supportable
 
     - Red Hat Enterprise Linux itself? Seems to work.
-    - For others, try:
+    - For others, try one of these:
+    - `./setup_toshy.py install --override-distro=almalinux`
     - `./setup_toshy.py install --override-distro=rhel`
 
 - [Rocky Linux](https://rockylinux.org/) 10 (RHEL 10 clone)
@@ -171,7 +172,7 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - Wayland appears to be the only session type now
     - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6 (RHEL 9 clone)
+- [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6/9.7 (RHEL 9 clone)
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested (Wayland session requires extension)
