@@ -241,10 +241,11 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - Desktop is Enlightenment (they call it "Moksha")
     - If you see errors in log, install package `xapp`
 
-- [elementary OS](https://elementary.io/) 7.0/7.1/8 (Ubuntu-based)
+- [elementary OS](https://elementary.io/) 7.0/7.1/8.0/8.1 (Ubuntu-based)
 
-    - Tray icons are not supported in Pantheon desktop
-    - Wayland ("Secure") and X11/Xorg ("Classic") sessions supported
+    - For tray indicator icon support, follow instructions here:
+    - https://github.com/lenemter/wingpanel-indicator-namarupa
+    - Wayland ("Secure") and X11/Xorg ("Classic") sessions supported on 8.x
 
 - [Feren OS](https://ferenos.weebly.com/) 2023.04 (Ubuntu LTS-based)
 
