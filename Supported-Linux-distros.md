@@ -261,7 +261,7 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - Small dependency glitch. See manual fix in notes [below](#dependency-conflicts-in-debianubuntu-based-distros)
     - Desktop environment is Xfce
 
-- [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0 (Ubuntu-based)
+- [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0/22.1/22.3 (Ubuntu-based)
 
     - Cinnamon desktop (X11/Xorg or Wayland)
     - Xfce desktop (X11/Xorg only)
