@@ -403,9 +403,10 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Tested with default desktop of Xfce
     - GNOME & KDE Plasma available in Kali installer
 
-- [LMDE](https://linuxmint.com/download_lmde.php) 5/6 (Linux Mint Debian Edition)
+- [LMDE](https://linuxmint.com/download_lmde.php) 5/6/7 (Linux Mint Debian Edition)
 
-    - Default desktop is Cinnamon, works
+    - Default desktop is Cinnamon, Xorg and Wayland sessions supported
+    - **Wayland+Cinnamon still very buggy in 2026 (tray app menu problems)**
 
 - [MX Linux](https://mxlinux.org/) 21.x/23.x (Debian-based, related to antiX)
 
