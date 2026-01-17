@@ -10,16 +10,16 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
 
 ## Quick Links / Table of Contents
 
-- [Fedora and Fedora Variants](#fedora-and-fedora-variants)
-- [Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream](#red-hat-enterprise-linux-rhel-clones-centos-stream)
-- [openSUSE (RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
+- [Fedora and Fedora Variants (DNF/RPM)](#fedora-and-fedora-variants)
+- [Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream (DNF/RPM)](#red-hat-enterprise-linux-rhel-clones-centos-stream)
+- [openSUSE (Zypper/RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
 - [Mageia (From Mandriva/Mandrake, DNF/RPM)](#mageia-from-mandrivamandrake-dnfrpm)
 - [OpenMandriva (From Mandriva/Mandrake, DNF/RPM)](#openmandriva-from-mandrivamandrake-dnfrpm)
-- [Ubuntu variants and Ubuntu-based distros](#ubuntu-variants-and-ubuntu-based-distros)
+- [Ubuntu variants and Ubuntu-based distros (APT/DEB)](#ubuntu-variants-and-ubuntu-based-distros)
 - [Ubuntu Kylin issues](#ubuntu-kylin-issues)
 - [Dependency conflicts in Debian/Ubuntu-based distros](#dependency-conflicts-in-debianubuntu-based-distros)
-- [Debian and Debian-based distros](#debian-and-debian-based-distros)
-- [Arch, Arch-based and related distros](#arch-arch-based-and-related-distros)
+- [Debian and Debian-based distros (APT/DEB)](#debian-and-debian-based-distros)
+- [Arch, Arch-based and related distros (Pacman)](#arch-arch-based-and-related-distros)
 - [Independent distros](#independent-distros)
 - [Unsupportable distros?](#unsupportable-distros)
 
