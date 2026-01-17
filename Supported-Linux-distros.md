@@ -481,6 +481,12 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 # Independent distros
 
+- [AerynOS](https://aerynos.com/) alpha (moss, rolling release)
+
+    - Formerly named Serpent OS, still in development
+    - Offers COSMIC, KDE Plasma, GNOME, sway, etc.
+    - Support enabled by GitHub user @armerpunkt in PR [771](https://github.com/RedBearAK/Toshy/pull/771)
+
 - [ALT Linux](https://getalt.org/en/) 11.0 Workstation (apt-get)
 
     - **MUST** install `python3-modules-sqlite3` for setup script to work:
