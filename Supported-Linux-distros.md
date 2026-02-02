@@ -503,6 +503,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - "Re/Start Config-Only"
     - Python Tkinter package missing, so GUI preferences app **_will not work_**
 
+- [Gentoo](https://gentoo.org) (emerge, rolling release)
+
+    - Tested on minimal Gentoo with systemd, Xfce, X11/Xorg
+    - Calculate Linux and Redcore Linux may work, but UNTESTED 
+
 - [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7/4.8 (eopkg)
 
     - Budgie ISO tested, GNOME and MATE should work without issue
