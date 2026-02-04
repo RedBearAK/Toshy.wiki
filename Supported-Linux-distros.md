@@ -501,7 +501,8 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Init system is `dinit`, so no services available. Use:
     - `toshy-config-start` or tray indicator item:
     - "Re/Start Config-Only"
-    - Python Tkinter package missing, so GUI preferences app **_will not work_**
+    - Old GUI Preferences app **_will not work_** (Python Tkinter pkg missing)
+    - New GUI Preferences app ported to GTK-4 and works on Chimera
 
 - [Gentoo](https://gentoo.org) (emerge, rolling release)
 
