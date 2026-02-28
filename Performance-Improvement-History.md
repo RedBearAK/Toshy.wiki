@@ -1,6 +1,6 @@
 I'll use this Wiki page to record the performance improvements I've been able to make to the config and the keymapper, instead of continuing to fill up the README with new updates. 
 
-Performance started out really bad on older hardware, and even modern CPUs would have a core or thread saturated by the keymapper attempting to keep up with rapid typing. And there was a frequent "buffering" effect as key events built up in memory and couldn't come out fast enough. 
+Performance started out really bad on older hardware, and even modern CPUs would have a core or thread saturated by the keymapper attempting to keep up with rapid typing. And there was a frequent "buffering" effect as key events built up in memory and couldn't come out fast enough. (Edit: A cache for repeating input/output has been implemented, early 2026, that helps a lot with the buffering and CPU usage when holding a key down.)
 
 The buffering can still happen on really old CPUs, if the input is fast enough. But the overall performance has improved drastically during the last couple of months. It's worth noting that most of the CPU usage that happens while typing on a really old dual-core system actually appears to be coming from the editor itself, and the shell. The keymapper will only be a relatively small portion of the total CPU usage. 
 
@@ -8,9 +8,57 @@ Using a Python script to estimate the actual equivalent words-per-minute of my "
 
 ## Performance Improvement Updates
 
+### **2026-02-24 UPDATE**: 
+
+By implementing manual "hoisting" or pre-computation of all calls to the `matchProps()` function, storing the resulting returned closures (inner functions) in variables so that only the closure gets called each time the "when" conditional expressions are evaluated (i.e. on every keystroke), a surprising amount of improvement in performance was obtained. 
+
+|------- Machine -------|----------- CPU -----------|-- Before --|--------- After ---------|- Reduction -|
+|-----------------------|---------------------------|------------|-------------------------|-------------|
+| Acer Aspire 5 Slim    | Ryzen 7 3700U (4C/8T)     | ~1.1%      | ~0.6-0.8%               | ~27-45%     |
+| 2012 iMac             | Intel quad-core           | ≤1.8%      | ≤1.1% (often 0.8%)      | ~33%        |
+| 2007 White MacBook    | Core 2 Duo (2C/2T)        | ~11-12%    | ~4.0-4.4%               | ~63%        |
+
+As observed in the table, the impact is more significant on slower/older systems with fewer cores or threads. But the CPU usage observed in btop can also vary significantly if the default config throttle delays are changed from 12/18 to something like 6/9. After the drop to 4% on the 2007 MacBook, shortening the throttle delays raised it to about 7.5%. However this is only when doing the rapid typing test (200+ wpm in random key pressing). With normal typing the usage on the 2007 MacBook was more like 1.3%. With a more modern system like my 4c8t Ryzen 3700u laptop, normal typing shows 0.1-0.3% CPU usage with Toshy's complex config, after the addition of hoisted `matchProps()` call ("hmp_*") variables. 
+
+Even `matchProps()` calls using list-of-dicts arguments have been hoisted, which made a big impact. And calls to `matchProps()` that used to be done independently are now hoisted once and then only the closure gets used in conditionals. The process is relatively simple:
+
+```py
+###  Hoisted matchProps closures — factory runs once here, not on every key event  ###
+hmp_is_remote                   = matchProps(clas=remoteStr)        # Only needed for diagnostic dlg
+hmp_not_remote                  = matchProps(not_clas=remoteStr)
+hmp_is_terminal                 = matchProps(clas=termStr)
+hmp_not_term_or_remote          = matchProps(not_clas=terms_and_remotes_Str)
+hmp_not_vscode_or_remote        = matchProps(not_clas=vscodes_and_remotes_Str)
+hmp_is_vscode                   = matchProps(clas=vscodeStr)
+hmp_numlk_off                   = matchProps(numlk=False)
+hmp_is_browser                  = matchProps(clas=browsers_allStr)
+hmp_is_chrome_browser           = matchProps(clas=browsers_chromeStr)
+hmp_is_firefox_browser          = matchProps(clas=browsers_firefoxStr)
+hmp_is_filemanager              = matchProps(clas=filemanagerStr)
+
+# Hoisted list-of-dicts calls — pre-build inner closures at load time
+_dialog_escape_closures         = [matchProps(**dct) for dct in dialogs_Escape_lod]
+hmp_is_dialog_escape            = lambda ctx: any(c(ctx) for c in _dialog_escape_closures)
+_dialog_closewin_closures       = [matchProps(**dct) for dct in dialogs_CloseWin_lod]
+hmp_is_dialog_closewin          = lambda ctx: any(c(ctx) for c in _dialog_closewin_closures)
+```
+
+Then you just use the hoist variables in the conditionals, instead of directly calling on `matchProps()` over and over, or calling it repeatedly from inside the lambdas:
+
+```py
+when = lambda ctx:
+    not cnfg.forced_numpad and
+    cnfg.screen_has_focus and
+    hmp_numlk_off(ctx) and
+    hmp_not_kpad_devs(ctx) and
+    hmp_not_remote(ctx)
+```
+
+This wouldn't be worth the trouble normally with a more limited config file, but in a complex config with many modmaps and keymaps like the Toshy default config, with a few hundred effective calls to `matchProps()` (lists-of-dicts are recursive), it made an obvious difference, especially on low-end systems. 
+
 ### **2024-07-25 UPDATE**: 
 
-Measurable improvement in performance again, by removing more resursive lists of conditions and replacing with static regex strings. On a 2007 Core 2 Duo MacBook the maximum CPU usage of the config at high rates of key input was ~10%, while normal typing was around 3%. A 4-core Intel J4125 mini PC now shows ~2%, and a 4c/8t Ryzen 3700u laptop shows a forced maximum of ~2.5%, with normal typing using less than 1%. 
+Measurable improvement in performance again, by removing more resursive lists of conditions and replacing with static regex strings. On a 2007 Core 2 Duo MacBook the maximum CPU usage of the config at high rates of key input was ~10%, while normal typing was around 3%. A 4-core Intel J4125 mini PC now shows ~2%, and a 4c8t Ryzen 3700u laptop shows a forced maximum of ~2.5%, with normal typing using less than 1%. 
 
 ### **2024-07-05 UPDATE**: 
 
