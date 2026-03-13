@@ -269,6 +269,10 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - All desktops can be installed on the same Mint system:
     - `sudo apt install mint-meta-mate mint-meta-xfce mint-meta-cinnamon`
 
+- [NebiOS](https://nebios.org/) 10.2 (Ubuntu LTS-based)
+
+    - NebiDE uses Wayfire (wlroots window context provider)
+
 - [Pop!_OS](https://pop.system76.com/) 22.04/24.04 LTS (Ubuntu LTS-based)
 
     - X11/Xorg or Wayland+GNOME (requires extension)
