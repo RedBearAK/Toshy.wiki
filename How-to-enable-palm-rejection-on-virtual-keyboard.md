@@ -1,3 +1,11 @@
+**2026-03-25 UPDATE**: The Toshy setup script should now automatically install the libinput quirks file entry that causes the virtual keyboard device to be treated as "internal", so on laptops with touchpads the disable-while-typing feature should work normally, the same way it works without Toshy installed/enabled. If you have DWT enabled in your desktop environment.  
+
+This change was prompted by issue [#798](https://github.com/RedBearAK/Toshy/issues/798).  
+
+Previous contents of this Wiki article are preserved below the line:  
+
+---
+
 > Article contents graciously provided by a Toshy user in issue [#148](https://github.com/RedBearAK/toshy/issues/148).
 
 If you have installed Toshy on a laptop, you may notice that palm rejection is disabled when you start Toshy services (i.e. you will get random touchpad movement and taps register while typing, which can change window focus and do other annoying things).
