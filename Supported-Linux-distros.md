@@ -275,7 +275,8 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
 
 - [Pop!_OS](https://pop.system76.com/) 22.04/24.04 LTS (Ubuntu LTS-based)
 
-    - X11/Xorg or Wayland+GNOME (requires extension)
+    - X11/Xorg or Wayland+GNOME (GNOME requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - New Wayland-only COSMIC desktop environment supported
 
 - [Rhino Linux](https://rhinolinux.org/) (Ubuntu rolling release variant)
 
