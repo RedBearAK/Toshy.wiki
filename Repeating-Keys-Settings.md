@@ -10,6 +10,20 @@ In practice, this means you should rarely need to adjust your repeat settings ju
 
 Most desktop environments provide a GUI for adjusting keyboard repeat settings. The information below covers the CLI approach for common environments, which can be useful for troubleshooting or scripting.  
 
+The Toshy config sets `throttle_delays()` with small default values (a few milliseconds
+per keystroke) to ensure reliable output in environments like virtual machines, systems
+with older CPUs, and setups using input method frameworks like IBus. For normal typing
+and simple remaps this overhead is rarely noticeable, but for action lists (macros) that
+send multiple keystrokes per input, the delays multiply with each keystroke in the
+sequence. If a macro feels sluggish or you notice buffering when it repeats, you can try
+reducing the `throttle_delays()` values in your config. The keymapper enforces a 1ms
+minimum per keystroke internally regardless of what you set.
+
+> **Caution:** Reducing the throttle delays below the Toshy defaults may cause dropped
+> or misordered input in Unicode character entry sequences, multi-keystroke macros,
+> virtual machines, or systems using IBus or other input method frameworks. If you
+> experience those issues after lowering the values, restore the original defaults of 8 and 12.
+
  * * *  
 
 ## Contents  
