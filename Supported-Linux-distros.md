@@ -323,7 +323,7 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
 
-- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
+- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3/18/18.1 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
 
     - **_LITE BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION - see note in section below_**
     - X11/Xorg or Wayland+GNOME (requires extension)
