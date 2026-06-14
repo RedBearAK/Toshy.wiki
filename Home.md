@@ -10,6 +10,8 @@ The links below are also found in the sidebar on the right:
 
 [General improvements over Kinto](https://github.com/RedBearAK/toshy/wiki/General-improvements-over-Kinto)
 
+[Getting the Active Keyboard Layout in Linux Desktop Environments](https://github.com/RedBearAK/Toshy/wiki/Getting-the-Active-Keyboard-Layout-in-Linux-Desktop-Environments)
+
 [How to (persistently) change the Cmd Space remap](https://github.com/RedBearAK/toshy/wiki/How-to-(persistently)-change-the-Cmd-Space-remap)
 
 [How to add support for a new distro type](https://github.com/RedBearAK/toshy/wiki/How-to-add-support-for-a-new-distro-type)
