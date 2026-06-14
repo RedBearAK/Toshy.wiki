@@ -2,6 +2,8 @@
 
 The links below are also found in the sidebar on the right: 
 
+[Creating a Custom Keyboard Layout (nd How It Works with Toshy)](https://github.com/RedBearAK/Toshy/wiki/Creating-a-Custom-Keyboard-Layout-(and-How-It-Works-with-Toshy))
+
 [Embedded Terminal in VSCode and Variants](https://github.com/RedBearAK/toshy/wiki/Embedded-terminal-in-VSCode-and-variants)
 
 [FAQ (Frequently Asked Questions)](https://github.com/RedBearAK/toshy/wiki/FAQ-(Frequently-Asked-Questions))
