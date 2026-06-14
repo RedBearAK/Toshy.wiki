@@ -1,17 +1,23 @@
-This guide is for one specific wish: you want some keys on your keyboard to
-**type different characters** than your normal layout gives them — for example,
-you use a German keyboard but want the US-position brackets and braces
-(`[ ] { }`) for programming, without giving up German typing.
+Sometimes you want certain keys on your keyboard to **type different characters**
+than your current layout gives them. The reasons vary: adding the US-position
+brackets and braces (`[ ] { }`) to a German layout for programming, putting a
+currency symbol or an accented letter somewhere you can reach it, turning Caps
+Lock into Escape or Control, or any other case of "I want *this* key to produce
+*that*."
 
-The right tool for that is a small **custom keyboard layout**, not a Toshy
-remap. A layout change happens at the level that actually decides which
-character a key produces, so it is system-wide and permanent: it works in every
-application, at the login screen, on a text console, and — importantly — when
-Toshy is not running at all. (If you have solved this before with a Toshy config
-remap, this replaces that approach with one that no longer depends on Toshy
-being active.)
+Whatever the specific change, the right tool is a small **custom keyboard
+layout** — not a Toshy remap. A layout change happens at the level that actually
+decides which character a key produces, so it is system-wide and permanent: it
+works in every application, at the login screen, on a text console, and —
+importantly — when Toshy is not running at all. (If you've solved something like
+this before with a Toshy config remap, a custom layout replaces it with an
+approach that no longer depends on Toshy being active.)
 
-The whole thing is one short file you create in your home directory.
+This guide walks through the whole process — it comes down to one short file in
+your home directory — using a single concrete change as the running example: a
+German keyboard that gains the US-position brackets and braces for programming
+while keeping German typing intact. The same steps apply to any character change
+you want; just substitute your own keys and symbols.
 
 ---
 
@@ -25,12 +31,8 @@ There are two different problems people often mix up:
 - **"I want some keys to type different characters."** That is a layout change,
   and that is what this guide covers.
 
-The two are independent and they cooperate (see Section 8), so doing this does
-not interfere with Toshy.
-
-Throughout, the running example is: a **German (QWERTZ)** keyboard, adding
-`[ ] { }` on the keys where US keyboards have them, reached with **AltGr**, while
-the keys keep producing their normal German characters otherwise.
+The two are independent and they cooperate (see Section 8), so making a custom
+layout does not interfere with Toshy.
 
 ---
 
