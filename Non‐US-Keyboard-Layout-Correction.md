@@ -103,6 +103,29 @@ Because each of these stops the running process first, you can, for example, be
 watching `toshy-debug` in a terminal, then later restart from the tray menu, and
 nothing is left double-running.
 
+### Where layout detection works
+
+Correction only does anything if it can detect your active layout, and detection
+is handled per desktop environment. Coverage is not yet complete, but it includes
+the most popular environments, on both X11 and Wayland:
+
+- **KDE Plasma** (X11 and Wayland)
+- **GNOME** (X11 and Wayland)
+- **Cinnamon** (X11 and Wayland)
+- **COSMIC** (Wayland)
+- **Any other X11 desktop** — a generic X11 reader covers desktops without a
+  dedicated backend, so most X11 setups work even if not named above.
+- **Generic Wayland compositors** (wlroots / Smithay based) — covered where the
+  compositor re-sends keymap information to background clients. This works on some
+  compositors and not others, depending on how they behave, so it's the least
+  certain category.
+
+If you enable correction in an environment with no working detection backend, the
+feature stays inert rather than guessing — it simply does nothing, and says so in
+the verbose log (`toshy-debug`). If your environment isn't covered and you'd like
+it to be, that's useful to report, especially for Wayland compositors where
+behavior varies.
+
 ### Important: existing configs need this added by hand
 
 If you installed Toshy before this feature existed, your config file's editable
