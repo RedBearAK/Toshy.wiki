@@ -329,7 +329,7 @@ Try them with correction off and on if you want to feel the difference directly.
 
 ### Seeing what Toshy detected
 
-Single-tap (or double-tap for a pop-up dialog) `Shift+Alt+Cmd+I` to see the
+Use the shortcut `Shift+Alt+Cmd+H,H` (Double-tap the "H") to see the
 context Toshy has detected, including your keyboard. This is handy to include
 when reporting results.
 
