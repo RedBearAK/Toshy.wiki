@@ -514,10 +514,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Tested on minimal Gentoo with systemd, Xfce, X11/Xorg
     - Calculate Linux and Redcore Linux may work, but UNTESTED 
 
-- [NixOS](https://nixos.org/)
+- [NixOS](https://nixos.org/) nixos-unstable (nix, declarative)
 
-    - Install verified on NixOS Unstable ISO, KDE Plasma 6
     - See files in the `nix` subfolder for install instructions
+    - Install verified on NixOS Unstable ISO with KDE Plasma 6
+    - All supported X11/Xorg and Wayland environments should work
 
 - [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7/4.8 (eopkg)
 
