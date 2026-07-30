@@ -550,4 +550,5 @@ Here's a list of some distros that have given me particular difficulties.
 
     - This distro seems to be incapable of booting to a graphical login session in a QEMU/KVM libvirt virtual machine environment, regardless of which type of video adapter setting is chosen. Strangely, I can get the ISOs to boot and install the OS, but then the installed OS simply will not run an X11 session without errors. So, no practical way to test the distro and possibly add support for it, without dedicating real hardware to it.  
 
+
 §
