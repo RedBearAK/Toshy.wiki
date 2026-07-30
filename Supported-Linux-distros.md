@@ -514,6 +514,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Tested on minimal Gentoo with systemd, Xfce, X11/Xorg
     - Calculate Linux and Redcore Linux may work, but UNTESTED 
 
+- [NixOS](https://nixos.org/)
+
+    - Install verified on NixOS Unstable ISO, KDE Plasma 6
+    - See files in the `nix` subfolder for install instructions
+
 - [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7/4.8 (eopkg)
 
     - Budgie ISO tested, GNOME and MATE should work without issue
@@ -544,9 +549,5 @@ Here's a list of some distros that have given me particular difficulties.
 - PCLinuxOS (independent, descended from Mandriva)
 
     - This distro seems to be incapable of booting to a graphical login session in a QEMU/KVM libvirt virtual machine environment, regardless of which type of video adapter setting is chosen. Strangely, I can get the ISOs to boot and install the OS, but then the installed OS simply will not run an X11 session without errors. So, no practical way to test the distro and possibly add support for it, without dedicating real hardware to it.  
-
-- NixOS (independent distro)
-
-    - Toshy's file locations and structure makes it difficult to integrate with the declarative package management mechanisms used by NixOS. There's an issue thread about it if you think you have some idea how to fix that. 
 
 §
