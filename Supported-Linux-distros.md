@@ -492,6 +492,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Offers COSMIC, KDE Plasma, GNOME, sway, etc.
     - Support enabled by GitHub user @armerpunkt in PR [771](https://github.com/RedBearAK/Toshy/pull/771)
 
+- [Alpine Linux](https://alpinelinux.org) Extended ISO (apk, rolling release)
+
+    - Tested with XFCE desktop via Alpine Extended ISO
+    - For smoother bootstrap do `apk add bash curl` first (optional)
+
 - [ALT Linux](https://getalt.org/en/) 11.0 Workstation (apt-get)
 
     - **MUST** install `python3-modules-sqlite3` for setup script to work:
