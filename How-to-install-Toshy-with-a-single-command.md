@@ -3,7 +3,7 @@
 Copy and paste this into a terminal for a one-command install:
 
 ```sh
-bash -c "$(curl -L https://raw.githubusercontent.com/RedBearAK/toshy/main/scripts/bootstrap.sh || wget -O - https://raw.githubusercontent.com/RedBearAK/toshy/main/scripts/bootstrap.sh)"
+sh -c "$(curl -L https://raw.githubusercontent.com/RedBearAK/toshy/main/scripts/bootstrap.sh || wget -O - https://raw.githubusercontent.com/RedBearAK/toshy/main/scripts/bootstrap.sh)"
 ```
 
 The bootstrap script that this downloads and executes will give you the opportunity to pick a different branch to install from (if desired) and also allows for providing the usual installation options/flags you might want to use if you had downloaded the zip file yourself. Most users will find the default choices just fine.  
