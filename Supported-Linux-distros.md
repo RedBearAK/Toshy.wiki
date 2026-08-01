@@ -403,6 +403,13 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
     - NOTE: Long delay before services start (Zenity/GTK error?)
 
+- [Devuan](https://devuan.org) (Debian-based, no systemd)
+
+    - Untested, but it's just Debian without systemd
+    - Init system is not `systemd`, so no services available. Use:
+    - `toshy-config-start` or tray indicator item:
+    - "Re/Start Config-Only"
+
 - [Kali Linux](https://www.kali.org/) 2023/2024/2025 (Debian-based)
 
     - Tested with default desktop of Xfce
@@ -451,6 +458,13 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - X11/Xorg and Wayland (all working Wayland environments)
     - `plasma-wayland-session` can be installed
     - See FAQ Re: Application Menu shortcut fix
+
+- [Artix Linux](https://artixlinux.org) (Arch-based, no systemd)
+
+    - Untested, but it's just Arch without systemd. Should work.
+    - Init system is not `systemd`, so no services available. Use:
+    - `toshy-config-start` or tray indicator item:
+    - "Re/Start Config-Only"
 
 - [CachyOS](https://cachyos.org/) (Arch-based)
 
