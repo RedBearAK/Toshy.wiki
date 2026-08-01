@@ -299,7 +299,7 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
         - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04/25.10
         - Budgie currently has only an X11/Xorg session available
-        - Future Wayland+Budgie sessions might work with `wlroots` method
+        - Wayland+Budgie sessions may work with `wlroots` method (if using `labwc` or similar)
     - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04/(25.10 ISO was not published)
         - Unity DE currently has only an X11/Xorg session available
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
