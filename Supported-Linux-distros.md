@@ -27,11 +27,11 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
 
 # Fedora and Fedora Variants
 
-- [Fedora Asahi Remix](https://asahilinux.org/fedora/) 39/40/41 (Fedora for Apple Silicon Macs)
+- [Fedora Asahi Remix](https://asahilinux.org/fedora/) 39/40/41/42/43 (Fedora for Apple Silicon Macs)
 
     - Reported working by Toshy users in multiple issue threads
 
-- [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43 (upstream of CentOS Stream and RHEL)
+- [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43/44 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
@@ -50,12 +50,12 @@ As noted in the main README, there is no Windows version of Toshy, unlike Kinto.
     - Enable the AppIndicator extension (pre-installed) for tray icon
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41 (Fedora-based immutables)
+- [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41/42/43/44 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
 
-- [Ultramarine Linux](https://ultramarine-linux.org/) 38/39/40/41 (Fedora-based)
+- [Ultramarine Linux](https://ultramarine-linux.org/) 38/39/40/41/42/43 (Fedora-based)
 
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
     - KDE Plasma, Budgie, Xfce ISOs should all work
