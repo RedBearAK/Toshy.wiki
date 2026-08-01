@@ -494,8 +494,11 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 - [Alpine Linux](https://alpinelinux.org) Extended ISO (apk, rolling release)
 
-    - Tested with XFCE desktop via Alpine Extended ISO
+    - Tested with XFCE desktop installed via Alpine Extended ISO
     - For smoother bootstrap do `apk add bash curl` first (optional)
+    - Init system is `openrc`, so no services available. Use:
+    - `toshy-config-start` or tray indicator item:
+    - "Re/Start Config-Only"
 
 - [ALT Linux](https://getalt.org/en/) 11.0 Workstation (apt-get)
 
