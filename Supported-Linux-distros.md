@@ -1,10 +1,12 @@
 This is a list of Linux distributions and desktop environment (or window manager) variants where I've been able to test Toshy. For those distros with release versions provided, that is just what I happened to download and test. Older or newer versions of the same distro, within reason, may also work. Or they may have major incompatibilities (each major RHEL/CentOS version has needed different special handling methods, and Debian/Ubuntu are requiring some quirks handling lately).  
 
-In some cases, like Fedora Asahi Remix, the support was reported by users.  
+In some cases, like Fedora Asahi Remix or Red Hat Enterprise Linux, the support was reported by users. A few distros have not been tested but are so similar to an existing distro that they are virtually gauranteed to work, so they are listed specifically (e.g., Artix, Devuan, which are variants of Arch, Debian).  
 
-Testing has almost entirely been on 64-bit versions of the listed Linux distros, but some 32-bit distros can still be made to work, and there should normally be no problem running Toshy on the equivalent ARM version of the same distro, on something like a Raspberry Pi. Though you will probably want a Pi 4B+ or later and at least 4GB of RAM as a minimum, unless you have an extremely lightweight desktop environment like IceWM, JWM or similar.  
+Testing has almost entirely been on 64-bit versions of the listed Linux distros, but some 32-bit variants can still be made to work. There should normally be no problem running Toshy on the equivalent ARM version of the same distro, on something like a Raspberry Pi. Though you will probably want a Pi 4B+ or later and at least 4GB of RAM as a minimum, unless you have an extremely lightweight desktop environment like IceWM, JWM or similar.  
 
-As noted in the main README, there is no Windows version of Toshy, unlike Kinto. But most of the popular or common desktop Linux distros should work at this point. Search the page for your distro name if you don't know what original distro it's based on.  
+As noted in the main README, there is no Windows version of Toshy, unlike Kinto, the project that Toshy used for inspiration. But most of the popular or common desktop Linux distros should work with Toshy at this point. Search this page for your distro name. If you don't find it and don't know what original distro it's based on, ask a search engine or LLM, or look at `/etc/os-release` for a field like `ID` or `ID_LIKE` to see if its base distro is listed here as supported.  
+
+Some distros have quirks or pre-requisites that couldn't be solved in the setup script. These will be noted under the distro name or in special call-out notes.  
 
 ◊
 
