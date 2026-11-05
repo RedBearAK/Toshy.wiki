@@ -317,6 +317,31 @@ If that doesn't work out well, you'll need to add it to the custom dictionary de
 ◊  
 
 
+## Remaps don't work over VNC, RDP or other remote access software
+
+Toshy's keymapper works by "grabbing" real Linux input devices, the kind that show up in the list from the `toshy-devices` command. Keyboard input that arrives over the network through remote access software usually never appears as one of those devices. A lot of this software injects its input using `libei` (in Wayland sessions) or `XTEST` (in X11/Xorg sessions), and the keymapper has no way to see or remap input that comes in that way.  
+
+This has come up with VNC and RDP servers. It is also why a system that is a client of a network KVM switch app (Synergy, Deskflow, Input Leap, Barrier) doesn't get any remaps applied to the input coming from the server system.  
+
+There isn't anything Toshy can do about this by itself. The remote access software on the Linux system where Toshy is running would need to create a real virtual keyboard device for the input it receives.  
+
+### Workaround: Sunshine and Moonlight
+
+Some game streaming software does exactly that. A couple of Toshy users have reported that running Sunshine on the Linux system, and connecting to it with the Moonlight client, creates a device named "Keyboard passthrough" that the keymapper can grab. Toshy's remaps then work on the remote input.  
+
+https://github.com/LizardByte/Sunshine/releases  
+
+https://github.com/moonlight-stream/moonlight-qt/releases  
+
+Some things to know if you try this:  
+
+- If you are connecting from a Mac, the "Keyboard passthrough" device will probably need to be set as an "Apple" keyboard type in the config file. See the [permanent keyboard type override](https://github.com/RedBearAK/toshy/wiki/FAQ-(Frequently-Asked-Questions)#permanent-keyboard-type-override) entry above.  
+- Another app that grabs the keyboard device can keep Toshy from getting it. One user found that GPU Screen Recorder's global hotkeys were doing this.  
+- Game streaming wants a local network or a fast connection, so it may not be a good replacement for RDP over a slow link.  
+
+◊  
+
+
 ## Terminal/CLI/Shell commands missing/unavailable
 
 If you don't have `~/.local/bin/` in your `PATH`, or you answered `n` when prompted during install to add it to the `PATH`, you will have to add it to the `PATH` yourself, or re-run the Toshy installer, or just run this command:  
