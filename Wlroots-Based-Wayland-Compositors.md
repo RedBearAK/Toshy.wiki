@@ -4,7 +4,7 @@ As noted briefly in the list of supported environments, there is now some prelim
 
 First, the compositor must have implemented a relatively recent protocol that provides access to a list of "toplevel" window object handles, their `app_id` (application class) and `title` (window name) values, and also provides "state" information. That makes it possible to tell which window is the currently focused/active window. This is what the keymapper needs in order to apply app-specific modmaps and keymaps. You only get a fraction of the full Toshy experience without the app-specific remaps functioning.  
 
-The necessary protocol is `zwlr_foreign_toplevel_manager_v1`. Wayland compositors like `sway` and Hyprland are known to support the protocol, but they already have other working methods for window context. So while those environments would work if you used the config override to declare `wlroots` as your desktop environment, there would be no benefit that I know of. Which other compositors based on `wlroots` might support this protocol is not known at this time. But I'll start a list at the bottom.  
+The necessary protocol is `zwlr_foreign_toplevel_manager_v1`, an interface found in the `wlr_foreign_toplevel_management_unstable_v1` Wayland protocol specification. Wayland compositors like `sway` and Hyprland are known to support the protocol, but they already have other working methods for window context. So while those environments would work if you used the config override to declare `wlroots` as your desktop environment, there would be no benefit that I know of. Which other compositors based on `wlroots` might support this protocol is not known at this time. But I'll start a list at the bottom.  
 
 To try the `wlroots` window context method with your Wayland compositor, first check to see if the protocol is supported, by running this simple test script:  
 
@@ -73,6 +73,11 @@ An almost identical window context method works with the new Pop!_OS COSMIC desk
 ## List of Wayland compositors known to work with this method
 
 - Hyprland
-- Niri
-- Qtile
+- labwc
+- Miracle-WM
+- miriway-shell
+- Niri (Smithay-based)
+- Qtile (uses `pywlroots`)
+- river
 - sway
+- wayfire
