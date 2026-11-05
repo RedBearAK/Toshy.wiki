@@ -299,6 +299,12 @@ keyboards_UserCustom_dct = {
 
 This will cause that specific keyboard device to be treated as the type you placed after the colon.  
 
+### Keyboard type override stopped working (device name changed)
+
+A single keyboard usually shows up in Linux as several input devices with slightly different names, and the one that carries your keypresses can change. An entry in `keyboards_UserCustom_dct` has to be the whole device name, so it may suddenly stop matching. The fix is to add each of the keyboard's names to the dictionary. This Wiki article explains why it happens and how to find the names:  
+
+https://github.com/RedBearAK/toshy/wiki/Why-Keyboards-May-Have-Multiple-Device-Names  
+
 ◊  
 
 

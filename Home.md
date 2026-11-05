@@ -38,6 +38,10 @@ The links below are also found in the sidebar on the right:
 
 [Using Fn key for emoji picker](https://github.com/RedBearAK/toshy/wiki/Using-Fn-key-for-emoji-picker)
 
+[Why Keyboards May Have Multiple Device Names](https://github.com/RedBearAK/toshy/wiki/Why-Keyboards-May-Have-Multiple-Device-Names)
+
+[Why Toshy Runs As Your User](https://github.com/RedBearAK/toshy/wiki/Why-Toshy-Runs-As-Your-User)
+
 [Wlroots Based Wayland Compositors](https://github.com/RedBearAK/toshy/wiki/Wlroots-Based-Wayland-Compositors)
 
 §
