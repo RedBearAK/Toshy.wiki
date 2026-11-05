@@ -522,15 +522,26 @@ For some reason, even when I am in GNOME, the Unicode character entry shortcut o
 
 ## International/Non-US keyboard layouts
 
-As of right now the keymapper has a key definition file (a mapping of key symbols to key codes) that is only designed for standard US/English keyboard layouts/languages. And, the keymapper has no knowledge of the current keyboard layout/language, which is remarkably difficult to obtain even on X11/Xorg, and Wayland is worse. Due to these limitations there will be shortcut combos that will act like you are using a US QWERTY keyboard layout, even though you are using, for instance, French AZERTY or something else. If you attempt to use `Cmd+A` on such a layout, the result will be `Cmd+Q` as the keymapper still thinks the `A` key is a `Q`. So instead of "Select All" you'd perform "Close Window".  
+The keymapper works with key codes, not the characters your keyboard layout assigns to them. Without help, shortcut combos act like you are using a US QWERTY keyboard layout, even though you are using, for instance, French AZERTY or something else. If you attempt to use `Cmd+A` on such a layout, the result will be `Cmd+Q`, as the keymapper still thinks the `A` key is a `Q`. So instead of "Select All" you'd perform "Close Window". Text that Toshy types for you (macros) has the same problem, so `Class` can come out as `Clqss`.  
 
-There is a solution to this, which is to find and modify the `key.py` file in the `xwaykeyz` package folder (which in the case of Toshy will now be somewhere in `~/.config/toshy/.venv/`). But that would need to be done for every possible keyboard layout that is different from a US QWERTY layout.  
+Toshy now has a **layout correction** feature that fixes this. It reads your active keyboard layout and corrects shortcut matching, the keys that shortcuts send, and macro text. It never touches your normal typing. You don't need to tell Toshy which layout you use, and there is no longer any reason to edit the `key.py` file in the keymapper.  
 
-Some international users choose to use a US layout simply because it is a bit easier to use for coding, so they will not run into this problem.  
+The feature is opt-in and off by default. To turn it on, find the `keyboard_layout_correction()` call near the top of your config file (`~/.config/toshy/toshy_config.py`), set `correction_enabled` to `True`, and restart Toshy:  
 
-I'm still looking for a more general/flexible solution to this issue.  
+```py
+        correction_enabled  = True,
+```
 
-Also, closely related, the Option-key special character schemes that have been implemented are based only on two US keyboard layouts in macOS, the standard US layout and the "ABC Extended" layout (which is still a US layout, but with enhancements to the available special characters and diacritic "dead keys"). So the special character arrangement will have differences from what an international user of macOS might be used to. This, also, is not going to be a simple problem to solve completely.  
+If you installed Toshy before this feature existed, your config file won't have that call yet, and you'll need to add it by hand. The Wiki article below shows the whole call and where it goes. It also covers which desktop environments can detect the layout, the other options, the current limitations (some number row symbols, symbols that need Shift or AltGr, non-Latin layouts), and a safe way to test:  
+
+https://github.com/RedBearAK/Toshy/wiki/Non%E2%80%90US-Keyboard-Layout-Correction  
+
+Layout correction does not change the Option-key special character schemes. Those are still based only on two US keyboard layouts in macOS, the standard US layout and the "ABC Extended" layout (which is still a US layout, but with enhancements to the available special characters and diacritic "dead keys"). So the special character arrangement will have differences from what an international user of macOS might be used to.  
+
+If what you need is a certain character on a certain key, the better fix is the keyboard layout itself, which works in every app whether Toshy is running or not. There are two ways to go about that:  
+
+- Make a small custom layout. See the Wiki article [Creating a Custom Keyboard Layout (and How It Works with Toshy)](https://github.com/RedBearAK/Toshy/wiki/Creating-a-Custom-Keyboard-Layout-(and-How-It-Works-with-Toshy)).  
+- On a Mac keyboard, try one of the layouts converted from the real macOS keyboard layouts, in this separate repo: https://github.com/RedBearAK/keylayout_to_xkb  
 
 ◊  
 
