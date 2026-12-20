@@ -263,7 +263,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Small dependency glitch. See manual fix in notes [below](#dependency-conflicts-in-debianubuntu-based-distros)
     - Desktop environment is Xfce
 
-- [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0/22.1/22.3 (Ubuntu-based)
+- [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0/22.1/22.3/27 (Ubuntu-based)
 
     - Cinnamon desktop (X11/Xorg or Wayland)
     - Xfce desktop (X11/Xorg only)
