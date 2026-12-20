@@ -33,10 +33,10 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - Reported working by Toshy users in multiple issue threads
 
-- [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43/44 (upstream of CentOS Stream and RHEL)
+- [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43/44/45 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
-    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
     - KDE Plasma spin works (X11/Xorg or Wayland session)
     - COSMIC desktop environment works
     - Sway spin variant works
@@ -50,7 +50,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Many Toshy dependencies are pre-installed on Nobara
     - Nobara GNOME pre-installs the `Extension Manager` app. Nice!
     - Enable the AppIndicator extension (pre-installed) for tray icon
-    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 - [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41/42/43/44 (Fedora-based immutables)
 
@@ -59,18 +59,18 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 - [Ultramarine Linux](https://ultramarine-linux.org/) 38/39/40/41/42/43 (Fedora-based)
 
-    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
     - KDE Plasma, Budgie, Xfce ISOs should all work
 
 ◊
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- [AlmaLinux](https://almalinux.org/) 10.0 (RHEL 10 compatible)
+- [AlmaLinux](https://almalinux.org/) 10.0/10.3 (RHEL 10 compatible)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
-    - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 - [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6/9.7 (RHEL 9 compatible)
 
@@ -105,7 +105,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Then install Firefox and Extension Manager from Flathub:
     - `flatpak install firefox extensionmanager`
     - Download and install from Toshy zip the usual way
-    - Wayland+GNOME requires 3rd-party shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 - [CentOS Stream](https://www.centos.org/) 9 (RHEL 9 upstream, rolling)
 
@@ -168,11 +168,11 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - `./setup_toshy.py install --override-distro=almalinux`
     - `./setup_toshy.py install --override-distro=rhel`
 
-- [Rocky Linux](https://rockylinux.org/) 10 (RHEL 10 clone)
+- [Rocky Linux](https://rockylinux.org/) 10/10.3 (RHEL 10 clone)
 
     - Tested on system installed from KDE live ISO
     - Wayland appears to be the only session type now
-    - Wayland+GNOME requires shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 - [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6/9.7 (RHEL 9 clone)
 
@@ -188,7 +188,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 - [openSUSE Leap](https://get.opensuse.org/leap/) 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
 
-    - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - GNOME desktop works (Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer)
     - KDE desktop works (X11/Xorg or Wayland)
     - Other desktop choices should work, if session is X11/Xorg
 
@@ -200,7 +200,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 - [openSUSE Tumbleweed](https://get.opensuse.org/tumbleweed/) (rolling release)
 
-    - GNOME desktop works (Wayland session needs extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - GNOME desktop works (Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer)
     - KDE desktop works (X11/Xorg or Wayland)
     - LXQt Wayland session options are working (`labwc` session recommended)
     - Other desktop choices should work, if session is X11/Xorg
@@ -212,7 +212,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 - [Mageia](https://www.mageia.org) 9
 
     - Wayland+Plasma 5 tested
-    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 ◊
 
@@ -297,8 +297,8 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04/25.04/25.10
         - LXQt currently has only an X11/Xorg session available
         - Upcoming Wayland+LXQt session options should work (tested on Tumbleweed)
-    - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04/25.04/25.10
-        - X11/Xorg or Wayland+GNOME (requires extension, see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04/25.04/25.10/26.04/26.10
+        - X11/Xorg or Wayland+GNOME (GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer)
     - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04/25.10
         - Budgie currently has only an X11/Xorg session available
         - Wayland+Budgie sessions may work with `wlroots` method (if using `labwc` or similar)
@@ -325,11 +325,11 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
 
-- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3/18/18.1 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
+- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3/18/18.1/18.2 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
 
     - **_LITE BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION - see note in section below_**
     - X11/Xorg or Wayland+GNOME (requires extension)
-    - Wayland+GNOME requires extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
     - GNOME Shell is version 43.x, any extension should work now
 
 ◊
@@ -472,12 +472,12 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
     - All the usual DEs should work, just like other Arches
     - Tested with MATE
-    - Wayland+GNOME needs shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 - [EndeavourOS](https://endeavouros.com/) (Arch-based)
 
     - Most desktop environments should work in X11/Xorg
-    - Wayland+GNOME needs shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
     - KDE (Plasma) desktop works in X11/Xorg and Wayland
     - `plasma-wayland-session` can be installed
 
