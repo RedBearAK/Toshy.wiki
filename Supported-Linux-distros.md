@@ -55,7 +55,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 - [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41/42/43/44 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
-    - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+    - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 - [Ultramarine Linux](https://ultramarine-linux.org/) 38/39/40/41/42/43 (Fedora-based)
 
