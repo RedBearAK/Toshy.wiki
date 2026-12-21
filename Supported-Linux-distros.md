@@ -284,7 +284,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - Desktop is Xfce/Unicorn (X11/Xorg)
 
-- [Tuxedo OS](https://tuxedocomputers.com/os) 1-4 (Ubuntu LTS-based)
+- [Tuxedo OS](https://tuxedocomputers.com/os) (Ubuntu LTS-based, rolling release)
 
     - X11/Xorg is the default for Tuxedo installer
     - Wayland available in "Advanced" installer options
