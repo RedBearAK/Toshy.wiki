@@ -186,9 +186,11 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 # openSUSE (RPM-based packaging system)
 
-- [openSUSE Leap](https://get.opensuse.org/leap/) 15.5/15.6/16.0 (SLES-based, fixed release) **_WORKING!_**
+- [openSUSE Leap](https://get.opensuse.org/leap/) 15.5/15.6/16.0/16.1 (SLES-based, fixed release) **_WORKING!_**
 
     - GNOME desktop works (Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer)
+        - The GNOME extension step needs `unzip`, which a minimal install may lack
+        - Toshy installer adds `unzip` with its other packages, so running it a second time gets the extensions
     - KDE desktop works (X11/Xorg or Wayland)
     - Other desktop choices should work, if session is X11/Xorg
 
