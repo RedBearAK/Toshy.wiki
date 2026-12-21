@@ -211,16 +211,16 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 # Mageia (From Mandriva/Mandrake, DNF/RPM)
 
-- [Mageia](https://www.mageia.org) 9
+- [Mageia](https://www.mageia.org) 9, 10
 
-    - Wayland+Plasma 5 tested
+    - Wayland+Plasma 5 (9) and Wayland+Plasma 6 (10) tested
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
 ◊
 
 # OpenMandriva (From Mandriva/Mandrake, DNF/RPM)
 
-- [OpenMandriva](https://www.openmandriva.org/) Lx ROME 2023/2024 (rolling release variant)
+- [OpenMandriva](https://www.openmandriva.org/) Lx ROME 2023-2026 (rolling release variant)
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
@@ -229,7 +229,6 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
-    - Toshy GUI preferences app not working on 6.0 release (TK version too new)
 
 ◊
 
