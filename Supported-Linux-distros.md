@@ -263,7 +263,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Small dependency glitch. See manual fix in notes [below](#dependency-conflicts-in-debianubuntu-based-distros)
     - Desktop environment is Xfce
 
-- [Linux Mint](https://linuxmint.com/) 21.1/21.2/21.3/22.0/22.1/22.3/27 (Ubuntu-based)
+- [Linux Mint](https://linuxmint.com/) 21.x/22.x/27 (Ubuntu-based)
 
     - Cinnamon desktop (X11/Xorg or Wayland)
     - Xfce desktop (X11/Xorg only)
@@ -327,7 +327,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - NOTE: GNOME Shell on Zorin 16.x is old: 3.38
     - `Xremap` is the only compatible shell extension
 
-- [Zorin OS](https://zorin.com/os/) 17/17.1/17.2/17.3/18/18.1/18.2 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
+- [Zorin OS](https://zorin.com/os/) 17.x/18.0-18.2 Core/Lite (Ubuntu-based) - **_LITE BROKEN, CORE WORKING_**
 
     - **_LITE BROKEN BY REPO PACKAGE CONFLICT/MISCONFIGURATION - see note in section below_**
     - X11/Xorg or Wayland+GNOME (requires extension)
