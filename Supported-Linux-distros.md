@@ -168,7 +168,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - `./setup_toshy.py install --override-distro=almalinux`
     - `./setup_toshy.py install --override-distro=rhel`
 
-- [Rocky Linux](https://rockylinux.org/) 10/10.3 (RHEL 10 clone)
+- [Rocky Linux](https://rockylinux.org/) 10.0-10.3 (RHEL 10 clone)
 
     - Tested on system installed from KDE live ISO
     - Wayland appears to be the only session type now
