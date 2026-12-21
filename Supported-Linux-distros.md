@@ -102,8 +102,8 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Another alternative install method:
     - Set up Flathub repo:
     - `flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
-    - Then install Firefox and Extension Manager from Flathub:
-    - `flatpak install firefox extensionmanager`
+    - Then install Firefox from Flathub:
+    - `flatpak install firefox`
     - Download and install from Toshy zip the usual way
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
