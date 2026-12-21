@@ -29,11 +29,11 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 # Fedora and Fedora Variants
 
-- [Fedora Asahi Remix](https://asahilinux.org/fedora/) 39/40/41/42/43 (Fedora for Apple Silicon Macs)
+- [Fedora Asahi Remix](https://asahilinux.org/fedora/) 39-43 (Fedora for Apple Silicon Macs)
 
     - Reported working by Toshy users in multiple issue threads
 
-- [Fedora](https://fedoraproject.org/) 38/39/40/41/42/43/44/45 (upstream of CentOS Stream and RHEL)
+- [Fedora](https://fedoraproject.org/) 38-45 (upstream of CentOS Stream and RHEL)
 
     - Workstation (GNOME) works
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
@@ -44,7 +44,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Cinnamon works (X11/Xorg or Wayland session)
     - Other spins like Budgie, i3 should work as well
 
-- [Nobara](https://nobaraproject.org/) 38/39/40/41/42 (Fedora-based)
+- [Nobara](https://nobaraproject.org/) 38-42 (Fedora-based)
 
     - Tested the usual GNOME desktop variant (X11/Xorg and Wayland)
     - Many Toshy dependencies are pre-installed on Nobara
@@ -52,12 +52,12 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Enable the AppIndicator extension (pre-installed) for tray icon
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
-- [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38/39/40/41/42/43/44 (Fedora-based immutables)
+- [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) / [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/) / [Bazzite](https://bazzite.gg/) 38-44 (Fedora-based immutables)
 
     - Package layering is used during install (can be removed later?)
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
-- [Ultramarine Linux](https://ultramarine-linux.org/) 38/39/40/41/42/43 (Fedora-based)
+- [Ultramarine Linux](https://ultramarine-linux.org/) 38-43 (Fedora-based)
 
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
     - KDE Plasma, Budgie, Xfce ISOs should all work
@@ -72,7 +72,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Wayland appears to be the only session type now
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
-- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6/9.7/9.8/9.9 (RHEL 9 compatible)
+- [AlmaLinux](https://almalinux.org/) 9.3-9.9 (RHEL 9 compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
@@ -174,7 +174,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Wayland appears to be the only session type now
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
-- [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6/9.7/9.8/9.9 (RHEL 9 clone)
+- [Rocky Linux](https://rockylinux.org/) 9.2-9.9 (RHEL 9 clone)
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested (Wayland session requires extension)
@@ -284,7 +284,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - Desktop is Xfce/Unicorn (X11/Xorg)
 
-- [Tuxedo OS](https://tuxedocomputers.com/os) 1/2/3/4 (Ubuntu LTS-based)
+- [Tuxedo OS](https://tuxedocomputers.com/os) 1-4 (Ubuntu LTS-based)
 
     - X11/Xorg is the default for Tuxedo installer
     - Wayland available in "Advanced" installer options
@@ -414,12 +414,12 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - `toshy-config-start` or tray indicator item:
     - "Re/Start Config-Only"
 
-- [Kali Linux](https://www.kali.org/) 2023/2024/2025 (Debian-based)
+- [Kali Linux](https://www.kali.org/) 2023-2025 (Debian-based)
 
     - Tested with default desktop of Xfce
     - GNOME & KDE Plasma available in Kali installer
 
-- [LMDE](https://linuxmint.com/download_lmde.php) 5/6/7 (Linux Mint Debian Edition)
+- [LMDE](https://linuxmint.com/download_lmde.php) 5-7 (Linux Mint Debian Edition)
 
     - Default desktop is Cinnamon, Xorg and Wayland sessions supported
     - **Wayland+Cinnamon still very buggy in 2026 (tray app menu problems)**
@@ -436,7 +436,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - New release based on Debian 12 tested
     - Desktop is Xfce4 v4.18
 
-- [Q4OS](https://q4os.org/) 5.2/5.3/5.4/5.5/5.6/5.7 (Debian-based)
+- [Q4OS](https://q4os.org/) 5.2-5.7 (Debian-based)
 
     - Trinity desktop ISO tested.
     - KDE Plasma (5.27) ISO should also work.
@@ -546,7 +546,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Install verified on NixOS Unstable ISO with KDE Plasma 6
     - All supported X11/Xorg and Wayland environments should work
 
-- [Solus](https://getsol.us/) 4.4/4.5/4.6/4.7/4.8 (eopkg)
+- [Solus](https://getsol.us/) 4.4-4.8 (eopkg)
 
     - Budgie ISO tested, GNOME and MATE should work without issue
     - KDE Plasma Wayland working
