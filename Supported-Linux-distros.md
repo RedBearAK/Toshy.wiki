@@ -72,7 +72,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Wayland appears to be the only session type now
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
-- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6/9.7 (RHEL 9 compatible)
+- [AlmaLinux](https://almalinux.org/) 9.3/9.4/9.5/9.6/9.7/9.8/9.9 (RHEL 9 compatible)
 
     - Installed from KDE "live" ISO, updated from 9.2 to 9.3
     - KDE Plasma desktop tested (Wayland session supported)
@@ -174,7 +174,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
     - Wayland appears to be the only session type now
     - Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer
 
-- [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6/9.7 (RHEL 9 clone)
+- [Rocky Linux](https://rockylinux.org/) 9.2/9.3/9.4/9.5/9.6/9.7/9.8/9.9 (RHEL 9 clone)
 
     - Tested with "Workstation" installer choice, not "Server with GUI"
     - Default GNOME desktop tested (Wayland session requires extension)
@@ -294,14 +294,14 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - [Kubuntu](https://kubuntu.org/) 22.04/23.04/23.10/24.04/25.04/25.10
         - X11/Xorg and Wayland+Plasma sessions supported
-    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04/25.04/25.10
-        - LXQt currently has only an X11/Xorg session available
-        - Upcoming Wayland+LXQt session options should work (tested on Tumbleweed)
+    - [Lubuntu](https://lubuntu.me/) 23.04/23.10/24.04/25.04/25.10/26.10
+        - X11/Xorg session supported
+        - Wayland+LXQt session (Miriway, from 26.10) works with `wlroots` method
     - [Ubuntu](https://ubuntu.com/) 22.04/23.04/23.10/24.04/25.04/25.10/26.04/26.10
         - X11/Xorg or Wayland+GNOME (GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer)
-    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04/25.10
-        - Budgie currently has only an X11/Xorg session available
-        - Wayland+Budgie sessions may work with `wlroots` method (if using `labwc` or similar)
+    - [Ubuntu Budgie](https://ubuntubudgie.org/) 23.04/24.04/25.04/25.10/26.10
+        - X11/Xorg session supported (the only session through 25.10)
+        - Wayland+Budgie session (`labwc`, from 26.10) works with `wlroots` method
     - [Ubuntu Unity](https://unity.ubuntuunity.org/) 23.10/24.04/(25.10 ISO was not published)
         - Unity DE currently has only an X11/Xorg session available
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 23.10 - **_NOT WORKING! SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
@@ -309,7 +309,9 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
         - UKUI DE currently has only an X11/Xorg session available
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04/25.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
         - UKUI DE currently has only an X11/Xorg session available
-    - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04/25.04/25.10
+    - [Ubuntu MATE](https://ubuntu-mate.org/) 26.10
+        - MATE desktop (X11/Xorg only)
+    - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04/25.04/25.10/26.10
         - Xfce currently has only an X11/Xorg session available
         - Future Wayland+Xfce sessions might work with `wlroots` method
 
@@ -376,7 +378,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
     - Only "rox-icewm" desktop verified/tested. Others should work too.
 
-- [Debian](https://debian.org/) 12 tested and can be made to work:
+- [Debian](https://debian.org/) 12/13 tested and can be made to work:
 
     - If you gave root a password, your user will NOT be in the `sudo` group!
     - If necessary, add your user to `sudo` group (and reboot!)
