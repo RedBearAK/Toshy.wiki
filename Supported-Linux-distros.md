@@ -389,15 +389,7 @@ I don't know that there is a central cause for these issues, but I've only ever 
         - Save a reboot step later by also doing this:
         - `usermod -aG input yourusername`
         - Seriously, reboot now!
-    - Then, for Wayland+GNOME:
-        - Install `flatpak` and the Flathub repo. Instructions here:
-            - https://flatpak.org/setup/Debian
-        - Do `flatpak install com.mattjakeman.ExtensionManager`
-        - Reboot again! (So Flatpak folders are added to path.)
-        - Install any compatible shell extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
-        - Recommended additional extensions:
-            - `AppIndicator and KStatusNotifierItem` (for tray icon)
-            - `Logo Menu` (enable power options in its settings)
+    - GNOME desktop works (Wayland+GNOME [**requirements**](https://github.com/RedBearAK/toshy#requirements) handled by Toshy installer)
 
 - [Deepin](https://www.deepin.org/en/) 25 (Debian-based)
 
