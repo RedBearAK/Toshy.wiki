@@ -66,7 +66,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 # Red Hat Enterprise Linux (RHEL), Clones, CentOS Stream
 
-- [AlmaLinux](https://almalinux.org/) 10.0/10.3 (RHEL 10 compatible)
+- [AlmaLinux](https://almalinux.org/) 10.0-10.3 (RHEL 10 compatible)
 
     - Tested on "Workstation" installer choice
     - Wayland appears to be the only session type now
