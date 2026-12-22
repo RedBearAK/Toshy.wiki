@@ -372,12 +372,13 @@ I don't know that there is a central cause for these issues, but I've only ever 
 
 # Debian and Debian-based distros
 
-- [antiX](https://antixlinux.com/) 22.x/23.x (Debian-based, related to MX Linux)
+- [antiX](https://antixlinux.com/) 22.x/23.x/26.x (Debian-based, related to MX Linux)
 
-    - No SysVinit services, so no auto-start is available.
-    - Using the "Re/Start Config-Only" item from the tray icon menu should work.
+    - No `systemd`, so no Toshy services, but the config starts at login (antiX 26.1 with `runit` tested)
+    - Auto-start is a small marked block the installer adds to `~/.desktop-session/startup`
+    - With an older Toshy install, reinstall to get the auto-start
     - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
-    - Only "rox-icewm" desktop verified/tested. Others should work too.
+    - IceWM desktops tested ("rox-icewm" earlier, the default IceWM on 26.1). Others should work too.
 
 - [Debian](https://debian.org/) 12/13 tested and can be made to work:
 
@@ -417,12 +418,12 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Default desktop is Cinnamon, Xorg and Wayland sessions supported
     - **Wayland+Cinnamon still very buggy in 2026 (tray app menu problems)**
 
-- [MX Linux](https://mxlinux.org/) 21.x/23.x (Debian-based, related to antiX)
+- [MX Linux](https://mxlinux.org/) 21.x/23.x/25.x (Debian-based, related to antiX)
 
-    - Preliminary support, no SysVinit services yet, so no auto-start.
-    - Starting only the "config script" from the tray icon menu should work now.
+    - MX 25.3 Xfce tested with the default SysVinit boot and with the `systemd` boot option
+    - SysVinit: no Toshy services, but the config starts at login from an autostart entry (after the reboot the installer asks for)
     - Use `toshy-config-start` or `toshy-debug` (verbose output) for manual start.
-    - Choosing advanced options and booting with `systemd` will work fine.
+    - Booting with `systemd` gives the usual Toshy services.
 
 - [PeppermintOS](https://peppermintos.com/) (Debian-based)
 
