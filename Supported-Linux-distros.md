@@ -572,7 +572,7 @@ Here's a list of some distros that have given me particular difficulties.
 
 - KaOS Linux (Arch-related)
 
-    - Singular focus on Qt, many common dependency packages like `zenity` and anything related to GTK were missing entirely from their repos.
+    - Their repos are limited to a narrow set of packages. As of December 2026 they do carry GTK3 and GTK4, but nothing provides an AppIndicator library (needed for the tray icon), `libadwaita` (needed for the preferences app), `zenity` or `evtest`, and their Python is built without Tk. KaOS has also moved its default desktop from Plasma to Niri, and its init system from systemd to dinit.
 
 - PCLinuxOS (independent, descended from Mandriva)
 
