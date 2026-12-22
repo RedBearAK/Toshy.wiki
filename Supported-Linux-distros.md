@@ -493,6 +493,13 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - `plasma-wayland-session` can be installed
     - See FAQ Re: Application Menu shortcut fix
 
+- [Omarchy](https://omarchy.org/) (Arch-based, Hyprland)
+
+    - Omarchy 4.6 tested (Hyprland, Wayland)
+    - Identifies as `omarchy`, recognized by the installer since late December 2026
+    - Older Toshy versions need `--override-distro=arch`
+    - Some Omarchy shortcuts on Super move to the physical Ctrl key in GUI apps
+
 ◊
 
 # Independent distros
