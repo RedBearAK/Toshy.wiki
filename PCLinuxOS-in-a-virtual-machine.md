@@ -80,7 +80,7 @@ and replace it with this one, which waits up to 30 seconds for the graphics devi
 	( i=0; while [ $i -lt 300 ] && [ ! -e /dev/dri/card0 ]; do sleep 0.1; i=$((i + 1)); done; exec /etc/X11/prefdm ) &
 ```
 
-In the tests the wait ended about 12 to 13 seconds into each boot, and X then started on the first try.  
+The tests ran the same loop from a small helper script called on that line, not written inline as here. The wait ended about 12 to 13 seconds into each boot, and X then started on the first try.  
 
 ### UEFI with virtio
 
