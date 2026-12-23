@@ -10,7 +10,7 @@ Toshy itself is supported on PCLinuxOS since late December 2026. See the PCLinux
 
 The VM boots, the PCLinuxOS splash screen says "Booting the system...", and it stays there. No login screen appears. Switching to a text console with `Ctrl+Alt+F2` may show nothing either.  
 
-Or, with the virtio display adapter: the login screen does appear, but only after a noticeably long wait on some boots, and not on others.  
+Or, with the virtio display adapter: the login screen does appear, but only after a noticeably long wait, on the first boots after installing or after a kernel update.  
 
 ## The short answer
 
@@ -24,7 +24,7 @@ Installing and running with either of those worked, with BIOS (SeaBIOS) firmware
 Two things cause trouble:  
 
 1. Changing the display adapter after installing. The installed system keeps an X configuration made for the adapter that was present during the install, and X can't start with a different one. See the recovery steps below.
-2. The virtio display adapter ("Virtio" in virt-manager, `-device virtio-vga` in QEMU). It works, but on some boots X tries to start before the graphics driver is loaded. See the virtio section below for two ways to stop that.
+2. The virtio display adapter ("Virtio" in virt-manager, `-device virtio-vga` in QEMU). It works, but on the first boots with each kernel X tries to start before the graphics driver is loaded. See the virtio section below for two ways to stop that.
 
 ## Recovering a system that is stuck on the splash screen
 
@@ -50,7 +50,7 @@ If you'd rather skip the GRUB edit, this also worked: on the stuck splash screen
 
 The old file stays as `/etc/X11/xorg.conf.old` in case you want to look at it.  
 
-## Virtio display adapter: the login screen comes late, or only some of the time
+## Virtio display adapter: the login screen comes late on the first boots
 
 Two changes each fixed this in five boots out of five. Use one of them.  
 
@@ -80,7 +80,7 @@ and replace it with this one, which waits up to 30 seconds for the graphics devi
 	( i=0; while [ $i -lt 300 ] && [ ! -e /dev/dri/card0 ]; do sleep 0.1; i=$((i + 1)); done; exec /etc/X11/prefdm ) &
 ```
 
-The tests ran the same loop from a small helper script called on that line, not written inline as here. The wait ended about 12 to 13 seconds into each boot, and X then started on the first try.  
+The tests ran the same loop from a small helper script called on that line, not written inline as here. The wait ended about 12 to 13 seconds into each boot, and X then started on the first try. So this removes the X failures, but the login screen still comes that late on a fast boot. Use it only with the virtio adapter: with an adapter that never creates `/dev/dri/card0`, it would only add the 30 seconds.  
 
 ### UEFI with virtio
 
@@ -112,9 +112,13 @@ and the screen stays on the splash. Without `/etc/X11/xorg.conf`, X works out th
 
 ### The virtio adapter and the fast boot mode
 
-PCLinuxOS has a fast boot mode called speedboot (handled in `/etc/rc.d/rc.sysinit`, with its state in `/var/lib/speedboot/status`). In a fast boot, the display manager starts very early, about 2 seconds in. With the virtio adapter, the kernel's `virtio_gpu` driver was only ready 13 to 15 seconds into those boots. Until it is, X has nothing to drive: it failed three times (`AddScreen/ScreenInit failed for driver 0`), and GDM logged the same "disabling display :0" warning as above. In the tests the display manager was started again afterwards, and the login screen did appear, about 15 to 18 seconds into the boot.  
+PCLinuxOS has a fast boot mode called speedboot (set in `/etc/sysconfig/speedboot`, handled in `/etc/rc.d/rc.sysinit`, with its state per kernel version in `/var/lib/speedboot/status`). In a fast boot, `rc.sysinit` sets up only some devices before it starts the display manager, about 2 seconds in: USB controllers, disks, input devices and PCI display devices. The rest are left for a full device scan that runs later, after waiting up to 10 seconds for X.  
 
-Speedboot changes its own state from one boot to the next (its status file read `OK`, `STANDARD BOOT` or `FAILED` at different times). On one installed system, the first two boots had the late driver and the X failures, and the next three in a row had the driver ready about 2 seconds in and no failures. So the problem comes and goes, which makes it look random. Loading the driver early, or having the display manager wait for it, removes the race either way.  
+The `virtio_gpu` driver is not found through the PCI display device. It belongs to a device on the virtio bus, and the early setup has no step for that bus. So the driver is loaded only by the later full scan, 12 to 15 seconds into the boot. Until then X has nothing to drive: it failed three times (`AddScreen/ScreenInit failed for driver 0`), and GDM logged the same "disabling display :0" warning as above. `rc.sysinit` then stops the display manager, records the failure, and the normal start of runlevel 5 brings the display manager up again, so the login screen did appear, about 15 to 18 seconds into the boot. With the standard VGA adapter the `bochs` driver is found through the PCI device and is loaded early, which is why that adapter has no such trouble.  
+
+After two fast boots that fail this way, speedboot turns itself off for that kernel version, and later boots are standard boots, where all devices are scanned before the display manager starts. That matches the tests: on one installed system, the first two boots had the late driver and the X failures, and the next three had the driver ready about 2 seconds in and no failures. So the problem shows on the first two boots after installing, goes away, and comes back for two boots after each kernel update. (The status file is not a reliable sign of which kind of boot it was: it can read `STANDARD BOOT` after a fast boot.)  
+
+Loading the driver early removes the cause, since the modules listed in `/etc/modprobe.preload.d/` are loaded before the display manager starts.  
 
 ### `vga=788` and the Cirrus adapter
 
