@@ -17,7 +17,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 - [openSUSE (Zypper/RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
 - [Mageia (From Mandriva/Mandrake, DNF/RPM)](#mageia-from-mandrivamandrake-dnfrpm)
 - [OpenMandriva (From Mandriva/Mandrake, DNF/RPM)](#openmandriva-from-mandrivamandrake-dnfrpm)
-- [PCLinuxOS (From Mandriva/Mandrake)](#pclinuxos-from-mandrivamandrake)
+- [PCLinuxOS (From Mandriva/Mandrake, DNF/RPM)](#pclinuxos-from-mandrivamandrake-dnfrpm)
 - [Ubuntu variants and Ubuntu-based distros (APT/DEB)](#ubuntu-variants-and-ubuntu-based-distros)
   - [Ubuntu Kylin issues](#ubuntu-kylin-issues)
   - [Dependency conflicts in Debian/Ubuntu-based distros](#dependency-conflicts-in-debianubuntu-based-distros)
@@ -233,7 +233,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 ◊
 
-# PCLinuxOS (From Mandriva/Mandrake)
+# PCLinuxOS (From Mandriva/Mandrake, DNF/RPM)
 
 - [PCLinuxOS](https://www.pclinuxos.com/) 2026.12 (independent, descended from Mandriva)
 
