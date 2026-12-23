@@ -17,6 +17,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 - [openSUSE (Zypper/RPM-based packaging system)](#opensuse-rpm-based-packaging-system)
 - [Mageia (From Mandriva/Mandrake, DNF/RPM)](#mageia-from-mandrivamandrake-dnfrpm)
 - [OpenMandriva (From Mandriva/Mandrake, DNF/RPM)](#openmandriva-from-mandrivamandrake-dnfrpm)
+- [PCLinuxOS (From Mandriva/Mandrake)](#pclinuxos-from-mandrivamandrake)
 - [Ubuntu variants and Ubuntu-based distros (APT/DEB)](#ubuntu-variants-and-ubuntu-based-distros)
   - [Ubuntu Kylin issues](#ubuntu-kylin-issues)
   - [Dependency conflicts in Debian/Ubuntu-based distros](#dependency-conflicts-in-debianubuntu-based-distros)
@@ -229,6 +230,33 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - Wayland+Plasma tested
     - Wayland+GNOME session needs extension (see [**Requirements**](https://github.com/RedBearAK/toshy#requirements))
+
+◊
+
+# PCLinuxOS (From Mandriva/Mandrake)
+
+- [PCLinuxOS](https://www.pclinuxos.com/) 2026.12 (independent, descended from Mandriva)
+
+    - Supported as of late December 2026 (its own `pclinuxos-based` distro group, on the `dnf` package manager route)
+    - Tested with PCLinuxOS 2026.12 Xfce (X11, SysVinit) in a QEMU/KVM virtual machine: `./setup_toshy.py install`, then reboot
+    - No `systemd`, so Toshy starts at login through its XDG autostart entry and the `toshy-services-*` commands do not apply
+    - Use `toshy-config-start`, `toshy-config-stop` and `toshy-config-restart`, or "Re/Start" and "Stop" for Config-Only in the tray menu
+    - App-specific remaps, the tray icon and the preferences app work
+    - The stock login screen offers only X11 sessions, so Wayland was not tested
+    - The KDE and MATE editions were not tested
+
+- PCLinuxOS in a virtual machine (QEMU/KVM)
+
+    - The installed system does reach a graphical login in QEMU/KVM with the standard VGA or QXL display adapter
+    - Two things can go wrong, both on the distro's side:
+        - Its installer copies the live session's `/etc/X11/xorg.conf`, so changing the VM's display adapter after installing can leave the boot stuck on the splash screen
+        - With the virtio display adapter its fast boot mode starts the login manager before the graphics driver is loaded, so the first boots can show X failing a few times before the login screen appears
+    - If the boot stays on the splash screen:
+        - At the GRUB menu press `E`, add ` nomodeset 3` to the end of the line that starts with `linux`, and boot with `Ctrl+X`
+        - Log in as root at the text prompt
+        - `mv /etc/X11/xorg.conf /etc/X11/xorg.conf.old`
+        - `reboot`
+        - X then configures itself
 
 ◊
 
@@ -573,10 +601,6 @@ Here's a list of some distros that have given me particular difficulties.
 - KaOS Linux (Arch-related)
 
     - Their repos are limited to a narrow set of packages. As of December 2026 they do carry GTK3 and GTK4, but nothing provides an AppIndicator library (needed for the tray icon), `libadwaita` (needed for the preferences app), `zenity` or `evtest`, and their Python is built without Tk. KaOS has also moved its default desktop from Plasma to Niri, and its init system from systemd to dinit.
-
-- PCLinuxOS (independent, descended from Mandriva)
-
-    - This distro seems to be incapable of booting to a graphical login session in a QEMU/KVM libvirt virtual machine environment, regardless of which type of video adapter setting is chosen. Strangely, I can get the ISOs to boot and install the OS, but then the installed OS simply will not run an X11 session without errors. So, no practical way to test the distro and possibly add support for it, without dedicating real hardware to it.  
 
 
 §
