@@ -26,6 +26,8 @@ The links below are also found in the sidebar on the right:
 
 [Non-US Keyboard Layout Correction](https://github.com/RedBearAK/Toshy/wiki/Non%E2%80%90US-Keyboard-Layout-Correction)
 
+[PCLinuxOS in a virtual machine](https://github.com/RedBearAK/Toshy/wiki/PCLinuxOS-in-a-virtual-machine)
+
 [Performance Improvement History](https://github.com/RedBearAK/toshy/wiki/Performance-Improvement-History)
 
 [Prep-Only and Unprivileged installs](https://github.com/RedBearAK/toshy/wiki/Prep-Only-and-Unprivileged-installs)

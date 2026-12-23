@@ -239,7 +239,7 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
     - Xfce (X11/Xorg) tested
     - No `systemd`: use the "Config-Only" start/stop items in the tray menu, or the `toshy-config-*` commands
-    - In a QEMU/KVM virtual machine, use the standard VGA or QXL display adapter
+    - In a QEMU/KVM virtual machine, use the standard VGA or QXL display adapter ([details](https://github.com/RedBearAK/Toshy/wiki/PCLinuxOS-in-a-virtual-machine))
 
 ◊
 
