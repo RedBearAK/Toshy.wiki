@@ -237,26 +237,9 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 
 - [PCLinuxOS](https://www.pclinuxos.com/) 2026.12 (independent, descended from Mandriva)
 
-    - Supported as of late December 2026 (its own `pclinuxos-based` distro group, on the `dnf` package manager route)
-    - Tested with PCLinuxOS 2026.12 Xfce (X11, SysVinit) in a QEMU/KVM virtual machine: `./setup_toshy.py install`, then reboot
-    - No `systemd`, so Toshy starts at login through its XDG autostart entry and the `toshy-services-*` commands do not apply
-    - Use `toshy-config-start`, `toshy-config-stop` and `toshy-config-restart`, or "Re/Start" and "Stop" for Config-Only in the tray menu
-    - App-specific remaps, the tray icon and the preferences app work
-    - The stock login screen offers only X11 sessions, so Wayland was not tested
-    - The KDE and MATE editions were not tested
-
-- PCLinuxOS in a virtual machine (QEMU/KVM)
-
-    - The installed system does reach a graphical login in QEMU/KVM with the standard VGA or QXL display adapter
-    - Two things can go wrong, both on the distro's side:
-        - Its installer copies the live session's `/etc/X11/xorg.conf`, so changing the VM's display adapter after installing can leave the boot stuck on the splash screen
-        - With the virtio display adapter its fast boot mode starts the login manager before the graphics driver is loaded, so the first boots can show X failing a few times before the login screen appears
-    - If the boot stays on the splash screen:
-        - At the GRUB menu press `E`, add ` nomodeset 3` to the end of the line that starts with `linux`, and boot with `Ctrl+X`
-        - Log in as root at the text prompt
-        - `mv /etc/X11/xorg.conf /etc/X11/xorg.conf.old`
-        - `reboot`
-        - X then configures itself
+    - Xfce (X11/Xorg) tested
+    - No `systemd`: use the "Config-Only" start/stop items in the tray menu, or the `toshy-config-*` commands
+    - In a QEMU/KVM virtual machine, use the standard VGA or QXL display adapter
 
 ◊
 
