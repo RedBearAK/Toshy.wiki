@@ -512,6 +512,12 @@ I don't know that there is a central cause for these issues, but I've only ever 
     - Older Toshy versions need `--override-distro=arch`
     - Some Omarchy shortcuts on Super move to the physical Ctrl key in GUI apps
 
+- [SteamOS](https://store.steampowered.com/steamos) 3.9 (Arch-based, the Steam Deck's system)
+
+    - Installs with Nix, not with the one-line install command (see [**SteamOS and Steam Deck**](https://github.com/RedBearAK/Toshy/wiki/SteamOS-and-Steam-Deck))
+    - Desktop Mode (Wayland+Plasma) tested in a virtual machine, not on a Steam Deck
+    - Toshy doesn't run in Game Mode
+
 ◊
 
 # Independent distros

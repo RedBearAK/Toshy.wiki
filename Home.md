@@ -34,6 +34,8 @@ The links below are also found in the sidebar on the right:
 
 [Repeating Keys Settings](https://github.com/RedBearAK/toshy/wiki/Repeating-Keys-Settings)
 
+[SteamOS and Steam Deck](https://github.com/RedBearAK/Toshy/wiki/SteamOS-and-Steam-Deck)
+
 [Supported Linux distros](https://github.com/RedBearAK/toshy/wiki/Supported-Linux-distros)
 
 [Toshifying a New Linux Application](https://github.com/RedBearAK/toshy/wiki/Toshifying-a-New-Linux-Application)
