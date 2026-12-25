@@ -80,7 +80,7 @@ On a first install it asks two questions, and then for your `sudo` password:
 - `Install a KWin script that enables macOS-like grouped window switching? [Y/n]` - Press `Enter` to install it, or answer `n`.
 - `Can user "deck" run admin commands (via sudo/doas/run0)? [y/n]` - Answer `y`. Pressing `Enter` alone is not accepted here.
 
-At the end, the installer checks that Toshy is running and says whether a reboot is needed. In the tests it was not. Switch to a different window once, so that Toshy starts to see which app is in front.  
+At the end, the installer checks that Toshy is running and says whether a reboot is needed. In the tests it was not.  
 
 If the closing message says that `~/.local/bin` is not in PATH, open a new Konsole window to use the `toshy-*` commands. There is no need to log out, which on SteamOS leads to Game Mode.  
 
