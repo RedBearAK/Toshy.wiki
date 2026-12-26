@@ -320,7 +320,9 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
         - **_PACKAGE CONFLICT IN REPO_**
         - UKUI DE currently has only an X11/Xorg session available
     - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 24.04/25.04 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
-        - UKUI DE currently has only an X11/Xorg session available
+        - UKUI DE has only an X11/Xorg session in these releases
+    - [Ubuntu Kylin](https://www.ubuntukylin.com/index-en.html) 26.10 - **_WORKING, BUT SEE [NOTE](#ubuntu-kylin-issues) BELOW_**
+        - UKUI has X11/Xorg and Wayland sessions _[Wayland via `wlroots` method for `kylin-wlcom`]_
     - [Ubuntu MATE](https://ubuntu-mate.org/) 26.10
         - MATE desktop (X11/Xorg only)
     - [Xubuntu](https://xubuntu.org/) 23.04/23.10/24.04/25.04/25.10/26.10
@@ -349,6 +351,14 @@ Some distros have quirks or pre-requisites that couldn't be solved in the setup 
 ◊
 
 ## Ubuntu Kylin issues
+
+**Ubuntu Kylin 26.10:** Toshy works in both the X11/Xorg session and the new Wayland session (`kylin-wlcom` compositor). These problems come from the desktop itself, and also happen with the keymapper stopped:  
+
+- In the Wayland session no keyboard shortcut switches windows. Alt+Tab does nothing, so Cmd+Tab can't do anything either.
+- In the X11/Xorg session Alt+Tab often ignores a quick tap. Alt+Grave, for the windows of one app, works.
+- The Wayland compositor crashes when you log out, so the next login may show an "internal error" message.
+
+**Older releases:**  
 
 Toshy can finally be installed on Ubuntu Kylin 24.04, unlike the earlier 23.10 release, which had a fatal package version conflict that I couldn't resolve (see further notes about this in the section just below this). But the UKUI desktop environment (at least in the tested 24.04 beta release) seems to have some strange issues with task switching, and with transferring keyboard focus properly after task switching. Since keymaps for an app like Peony (the default UKUI/Kylin file manager) are specific to the app class of `peony-qt`, the correct keymap only activates after clicking on the Peony window, even if it appears to already be the focused app (watch the highlights on the window controls).  
 
